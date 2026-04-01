@@ -68041,7 +68041,7 @@
           ],
           "Children": [
             {
-              "__guid": "afd8ba9f-ca82-4ae0-8cc2-b9d3dca49b62",
+              "__guid": "a60a5c6a-54d5-439d-be8f-908a682007fc",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - y_front_pants_white",
@@ -68058,7 +68058,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "c554514f-5522-4ed6-b14d-514ad71c2c5e",
+                  "__guid": "6eb73ad5-4840-44f7-80d9-4cbc53581190",
                   "__enabled": true,
                   "Flags": 0,
                   "AnimationGraph": null,
@@ -68184,40 +68184,6 @@
           "Children": []
         }
       ]
-    },
-    {
-      "__guid": "80dae48d-b70e-4896-a5a8-d46379383d28",
-      "__version": 2,
-      "Flags": 0,
-      "Name": "2D Skybox",
-      "Position": "0,0,0",
-      "Rotation": "0,0,0,1",
-      "Scale": "1,1,1",
-      "Tags": "skybox",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.SkyBox2D",
-          "__guid": "fc0f3bfc-a5e6-47b6-a0be-0f90a3bef697",
-          "__enabled": true,
-          "Flags": 0,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "SkyIndirectLighting": true,
-          "SkyMaterial": "materials/skybox/kloofendal_overcast_puresky.vmat",
-          "Tint": "0.00703,0.0165,0.02326,1"
-        }
-      ],
-      "Children": []
     },
     {
       "__guid": "30fa2b75-7a14-49ce-870c-150aa7d34f07",
@@ -71455,7 +71421,7 @@
       "Rotation": "0,0,0,1",
       "Scale": "1,1,1",
       "Tags": "",
-      "Enabled": false,
+      "Enabled": true,
       "NetworkMode": 2,
       "NetworkFlags": 0,
       "NetworkOrphaned": 0,
@@ -71478,7 +71444,7 @@
           "OnComponentFixedUpdate": null,
           "OnComponentStart": null,
           "OnComponentUpdate": null,
-          "Strength": 0.1
+          "Strength": 0.004830918
         }
       ],
       "Children": []
@@ -71492,7 +71458,7 @@
       "Rotation": "0,0,0,1",
       "Scale": "1,1,1",
       "Tags": "",
-      "Enabled": false,
+      "Enabled": true,
       "NetworkMode": 2,
       "NetworkFlags": 0,
       "NetworkOrphaned": 0,
@@ -71549,7 +71515,7 @@
             "Maxs": "2077.463,724.6616,512"
           },
           "Contrast": 1,
-          "DistanceTexture": "scenes/zombie village redone_scene_data/ddgi/indirect light volume_distance_ac44c009-c1e2-4c4a-9430-c46ab48442f2.vtex",
+          "DistanceTexture": null,
           "InsideGeometry": "Relocate",
           "IrradianceTexture": "scenes/zombie village redone_scene_data/ddgi/indirect light volume_irradiance_ac44c009-c1e2-4c4a-9430-c46ab48442f2.vtex",
           "NormalBias": 5,
@@ -71559,8 +71525,8 @@
           "OnComponentFixedUpdate": null,
           "OnComponentStart": null,
           "OnComponentUpdate": null,
-          "ProbeDensity": 8,
-          "RelocationTexture": "scenes/zombie village redone_scene_data/ddgi/indirect light volume_relocation_ac44c009-c1e2-4c4a-9430-c46ab48442f2.vtex"
+          "ProbeDensity": 40,
+          "RelocationTexture": null
         }
       ],
       "Children": []
@@ -71648,47 +71614,6 @@
         }
       ],
       "Children": []
-    },
-    {
-      "__guid": "ff3e01b6-427d-42e7-b865-f3484c3a90e8",
-      "__version": 2,
-      "Flags": 0,
-      "Name": "Sun",
-      "Position": "-560.0027,237.9867,65.11275",
-      "Rotation": "0,0,0,1",
-      "Scale": "1,1,1",
-      "Tags": "light_directional,light",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.DirectionalLight",
-          "__guid": "193974cd-c44a-44c6-8d0f-fcc7298eec1b",
-          "__enabled": true,
-          "Flags": 0,
-          "FogMode": "Enabled",
-          "FogStrength": 1,
-          "LightColor": "0.91373,0.98039,1,1",
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "ShadowBias": 0.0005,
-          "ShadowCascadeCount": 4,
-          "ShadowCascadeSplitRatio": 0.91,
-          "ShadowHardness": 0,
-          "Shadows": true,
-          "SkyColor": "0,0,0,0",
-          "Visualizer": {}
-        }
-      ],
-      "Children": []
     }
   ],
   "SceneProperties": {
@@ -71710,13 +71635,13 @@
       "CustomBounds": false
     },
     "GameObjectSystems": {
-      "Sandbox.Clutter.ClutterGridSystem": {
-        "Storage": {
-          "$blob": "075ce044-fdeb-48b1-b343-cacb9a354861"
-        }
-      },
       "Sandbox.MovieMaker.MovieRecorderSystem": {
         "DisableClientRecording": false
+      },
+      "Sandbox.Clutter.ClutterGridSystem": {
+        "Storage": {
+          "$blob": "91565d0b-920d-4f67-b2cb-188aa3cb6ea7"
+        }
       }
     }
   },
