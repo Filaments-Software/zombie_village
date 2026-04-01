@@ -49,7 +49,7 @@
         {
           "__type": "Sandbox.AmbientOcclusion",
           "__guid": "4ac59660-ded3-4da5-a766-294b51a6dcfd",
-          "__enabled": true,
+          "__enabled": false,
           "Flags": 0,
           "__version": 1,
           "DenoiseMode": "Temporal",
@@ -67,7 +67,7 @@
         {
           "__type": "Sandbox.ScreenSpaceReflections",
           "__guid": "3159a188-3c7d-4a0b-a7ec-32a6f70a9653",
-          "__enabled": true,
+          "__enabled": false,
           "Flags": 0,
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
@@ -68041,7 +68041,7 @@
           ],
           "Children": [
             {
-              "__guid": "b4fb6f7b-8252-4005-b88f-05caa24b626b",
+              "__guid": "afd8ba9f-ca82-4ae0-8cc2-b9d3dca49b62",
               "__version": 2,
               "Flags": 0,
               "Name": "Clothing - y_front_pants_white",
@@ -68058,7 +68058,7 @@
               "Components": [
                 {
                   "__type": "Sandbox.SkinnedModelRenderer",
-                  "__guid": "fe8d3081-0bff-4b3f-a3e9-afaec028f555",
+                  "__guid": "c554514f-5522-4ed6-b14d-514ad71c2c5e",
                   "__enabled": true,
                   "Flags": 0,
                   "AnimationGraph": null,
@@ -71648,6 +71648,47 @@
         }
       ],
       "Children": []
+    },
+    {
+      "__guid": "ff3e01b6-427d-42e7-b865-f3484c3a90e8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Sun",
+      "Position": "-560.0027,237.9867,65.11275",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "light_directional,light",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.DirectionalLight",
+          "__guid": "193974cd-c44a-44c6-8d0f-fcc7298eec1b",
+          "__enabled": true,
+          "Flags": 0,
+          "FogMode": "Enabled",
+          "FogStrength": 1,
+          "LightColor": "0.91373,0.98039,1,1",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ShadowBias": 0.0005,
+          "ShadowCascadeCount": 4,
+          "ShadowCascadeSplitRatio": 0.91,
+          "ShadowHardness": 0,
+          "Shadows": true,
+          "SkyColor": "0,0,0,0",
+          "Visualizer": {}
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {
@@ -71669,6 +71710,11 @@
       "CustomBounds": false
     },
     "GameObjectSystems": {
+      "Sandbox.Clutter.ClutterGridSystem": {
+        "Storage": {
+          "$blob": "075ce044-fdeb-48b1-b343-cacb9a354861"
+        }
+      },
       "Sandbox.MovieMaker.MovieRecorderSystem": {
         "DisableClientRecording": false
       }
