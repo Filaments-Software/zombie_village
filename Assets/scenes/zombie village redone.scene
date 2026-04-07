@@ -18,36 +18,6 @@
       "OwnerTransfer": 1,
       "Components": [
         {
-          "__type": "Sandbox.AmbientOcclusion",
-          "__guid": "4ac59660-ded3-4da5-a766-294b51a6dcfd",
-          "__enabled": true,
-          "Flags": 0,
-          "__version": 1,
-          "DenoiseMode": "Temporal",
-          "FalloffRange": 1,
-          "Intensity": 1,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "Radius": 128,
-          "ThinCompensation": 5
-        },
-        {
-          "__type": "Sandbox.ScreenSpaceReflections",
-          "__guid": "3159a188-3c7d-4a0b-a7ec-32a6f70a9653",
-          "__enabled": true,
-          "Flags": 0,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null
-        },
-        {
           "__type": "Sandbox.Tonemapping",
           "__guid": "be5b6f08-8c17-40b0-b803-18e25f466562",
           "__enabled": true,
@@ -58,7 +28,7 @@
           "ExposureMethod": "RGB",
           "MaximumExposure": 3,
           "MinimumExposure": 1,
-          "Mode": "ACES",
+          "Mode": "HableFilmic",
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
@@ -98,6 +68,155 @@
               "Radius": 10
             }
           }
+        },
+        {
+          "__type": "Sandbox.Bloom",
+          "__guid": "a0d05f9c-b01f-4e72-8896-83abef3c7f13",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 1,
+          "Filter": "Bilinear",
+          "Gamma": 2.2,
+          "Mode": "Additive",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Strength": 0.9541985,
+          "Threshold": 1.2748091,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ColorAdjustments",
+          "__guid": "970206fe-fe3f-4ead-8e46-c8784dd3cee8",
+          "__enabled": true,
+          "Flags": 0,
+          "Blend": 1,
+          "Brightness": 1,
+          "Contrast": 1,
+          "HueRotate": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Saturation": 0.875
+        },
+        {
+          "__type": "Sandbox.ColorGrading",
+          "__guid": "d56ad548-6549-4b7f-9f80-067a554d63dd",
+          "__enabled": true,
+          "Flags": 0,
+          "BlendFactor": 1,
+          "BlueCurve": [
+            {
+              "x": 0,
+              "y": 0.5,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ],
+          "ColorSpace": "None",
+          "ColorTempK": 7295.2754,
+          "GradingMethod": "TemperatureControl",
+          "GreenCurve": [
+            {
+              "x": 0,
+              "y": 0.5,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ],
+          "HueCurve": [
+            {
+              "x": 0,
+              "y": 0.5,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ],
+          "LookupTexture": null,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RedCurve": [
+            {
+              "x": 0,
+              "y": 0.5,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ],
+          "SaturationCurve": [
+            {
+              "x": 0,
+              "y": 0.5,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ],
+          "ValueCurve": [
+            {
+              "x": 0,
+              "y": 0.5,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 1,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ]
         }
       ],
       "Children": []
@@ -17328,7 +17447,7 @@
       },
       "Sandbox.Clutter.ClutterGridSystem": {
         "Storage": {
-          "$blob": "ecbb3b8e-747b-444c-ba92-6ffecaa75ddd"
+          "$blob": "182751ef-674b-4a48-9f91-5ea43069858f"
         }
       }
     }
