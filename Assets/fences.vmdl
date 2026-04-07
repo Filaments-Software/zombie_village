@@ -23,6 +23,7 @@
 				[
 					{
 						_class = "RenderPrimitiveMesh"
+						physics_hint = "All"
 						mesh = 
 						{
 							vertices_stream_data = 
@@ -26014,6 +26015,24 @@
 								},
 							]
 						}
+					},
+				]
+			},
+			{
+				_class = "MaterialGroupList"
+				children = 
+				[
+					{
+						_class = "DefaultMaterialGroup"
+						remaps = 
+						[
+							{
+								from = "materials/hotspots/metal_painted_c_rust_hs.vmat"
+								to = "materials/metal/metal_01a.vmat"
+							},
+						]
+						use_global_default = true
+						global_default_material = "materials/metal/metal_01a.vmat"
 					},
 				]
 			},
