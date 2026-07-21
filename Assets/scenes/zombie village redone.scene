@@ -289,7 +289,7 @@
           "IsTrigger": true,
           "Mesh": {
             "Data": {
-              "$blob": "a936d5c9-2f44-48e8-ab71-8981565ffc03"
+              "$blob": "ed5234bd-1f8e-4463-9e4c-33022652add9"
             },
             "Materials": [
               "materials/nature/blendgrassmud01.vmat"
@@ -5722,7 +5722,7 @@
           "IsTrigger": false,
           "Mesh": {
             "Data": {
-              "$blob": "ec5e222f-7b20-4cf3-a8a4-f3bf3a2f6828"
+              "$blob": "a51b2cdb-847e-46e5-969f-69dd47fb835c"
             },
             "Materials": [
               "materials/dev/reflectivity_30.vmat"
@@ -5778,7 +5778,7 @@
           "IsTrigger": false,
           "Mesh": {
             "Data": {
-              "$blob": "8df71765-6dc9-4887-9e8d-96e0995dacb5"
+              "$blob": "67644fd6-f8d1-44b1-b208-e7fa5c187657"
             },
             "Materials": [
               "materials/dev/reflectivity_30.vmat"
@@ -5821,2023 +5821,6 @@
       "OwnerTransfer": 1,
       "Components": [],
       "Children": [
-        {
-          "__guid": "c246e5f4-b0d4-47b6-a5ee-077751423cea",
-          "__version": 2,
-          "Flags": 0,
-          "Name": "Displacements",
-          "Position": "0,0,0",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkFlags": 0,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [],
-          "Children": [
-            {
-              "__guid": "4633ba8e-1ff5-4224-8cf5-576e78e5abc4",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 0",
-              "Position": "-422.33313,257.066925,-11.4258022",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "d124cee8-5594-4009-963e-9b684549a00e",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "3e720e2d-9068-4778-a386-7be2fb264489"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "a2efd7fc-774d-4629-a39b-af454dd5c9de",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 1",
-              "Position": "-280.74939,258.5,-64.8250427",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "257a23f7-104c-4ed0-a3d7-9e5bdc8f7223",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "4c8d9f1f-0ea3-4b99-88fb-54a4300bbafe"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "a23f2dca-b95c-4bde-841c-7e48eb0c6f22",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 2",
-              "Position": "-864,512,13",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "3326b89a-67f4-4121-89f5-1f2fc506d24e",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "7b890592-a204-4adc-a125-dec8f812af05"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "467736cc-cabc-4e28-a0eb-6d545c78b3a2",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 3",
-              "Position": "-1832,-864,206.897278",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "b8772a81-3fe4-416c-b90f-ba9da6c5a0df",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "9e054054-8115-44b8-a78f-999c7ef40789"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "37d7610c-63af-458b-b3a7-4206d7d7ff94",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 4",
-              "Position": "-864,-864,145.477859",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "23b88f2e-4a1e-4fe9-b680-5e20bbb431c7",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "9edd9c85-ed64-4335-a940-7ee8ff3ee778"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "2f84190c-2ed9-4522-a43d-00a71517a6e7",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 5",
-              "Position": "-1832,160,182.068604",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "d97f11a1-170b-49a1-8a73-868730aff2a3",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "17fa4ac7-016d-41bc-b8bd-152b2b830ac0"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "e4aa4b69-85a6-4f76-aade-2acf3f545562",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 6",
-              "Position": "-1832,1472,174.709732",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "2c6341e8-2826-4f44-b0f9-45b7f092c917",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "803b315b-1109-49b4-9a23-f52efeca8477"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "43c0d46b-d22c-4749-8996-164142a39a6f",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 7",
-              "Position": "-1832,512,185.190079",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "df250748-9d3d-4b07-928a-f642b2ab5655",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "266bf6b4-8282-4e8a-a2d7-d7de944daac7"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "6ebab390-60c1-4683-b06c-a028349d3685",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 8",
-              "Position": "-1832,896,188.624084",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "c55375da-6253-475e-a4d5-460ea46a3121",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "0111fe7e-20de-412f-a962-af5e286cb20b"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "65339c7b-c6b2-409f-bd9b-323f307510ac",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 9",
-              "Position": "388,361.13855,104.319595",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "0e118cae-fa19-40e9-af2b-7c3fcaad0a8c",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "57356534-1e80-482f-9302-edaa29010fb4"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "a1df7b18-1bf5-4f25-938a-b067e3b0d71f",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 10",
-              "Position": "816,364.289032,101.627914",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "35075693-ace8-4b93-a88f-61f4a40a59d6",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "722fcdc6-57ec-4a79-9f42-cbe81f9c4bc1"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "0f0dfa30-aaf0-40e1-b7d5-9936c69d3cc9",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 11",
-              "Position": "504,243.199356,108.079506",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "a4eb2b10-baee-4cdf-978d-6c70c95ba6ed",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "83e87eaa-ca6d-4fdb-ba3d-fd565a5ab416"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "c0910663-00c6-41cd-80cd-a3608969f819",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 12",
-              "Position": "-1832,-288,182.068604",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "7ac28341-e05e-4d6c-a70f-75567898e38b",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "1b17597b-39f4-4167-9bb0-7b83241e6252"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "5ba07b16-bfeb-4423-9a25-6362f16a9dd1",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 13",
-              "Position": "-80,256,-85.78302",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "4f9d0014-5a9c-4e58-9191-7a1087f0f4f7",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "b5a6b84d-5b9e-40ae-867d-e08bfe773e68"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "d4dd0ee6-ddf3-49f3-a476-b3a2f0b91a62",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 14",
-              "Position": "52,256,-8.19250107",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "cdb40a1b-9025-4040-94d8-a57316d8216e",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "367e5cb3-9d77-48e3-b3ae-fce977bdc349"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "5b8cd4dd-9355-4bbb-9712-e45b4422f4cb",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Displacement 15",
-              "Position": "-984,1472,145.854095",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "85c8f5ef-98f3-411e-8ddc-1ce6592989c6",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "626f5506-b370-4d3a-bcfe-978d3b8bbc9a"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            }
-          ]
-        },
-        {
-          "__guid": "f444ec2d-2bb6-4e96-afc1-904a0aa8c255",
-          "__version": 2,
-          "Flags": 0,
-          "Name": "Meshes",
-          "Position": "0,0,0",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkFlags": 0,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [],
-          "Children": [
-            {
-              "__guid": "01657d82-c7af-430a-ac4d-854e49940cd6",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Mesh 0",
-              "Position": "-540,1736,90",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "8a8d58e7-aab2-4c0c-9431-49381aa85e8a",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "1677e223-bba3-4642-8e7b-cac1d30f9fc9"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "43422186-81e3-4d24-89f8-7fb24073e5ea",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Mesh 1",
-              "Position": "-707.998474,160,128",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "57bcae48-55cd-419e-a195-70923f0467e1",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "bcbb35d4-9c4d-4921-a43e-57a84faaafbb"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "e3013ec3-183f-4118-987c-23cc517e6abb",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Mesh 2",
-              "Position": "-1216,544,164",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "6ad5bee6-77ea-45ae-a5d3-16f3d6e42853",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "aeecda7d-494e-4bbc-a441-b5b3e076fa9f"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "11b39954-1429-4c87-948c-dfceb8081e1d",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Mesh 3",
-              "Position": "-1219.99854,83.9981689,149.494644",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "977d646b-3b9d-4190-b00c-af7e62a71380",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "8ff725d2-91af-42bd-9eb4-be64d4213eb7"
-                    },
-                    "Materials": [
-                      "materials/bsp_vertex_color.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "e71b9b84-5a1d-4407-baeb-7eebb9015a19",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Water Mesh",
-              "Position": "-192,256,-56",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "478f60f1-4830-432f-aead-07946159b483",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "None",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "730084cf-e4ee-43f2-9bc7-33f1f216e728"
-                    },
-                    "Materials": [
-                      "materials/bsp_water.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": false,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            }
-          ]
-        },
-        {
-          "__guid": "f9506f9b-955a-4270-bf27-ae2eb532e195",
-          "__version": 2,
-          "Flags": 0,
-          "Name": "Clip Brushes",
-          "Position": "0,0,0",
-          "Rotation": "0,0,0,1",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkFlags": 0,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [],
-          "Children": [
-            {
-              "__guid": "140c9ee4-2990-4b15-b60e-6278b3a32ad5",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 0",
-              "Position": "-1280,995.5,68",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "0e99410e-63a5-482b-8a63-d81c334fde1a",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "c7bfbe5c-004f-41c1-80c6-a107b89a6c09"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "59ebbc34-2622-40ed-a51f-a2ffe5ff6aea",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 1",
-              "Position": "188,284,63.6147461",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "b9b49870-15da-42ac-9742-d52cdb6a2407",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "01dcbaa1-8d30-4dde-91fc-b1020bd4d8f5"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "5aea31b7-0e4b-4dae-aa31-c0435e7a261b",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 2",
-              "Position": "-556,804,504",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "b3026fbd-a33f-4730-873e-df5f21deb6d1",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "ce48751b-c2af-4d2d-9c43-1124df8ed3e2"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "c4a41a97-fba0-43a9-a060-2aec2c197386",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 3",
-              "Position": "-192,516,504",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "b83c483d-ce6d-4eb6-8c67-3be07e04ab3b",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "6ed571ce-5961-484a-b93f-c4a503f24274"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "6513bf72-bbd7-4c0b-a35b-e1a2a13f6005",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 4",
-              "Position": "-440,-4,504",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "16acce84-2b34-451c-b245-e905cf6401b6",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "64bbc457-c712-48aa-8536-3988aa6e2874"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "b6178317-9ac7-4068-93f7-9e427cf7121c",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 5",
-              "Position": "-1120,-416,516",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "43ac99d3-c679-4fa6-9bb9-79c3ea505a2a",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "a662b081-857b-4b29-ad87-3c6fb2d7d7bb"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "55dcb953-b70c-4584-8c18-e02f0596112b",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 6",
-              "Position": "-700,-32,492",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "520db9a5-a1bb-4d53-b564-1f9d5048d3b9",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "da533230-17e1-46ef-860a-21ae82e0b41e"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "cbb53661-1711-43c7-a299-748ef04d4d98",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 7",
-              "Position": "-1504,396,415.790894",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "71d45429-1cfc-49db-8fff-cfc1f326e7cd",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "f8b3c6ed-958d-4596-8e5d-5cdaa134d744"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "6e4f492a-dfd5-4c24-bf17-bba34e775209",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 8",
-              "Position": "-1276,256,512",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "bb1ed725-ae08-4f76-b32e-3c2d6a455d6d",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "b479fde0-f413-430c-982f-20e915071759"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "cae55641-4039-46d8-b244-d13ca3f18afa",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 9",
-              "Position": "-1324,672,512",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "9af6738c-b161-49ab-a7ed-5e28beb3afcf",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "4c1434b0-11d1-413b-bc42-def204689bb0"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "f6e021da-b536-48b0-a15d-e1b90b02615b",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 10",
-              "Position": "-1312,960,512",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "d7acb594-e849-4ac3-9543-0f3f85eae635",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "ec42f97c-aab7-4cfe-ad6b-9fbedf03f3d4"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "19d916c4-66f2-4f03-a3b1-1b060f7cd7b8",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 11",
-              "Position": "-976,1228,415.790955",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "972c261a-773f-45bb-a496-ad3f0148c9d4",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "57c73077-c4d2-4736-9bf9-b18703c04772"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "1da065e8-cc12-4c1c-9ac3-c1609a1e673c",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 12",
-              "Position": "-740,960,451.895508",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "1cc6ea2e-f495-44dc-b516-2be39ac86d7d",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "bf16f509-e6a6-444f-ad47-570431907cda"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "c75a395a-2f05-4e81-abd2-02b24fd40279",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Clip Brush 13",
-              "Position": "-728,796,451.895508",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "cb717c6b-cf4d-45d7-9cdb-017644c89674",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": true,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "da36e038-0a59-4a47-8994-49122eefc0ea"
-                    },
-                    "Materials": [
-                      "materials/tools/toolsclip.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "Off",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            }
-          ]
-        },
         {
           "__guid": "371e9a91-49fe-4dc2-9896-b724c773a819",
           "__version": 2,
@@ -7902,7 +5885,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "53545841-7820-48c6-9bb4-87e90629a2bd"
+                          "$blob": "e7f69ee1-93ae-49cd-8488-1740d69c6d36"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7958,7 +5941,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e16904f6-98e7-482c-a484-9092b0c944a5"
+                          "$blob": "971a78c4-1f94-4901-a8aa-a2adac8724e0"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8014,7 +5997,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f2516f4a-9c09-4aac-846a-ece9ab27a15f"
+                          "$blob": "1e95f7f0-4254-4155-ab4f-6fba2cfa8d31"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8070,7 +6053,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "5ebf322e-8df6-4b18-ada3-67012e04a32c"
+                          "$blob": "3e7cb6fd-5f2a-490d-b05c-2f667cba6567"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8126,7 +6109,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "ed9638da-4a81-423a-b32c-05303786f349"
+                          "$blob": "1e487d49-c836-4c68-aa28-849d39137322"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8182,7 +6165,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "b78db9f9-a0f7-48ff-8077-811c69e8c875"
+                          "$blob": "f9de2f8b-1c63-4728-9c07-6a49d0711fe0"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8238,7 +6221,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "9de67d86-674b-44ff-9900-255e51e9dccf"
+                          "$blob": "0c8b5171-c2b0-4a2d-88b7-ed92f582c503"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8294,7 +6277,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "8d8b14d0-ce6f-457a-84f7-c96ef7bb17e7"
+                          "$blob": "d0224792-d361-40f3-b59b-97913133ef0f"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8350,7 +6333,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "1cbf7410-97c9-48cf-92de-f2f508206505"
+                          "$blob": "9147b267-2f66-43c2-87cf-c605832325e0"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8406,7 +6389,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "c420b4fd-9daf-4f8b-a303-b0cd1cde6860"
+                          "$blob": "41bee9c0-fae9-4756-a92e-f4c10e7863be"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8462,7 +6445,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "71169abf-51b2-4c81-b247-781b945beee0"
+                          "$blob": "d26b9300-d0fe-48f9-bd88-3b2ad1f4f200"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8518,7 +6501,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "fc6c7c82-4e14-4e13-ab57-c9ab5645410a"
+                          "$blob": "4e7798eb-da15-4f57-acf3-5bd8b3ff74a6"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8574,7 +6557,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "a5aa4934-d593-48fd-9048-57fd73002ced"
+                          "$blob": "7e7e75c3-8786-466c-8bf4-eed1a8e5ad88"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8630,7 +6613,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f5047c20-7d34-46f0-94a5-acf6357cfdeb"
+                          "$blob": "d27b5908-ad5e-4903-8784-f2cc0dbba6ff"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8686,7 +6669,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "08e299e2-7f60-4ac1-b1fb-7e303b8aa827"
+                          "$blob": "8953b782-5ce0-4b6b-b9b7-bc4a394d368e"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8742,7 +6725,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "142a1d9e-ba34-47ae-94e1-c85593fa99af"
+                          "$blob": "1042d7d2-d6d7-4a75-8282-51dec2f8e80c"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8798,7 +6781,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "0945fd2b-5af1-40ef-b72c-900ab9c81244"
+                          "$blob": "edc9aae5-8e0d-4456-997c-5392cacb7b9c"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8854,7 +6837,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "40ff5d0f-a055-4f20-a93a-352a78bde7cd"
+                          "$blob": "f944a297-4f48-4d9f-929c-ad62fd165d73"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8910,7 +6893,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "deeb675d-479a-413c-b4e5-689cbbb616d5"
+                          "$blob": "d3985ce3-5745-4fa1-bc12-3464115b2ce2"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -8966,7 +6949,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "bdd8fe3e-8c1d-4b0e-ad92-a8be22f7f714"
+                          "$blob": "65dc1e0b-8890-4d83-9fce-8552e2543ce5"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9022,7 +7005,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "2fb4f5ac-b1c0-4519-9e73-0577df812758"
+                          "$blob": "85389b4c-df2f-4cfe-8fd6-3c404abe7ac6"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9078,7 +7061,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "083f77d0-f034-40e0-9725-ce4ae4fabd8b"
+                          "$blob": "f61cc0bd-e8a5-4788-87d7-60e226e24543"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9134,7 +7117,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "9e0a0ff1-d1e3-47dd-b19f-429d40b5d8fc"
+                          "$blob": "703bcaea-387b-4031-8fba-ad411c2be385"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9190,7 +7173,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "35ac8f6f-fa2b-4b37-9bd8-5016812430f3"
+                          "$blob": "3e49ef4a-7865-47c2-823d-8d305749096a"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9246,7 +7229,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "31976f09-767e-47e4-b641-5fbcb2507406"
+                          "$blob": "5dd17fac-ef89-4fd9-aa67-8c63db7899ae"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9302,7 +7285,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "6d5b1a04-17cf-41cd-99e5-ed8b8693d00a"
+                          "$blob": "0450a084-d7e6-4b65-8f08-79aeae5dd4d5"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9358,7 +7341,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "82156a9b-211e-462d-9ca3-d1135018e366"
+                          "$blob": "3840809e-d144-4db0-a257-7e7efc103191"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9414,7 +7397,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "36393efe-c0db-4a0e-9bd2-f2f7a62a55fd"
+                          "$blob": "1ab1879d-a59f-4e8a-b30e-898d1568cfe8"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9470,7 +7453,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "98452363-b97f-4fd5-b921-dd4ec524063c"
+                          "$blob": "a0d25f37-2279-4d79-a921-831f74e0ec76"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9526,7 +7509,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "7ebea08e-dbd1-40b1-8721-49431c572015"
+                          "$blob": "649eac15-c97e-4280-b7af-5c5d3d5d7d70"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9582,7 +7565,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "1a51eebf-370d-40c6-be51-a609372ef061"
+                          "$blob": "4d9d9afb-1c50-43d0-b77a-948ca44b7c2e"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9638,7 +7621,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f70b1280-fe4b-4cb9-9ac2-ce965819d18d"
+                          "$blob": "9ce5d47f-399e-44a5-9481-c213ae0094c2"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -17837,7 +15820,7 @@
                   "__version": 2,
                   "Flags": 0,
                   "Name": "light_spot",
-                  "Position": "160.5,353,182",
+                  "Position": "144.5,353,182",
                   "Rotation": "0,0.707106769,0,0.707106769",
                   "Scale": "1,1,1",
                   "Tags": "light_spot,light",
@@ -17880,7 +15863,7 @@
                   "__version": 2,
                   "Flags": 0,
                   "Name": "light",
-                  "Position": "159.5,353,181",
+                  "Position": "143.5,353,181",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "light_point,light",
@@ -17920,7 +15903,7 @@
                   "__version": 2,
                   "Flags": 0,
                   "Name": "light_spot",
-                  "Position": "160.5,108,182",
+                  "Position": "144.5,108,182",
                   "Rotation": "0,0.707106769,0,0.707106769",
                   "Scale": "1,1,1",
                   "Tags": "light_spot,light",
@@ -17963,7 +15946,7 @@
                   "__version": 2,
                   "Flags": 0,
                   "Name": "light",
-                  "Position": "159.5,108,181",
+                  "Position": "143.5,108,181",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "light_point,light",
@@ -28794,6 +26777,2185 @@
               ]
             }
           ]
+        },
+        {
+          "__guid": "1fbc519a-f143-4355-ab2c-40c16cc138d4",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Displacements",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [
+            {
+              "__guid": "4481c79a-b21f-438b-bffc-eabde1742e3b",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 0",
+              "Position": "-1788,4096,227",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "1d2267a0-bb2c-4dd3-8265-ff1d57c9d7a0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "c1004856-6562-419c-8b71-f9a255959b4b"
+                    },
+                    "Materials": [
+                      "materials/nature/blenddirtgrass001b.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "8621a5ec-336e-4691-9bd4-380d2449365d",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 1",
+              "Position": "-422.33313,257.066925,-11.4258022",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "1b1d2c63-5995-4054-9567-0b694b913e94",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "04790037-6f38-4c4c-a7ee-49674e35acd5"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_blend_b.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "d75c495c-b1cb-4f17-b006-a347d5c391eb",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 2",
+              "Position": "-280.74939,258.5,-64.8250427",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "fb841ef2-07ac-4c6e-a9df-1c3c583ebe1c",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "52f0ad64-f6d7-4a78-b5d8-019527a61fd1"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_blend_b.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "467ca98b-6c07-43a5-9c0d-340dda74be42",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 3",
+              "Position": "-864,512,13",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "6767d351-1fab-4d9b-afec-1bfc4c2877f6",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "0bab5cf6-b307-40bb-a1b6-0d4b8dba5240"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "75f85570-69f9-43d4-8175-b5ba3a0c0679",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 4",
+              "Position": "-1832,-864,206.897278",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "887b7244-a6ef-4e2c-afc0-5c977234c7e4",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "04a11e49-438b-4fcd-9a0f-1b54053d5712"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "0d92b05e-68a0-470f-83cd-c793e564385b",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 5",
+              "Position": "-864,-864,145.477859",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "5fc629bd-540e-431a-b3ed-796ae65f62bb",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "5511ba5a-36ea-4b9f-b4a7-ca5b4a9b73c4"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "b5c19100-51e7-46ad-8529-4b11e4656adc",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 6",
+              "Position": "-1832,160,182.068604",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "9ac369f3-458e-41b0-ab47-b16be8b1be02",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "0d2569a9-1120-4922-bd13-c4b1bf8816c4"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "18e10c33-eb15-43fe-aa88-115e853a8bf5",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 7",
+              "Position": "-1832,1472,174.709732",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "2d640239-8213-4647-861b-9d36d5c7b98e",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "ee1dedfe-2799-4f57-84a1-c6d0cfb2dfba"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "13765219-aba4-4e6b-ae00-0a552135744b",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 8",
+              "Position": "-1832,512,185.190079",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "f0145eff-07e6-4779-bd95-61a5fce6ef57",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "9f13857f-074a-4bbc-9c3d-59b1604ffd43"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "31d7bf62-183d-4c1f-9567-6d5d64ae99a6",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 9",
+              "Position": "-1832,896,188.624084",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "f99a7a23-98e7-4668-a759-a532a77c97d7",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "ec445e35-9df3-45a0-931d-4406c4c76e8f"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "d895194d-c165-40a5-9369-a57cf472b86a",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 10",
+              "Position": "388,361.13855,104.319595",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "1bb4b9b3-4d72-4fa9-b954-2a502b0839f0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "9546072b-f5fd-41e0-896e-51f1c2cbf8eb"
+                    },
+                    "Materials": [
+                      "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "5b0f4b7d-ed39-49b2-a53b-4255cedabdab",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 11",
+              "Position": "816,364.289032,101.627914",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "7f51fe6a-99ac-41b1-82f7-e59b657a0e77",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "565cc530-0e00-4362-bdce-b4befaad0e45"
+                    },
+                    "Materials": [
+                      "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "85e35ee3-39b5-484f-a4d3-224062be2f8f",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 12",
+              "Position": "504,243.199356,108.079506",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "66aedc1f-7f30-4e2e-aaed-e72bf532fde0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "8f287256-9d35-4bd6-a2b0-e77949969eef"
+                    },
+                    "Materials": [
+                      "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "82bb059b-e7fa-4086-a9b5-f52a3be696ad",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 13",
+              "Position": "-1832,-288,182.068604",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "98deb5c6-d370-4da5-a3b5-ec859655442c",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "a3103e51-9115-41ce-b5dc-06329788673f"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "538e08de-e22b-42cd-a35e-9caf2db200c9",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 14",
+              "Position": "-80,256,-85.78302",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "13e2c0aa-8d2f-458b-b286-bc776676858d",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "0022a290-0628-4d50-a7b8-a201b0f026d1"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_blend_b.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "0a737cf4-88bf-40ae-be7d-b4ca64c72894",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 15",
+              "Position": "52,256,-8.19250107",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "4bc4a8ea-a226-4fa6-8a8f-66291f6abd90",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "5a22fbe6-fc7c-41f6-a3b9-f54b3701df97"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_blend_b.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "b7bc3701-a535-4729-b084-934799f5f736",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Displacement 16",
+              "Position": "-984,1472,145.854095",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "ca48d656-c03a-4220-8fcf-69f94b2211f7",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "72ad4b3e-4f88-4500-aede-411652e44fee"
+                    },
+                    "Materials": [
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            }
+          ]
+        },
+        {
+          "__guid": "21445eb2-8e7b-489d-bbc7-80d1201d7934",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Meshes",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [
+            {
+              "__guid": "42a15c5b-3feb-4788-a58f-c1ad9eebc5c6",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Mesh 0",
+              "Position": "-856,2168,320",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "6bb3f7b6-ff2b-492e-91c3-c7bc4a86aa63",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "869d7e4b-d18a-4257-a3dc-3bbfd5f4e426"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsskybox.vmat",
+                      "materials/nature/treeline001a.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
+                      "materials/brick/brickwall053d.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_wall_002a/textures/t_concrete_wall_002.vmat",
+                      "materials/concrete/concretewall047a.vmat",
+                      "half life 2 rtx/materials/metal/m_metal_wall_070_set/metal_wall_070a.vmat",
+                      "materials/maps/zs_zombie_village/nature/blenddirtgrass001b_wvt_patch.vmat",
+                      "materials/dev/dev_measuregeneric01.vmat",
+                      "materials/plaster/ceiling/ceiling_plaster_03b.vmat",
+                      "materials/maps/zs_zombie_village/metal/metalroof005a_-1056_960_72.vmat",
+                      "materials/metal roof 04.vmat",
+                      "materials/concrete/concretefloor001a.vmat",
+                      "materials/3dtexturesme/glass_blocks_001/glass_blocks_001.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034c.vmat",
+                      "half life 2 rtx/materials/tile/m_tile_wall_009_set/m_tilewall009b.vmat",
+                      "half life 2 rtx/materials/tile/m_tile_floor_009_set/m_tilefloor009a.vmat",
+                      "half life 2 rtx/materials/tile/tile_floor_011_set/tilefloor011a.vmat",
+                      "materials/grass/floor_grass_dirt_blend_b.vmat",
+                      "materials/hotspots/wood_blend_wood_wetrotten_a_hs.vmat",
+                      "materials/stone/tile/stone_brick_tile_02_dirty.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048i.vmat",
+                      "half life 2 rtx/materials/metal/m_metal_wall_014a/t_metal_wall_014a.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048b.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014a.vmat",
+                      "materials/wood/woodfloor005a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "8d8a8b70-7b65-432b-ae1e-9e326b9a9918",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Mesh 1",
+              "Position": "-1024,352,320",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "0cc7aa5c-8ee6-4610-8018-0c8041607e83",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "146e8f77-4051-4598-ac75-9509ae16c2e4"
+                    },
+                    "Materials": [
+                      "materials/wood/woodfloor005a.vmat",
+                      "half life 2 rtx/materials/metal/m_metal_wall_066_set/metal_wall_066a.vmat",
+                      "materials/brick/brickwall053d.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_wall_020a/m_concrete_wall_020.vmat",
+                      "materials/maps/zs_zombie_village/metal/metalroof005a_-720_928_72.vmat",
+                      "materials/concrete/concretefloor008a.vmat",
+                      "half life 2 rtx/materials/metal/m_metal_wall_014a/t_metal_wall_014a.vmat",
+                      "materials/metal/metaltruss022a.vmat",
+                      "materials/metal roof 04.vmat",
+                      "materials/concrete/concretewall047a.vmat",
+                      "materials/grass/floor_grass_dirt_blend_b.vmat",
+                      "materials/wood/woodfloor006a.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
+                      "materials/maps/zs_zombie_village/brick/brickwall031b_-424_256_72.vmat",
+                      "materials/tools/toolsskybox.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048i.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_wall_002a/textures/t_concrete_wall_002.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048b.vmat",
+                      "materials/plaster/plasterwall034d.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_shelf_001a/woodshelf001a.vmat",
+                      "materials/wood/woodshelf001a.vmat",
+                      "materials/maps/zs_zombie_village/brick/brickwall031b_48_256_72.vmat",
+                      "materials/stone/tile/stone_brick_tile_02_dirty.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat",
+                      "materials/wood/woodwall011a.vmat",
+                      "materials/plaster/plasterwall018c.vmat",
+                      "materials/wood/woodwall009a.vmat",
+                      "materials/maps/zs_zombie_village/wood/woodfloor007a_-1256_256_72.vmat",
+                      "materials/maps/zs_zombie_village/wood/woodfloor007a_-1272_312_200.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_055_set/m_brick_wall_055a.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
+                      "materials/generic/carpet_b.vmat",
+                      "materials/concrete/concretefloor001a.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018b.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wallpaper_set_1/plasterwallpaper_005a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "087e74ec-239e-4224-ae70-628a7572b850",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Mesh 2",
+              "Position": "-1536,928,384",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "b4d95db0-9557-4146-bec8-95a7c713f616",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "56bde96e-03b5-4116-acaa-10a8ef339081"
+                    },
+                    "Materials": [
+                      "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
+                      "materials/metal roof 04.vmat",
+                      "materials/tools/toolsskybox.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018b.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat",
+                      "half life 2 rtx/materials/tile/m_tile_floor_009_set/m_tilefloor009a.vmat",
+                      "half life 2 rtx/materials/tile/m_tile_wall_009_set/m_tilewall009b.vmat",
+                      "materials/plaster/ceiling/ceiling_plaster_03b.vmat",
+                      "materials/maps/zs_zombie_village/wood/woodstair002b_-1312_968_200.vmat",
+                      "materials/brick/brickwall053d.vmat",
+                      "materials/brick/brickwall021a.vmat",
+                      "materials/maps/zs_zombie_village/tile/tilewall009b_-1312_912_72.vmat",
+                      "materials/generic/carpet_b.vmat",
+                      "materials/concrete/concretefloor001a.vmat",
+                      "materials/wood/woodfloor006a.vmat",
+                      "materials/concrete/damage/concrete_damaged_02.vmat",
+                      "materials/plaster/plasterwall035c.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wallpaper_set_1/plasterwallpaper_005a.vmat",
+                      "materials/concrete/concreteceiling002a.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_wall_028a/m_wood_wall_028a.vmat",
+                      "materials/maps/zs_zombie_village/wood/woodfloor007a_-1272_312_200.vmat",
+                      "materials/stone/tile/stone_brick_tile_02_dirty.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_055_set/m_brick_wall_055a.vmat",
+                      "materials/plaster/plasterwall018c.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_floor_002_set/m_wood_stair_002c.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "3c91a399-fe9e-4841-91da-8b376cd4e1ac",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Mesh 3",
+              "Position": "-1640,352,381.494629",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "dafea622-d794-44d4-ae45-8b92ceffc694",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "a4c332e2-c039-40be-92f7-a93ba28ae3e7"
+                    },
+                    "Materials": [
+                      "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
+                      "materials/plaster/plasterwall018c.vmat",
+                      "materials/maps/zs_zombie_village/wood/woodfloor007a_-1272_312_200.vmat",
+                      "materials/wood/woodwall009a.vmat",
+                      "materials/maps/zs_zombie_village/wood/woodfloor007a_-1256_256_72.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
+                      "materials/tools/toolsskybox.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
+                      "materials/brick/brickwall053d.vmat",
+                      "materials/metal roof 04.vmat",
+                      "materials/stone/tile/stone_brick_tile_02_dirty.vmat",
+                      "materials/wood/woodwall011a.vmat",
+                      "materials/wood/woodfloor002a.vmat",
+                      "materials/wood/woodfloor006a.vmat",
+                      "materials/plaster/plasterwall034d.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
+                      "materials/wood/woodshelf001a.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "2632e3d0-eacc-4419-bea7-15c503aaddac",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Water Mesh",
+              "Position": "-192,256,-56",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "06ddc3ce-1089-4dd8-8c1d-b8a00e6b4ed2",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "None",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "aa802c48-a362-4fcd-9109-7db2e7bdf27c"
+                    },
+                    "Materials": [
+                      "materials/water/water_canal.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": false,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            }
+          ]
+        },
+        {
+          "__guid": "92b5be12-f608-49eb-88c0-b439cd1b1586",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Clip Brushes",
+          "Position": "0,0,0",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [
+            {
+              "__guid": "f0e5b094-516e-4b98-9c14-84941571aa01",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 0",
+              "Position": "-1280,995.5,68",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "50347c38-5099-463e-a050-d92f8444b6b7",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "dd7215b1-2966-482a-9855-1b3b2956a36d"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "8cac7fda-ef1a-498e-86e2-45df214ee0d5",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 1",
+              "Position": "188,284,63.6147461",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "e19f7092-0172-4396-8365-fd997db75949",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "30802e38-a014-4476-bc18-0066b3b83fcc"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "175c8748-da03-49dc-819e-117617740a9b",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 2",
+              "Position": "-556,804,504",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "7ea1cbb2-bffa-43bb-b76f-7e9788507c32",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "fcb33250-0d08-476c-b1a4-e1eba9e82b92"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "96c44f59-dc56-4873-a954-79df0f26ea12",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 3",
+              "Position": "-192,516,504",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "e80e622e-356d-4224-b972-1d24d46217ff",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "d9b1c32f-672d-4070-88b1-b61755de9420"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "c7f74e14-da89-4743-a869-dc169f31b241",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 4",
+              "Position": "-440,-4,504",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "ea5f2ada-5bd1-47d1-9dde-71a97178b3cd",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "7add0a1c-387d-4a5c-8dc8-3fb56758b21d"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "df8b2a8d-2f65-4ea0-94e7-e69fe4e7fe55",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 5",
+              "Position": "-1120,-416,516",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "434b21b3-b91e-40d8-a690-04fb6e70e377",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "ece1a2f5-6afc-49c5-a334-4b5ef967758f"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "61ca4f84-24c7-4a1f-86ed-e291e04a452f",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 6",
+              "Position": "-700,-32,492",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "2ea16c24-1bfc-4d94-91ca-ba4073f5a0e3",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "4f13f2b5-6525-4cf2-905e-94f0854a19ba"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "e406db5e-ddb9-436d-826c-13f8ec504094",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 7",
+              "Position": "-1504,396,415.790894",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "4a7d9291-0484-4ee2-8550-3cc309109784",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "d54797f4-6573-4c14-8de9-b8677baab11b"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "eb275117-065f-48f0-9639-7e709d3c2241",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 8",
+              "Position": "-1276,256,512",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "03807c74-53da-4a7b-b564-3a5638b8ccb0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "d21ee0e6-62a0-4055-a41f-79c772531aee"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "e3166051-9dbd-4dbc-a343-17af1a800f3b",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 9",
+              "Position": "-1324,672,512",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "046d27a0-1b69-4441-9f53-3d85c491b587",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "5f349d48-04bd-4b6c-9064-611fd6b8cd25"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "c46d8d42-3d91-4e1a-a8d9-fa531622e8ff",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 10",
+              "Position": "-1312,960,512",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "46286a49-c79b-4b6a-ac0e-2832f5a1ab43",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "7a6dde26-8a71-4f75-943a-304dace54091"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "b04a2cbb-e7a1-4c47-ac7a-020d23d121ad",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 11",
+              "Position": "-976,1228,415.790955",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "feb0c2df-5a87-456f-b3c1-cc095775f6cb",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "0737e698-d863-4c6f-916f-d7dbc2122a6f"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "89e94d38-d31e-43fc-80e0-147392a4b1dd",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 12",
+              "Position": "-740,960,451.895508",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "fa9e85fd-5145-4b30-aa1d-b47231dec524",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "487bb483-de3b-4582-bc62-cf66410af69d"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "0a84fd05-efe8-4610-8b94-10a7a3bf8603",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Clip Brush 13",
+              "Position": "-728,796,451.895508",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "42fdb8bc-6317-4c75-b4c4-434a2c676a92",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": true,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "96b98f43-2063-47ea-88e2-3f2f73d100ab"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "Off",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 0,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            }
+          ]
         }
       ]
     }
@@ -28842,17 +29004,23 @@
   "Description": null,
   "__references": [
     "additionproject.shelf_01#12698",
+    "drakefruit.glass_blocks_001#20452",
     "facepunch.bed_frame_02#45168",
     "facepunch.binbag_a2#17182",
     "facepunch.binbag_a3#17183",
     "facepunch.binbag_pile_a2#17187",
     "facepunch.burger_box#143550",
     "facepunch.cabinet_a3#143428",
+    "facepunch.carpet_b#85498",
+    "facepunch.ceilingplaster03#291715",
     "facepunch.coffeetablea#143495",
     "facepunch.concretebarrier_damaged#150623",
+    "facepunch.concretedamaged02#293120",
     "facepunch.couch#139679",
     "facepunch.debris_cinderblock_chunk_1#143354",
     "facepunch.debris_concrete_chunk_07#143362",
+    "facepunch.floor_grass_dirt_leaves_blend_a#292971",
+    "facepunch.floorgrassdirtblendb#293183",
     "facepunch.flourbag_crumple#143350",
     "facepunch.fold_const_sign#108397",
     "facepunch.fridge#143283",
@@ -28872,6 +29040,7 @@
     "facepunch.plywood_stack#143460",
     "facepunch.road_sign_round_complete#28916",
     "facepunch.sconce_wall_light#143406",
+    "facepunch.stonebricktile02dirty#291676",
     "facepunch.storage_box_01_base#143489",
     "facepunch.storage_box_02_base#143491",
     "facepunch.storage_box_02#43565",
@@ -28884,6 +29053,7 @@
     "facepunch.water_drum_01#123277",
     "facepunch.wet_floor_sign#143534",
     "facepunch.wheely_bin#143949",
+    "facepunch.wood_blend_wood_wetrotten_a_hs#291837",
     "facepunch.wooden_chair_a#43573",
     "facepunch.wooden_crate_01#143436",
     "facepunch.wooden_crate#143950",
@@ -28891,10 +29061,17 @@
     "fdd.fridge#35317",
     "foam.metalshelf#56265",
     "fss.bloodsigil#306296",
+    "gbonn.metalroof04#49291",
     "pcjr.trafficcone#4729",
     "polyhaven.kloofendal_overcast_puresky#29859",
     "smallboxstudio.sinka#113166",
     "twothieves.blendgrassmud01#121725",
+    "twothieves.brickwall009a#159431",
+    "twothieves.brickwall014a#159430",
+    "twothieves.brickwall014l#159427",
+    "twothieves.cliffface001a#159446",
+    "twothieves.concreteceiling004a#159132",
+    "twothieves.concretewall047a#121742",
     "twothieves.controlroomchair001a#121648",
     "twothieves.controlroomdesk001a#118494",
     "twothieves.controlroomstoragecloset001b#121646",
@@ -28903,8 +29080,27 @@
     "twothieves.door01left03#118727",
     "twothieves.door01left04#118721",
     "twothieves.door01left05#118723",
+    "twothieves.mbrickwall031b#159435",
+    "twothieves.mbrickwall048b#159439",
+    "twothieves.mbrickwall048i#159122",
+    "twothieves.mbrickwall055a#159127",
+    "twothieves.mconcretewall020#159180",
+    "twothieves.metalwall066a#159269",
+    "twothieves.metalwall070a#159275",
+    "twothieves.mplasterwall018b#159348",
+    "twothieves.mplasterwall034c#159320",
+    "twothieves.mtilefloor009a#159378",
+    "twothieves.mtilewall009b#159394",
+    "twothieves.mwoodstair002c#159411",
+    "twothieves.mwoodwall028a#159418",
+    "twothieves.plasterwallpaper005a#159299",
     "twothieves.pushcart01a#121693",
     "twothieves.pushcart01b#121688",
+    "twothieves.tconcretefloor013a#159134",
+    "twothieves.tconcretewall002#159160",
+    "twothieves.tilefloor011a#137766",
+    "twothieves.tmetalwall014a#159252",
+    "twothieves.woodshelf001a#159412",
     "viasoundcorner.hl2_door_open#19085",
     "viasoundcorner.hl2_door_soft_close#19084"
   ],
