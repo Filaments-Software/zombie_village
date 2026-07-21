@@ -1,9 +1,33 @@
 ﻿namespace BspImport.Builder;
 
+using BspImport.Builder.Entities;
+using System.Threading;
+using System.Threading.Tasks;
+
 public partial class MapBuilder
 {
-	private static HashSet<string> EntityClassBlacklist = new()
+	/// <summary>
+	/// Register common entity class handlers
+	/// </summary>
+	private void SetupEntityHandlers()
 	{
+		Handlers.Clear();
+
+		Handlers.Add( "prop_static", BaseEntities.HandleStaticPropEntity );
+		Handlers.Add( "prop_physics", BaseEntities.HandlePhysicsPropEntity );
+		Handlers.Add( "prop_dynamic", BaseEntities.HandleDynamicPropEntity );
+		Handlers.Add( "info_player_start", BaseEntities.HandlePlayerStartEntity );
+		Handlers.Add( "light", BaseEntities.HandleLightEntity );
+		Handlers.Add( "light_spot", BaseEntities.HandleSpotLightEntity );
+		Handlers.Add( "light_environment", BaseEntities.HandleLightEnvironmentEntity );
+	}
+
+	private readonly Dictionary<string, Action<GameObject, LumpEntity, GameObject, BuildSettings>> Handlers = new();
+
+	// TODO: add filter system including target game so these rules can be split up
+	private List<string> EntityClassBlacklist = new()
+	{
+				"worldspawn",
 				"info_node",
 				"info_node_air",
 				"env_sun",
@@ -44,149 +68,201 @@ public partial class MapBuilder
 				"game_intro_viewpoint",
 				"info_player_terrorist",
 				"info_player_counterterrorist",
+				"func_areaportalwindow"
 	};
 
+	private bool IsAllowedEntity( LumpEntity ent )
+	{
+		if ( ent.ClassName is null || EntityClassBlacklist.Contains( ent.ClassName ) )
+			return false;
+
+		if ( ent.ClassName.Contains( "logic" ) )
+			return false;
+
+		var isModel = BaseEntities.IsModelEntity( ent );
+
+		var leafIndex = TreeParse.FindLeafIndex( ent.Position );
+		var leafArea = Context.Leafs![leafIndex].Area;
+
+		var cullSkyboxModel = isModel && Context.BuildSettings.CullSkybox ? Context.SkyboxAreas.Contains( leafArea ) : false;
+		var cullModel = isModel ? !Context.BuildSettings.LoadModels : false;
+		return !cullModel && !cullSkyboxModel;
+	}
+
 	/// <summary>;
-	/// Build entities parsed from entity lump and static props
+	/// Build entities parsed from entity lump and static props. Does not include brush entities.
 	/// </summary>
-	protected virtual void BuildEntities( GameObject parent )
+	protected virtual async Task BuildEntities( GameObject _parent, IProgressSection progress, int entitiesPerFrame, CancellationToken token )
 	{
 		if ( Context.Entities is null )
 			return;
 
-		var entityParent = new GameObject( parent, true, "entities" );
+		// for deduplicating "unhandled entity" messages
 		var unhandledEntities = new HashSet<string>();
 
-		foreach ( var ent in Context.Entities )
+		if ( token.IsCancellationRequested )
+			return;
+
+		Log.Info( "Building Entities..." );
+		progress.Title = "Building Entities...";
+
+		var brushEntities = Context.Entities.Where( ent => ent.IsBrushEntity && IsAllowedEntity( ent ) );
+		var pointEntities = Context.Entities.Where( ent => !ent.IsBrushEntity && IsAllowedEntity( ent ) );
+
+		int total = brushEntities.Count() + pointEntities.Count();
+		int count = 0;
+
+		progress.TotalCount = total;
+		progress.Current = count;
+
+		if ( brushEntities.Any() )
 		{
-			if ( ent.ClassName is null )
-				continue;
+			var parent = new GameObject( _parent, true, "Mesh Entities" );
 
-			// don't do shit with the worldspawn ent
-			if ( ent.ClassName == "worldspawn" )
-				continue;
+			progress.Subtitle = $"Building {brushEntities.Count()} Mesh Entities...";
 
-			// skip logic entities
-			if ( ent.ClassName.Contains( "logic" ) )
-				continue;
-
-
-
-			// skip some useless entities
-			if ( EntityClassBlacklist.Contains( ent.ClassName ) )
-				continue;
-
-			// props and brush entities
-			if ( ent.Model is not null )
+			foreach ( var ent in brushEntities )
 			{
-				HandleModelEntity( ent, entityParent );
-			}
-			else
-			{
-				var targetname = ent.GetValue( "targetname" ) ?? ent.ClassName;
+				if ( token.IsCancellationRequested )
+					return;
 
-				switch ( ent.ClassName )
+				if ( ent.ClassName is null )
+					continue;
+
+				// ... so we can gurantee they get their meshes
+				var meshObj = CreateBrushEntity( ent, parent );
+
+				count++;
+				progress.Current = count;
+
+				if ( !meshObj.IsValid() )
+					continue;
+
+				// try to find handlers based on classname
+				if ( Handlers.TryGetValue( ent.ClassName, out var handler ) )
 				{
-					case "info_player_start":
-						{
-							var playerStart = new GameObject( entityParent, true, targetname );
-							playerStart.WorldPosition = ent.Position;
-							playerStart.WorldRotation = ent.Angles.ToRotation();
-							playerStart.Components.Create<SpawnPoint>();
-						}
-						break;
+					// apply class components via registered handler
+					handler.Invoke( meshObj, ent, parent, Context.BuildSettings );
+				}
+				else
+				{
+					if ( !unhandledEntities.Contains( ent.ClassName ) )
+					{
+						unhandledEntities.Add( ent.ClassName );
+						Log.Warning( $"unhandled entity class: {ent.ClassName}" );
+					}
+				}
 
-					case "light":
-						{
-							var lightObj = new GameObject( entityParent, true, targetname );
-							lightObj.WorldPosition = ent.Position;
+				if ( count % entitiesPerFrame == 0 )
+				{
+					await GameTask.Yield();
+				}
+			}
+		}
 
-							var light = lightObj.Components.Create<PointLight>();
+		if ( token.IsCancellationRequested )
+			return;
 
-							// fetch qattenuation and distance
-							light.Attenuation = ent.GetValue( "_quadratic_attn" )?.ToFloat() ?? 1f;
-							var distance = ent.GetValue( "_distance" )?.ToInt();
-							if ( distance is not null && distance != 0 )
-								light.Radius = distance.Value;
+		if ( pointEntities.Any() )
+		{
+			var parent = new GameObject( _parent, true, "Point Entities" );
 
-							// fetch color
-							var lightString = ent.GetValue( "_light" );
-							var colorVec = lightString is not null ? Vector4.Parse( ent.GetValue( "_light" ) ) : new Vector4( 1.0f );
-							var color = Color.FromBytes( (int)colorVec.x, (int)colorVec.y, (int)colorVec.z );
-							light.LightColor = color.WithAlpha( 1.0f );
+			progress.Subtitle = $"Building {pointEntities.Count()} Point Entities...";
 
-						}
-						break;
+			foreach ( var ent in pointEntities )
+			{
+				if ( token.IsCancellationRequested )
+					return;
 
-					case "light_environment":
-						{
-							var sunObj = new GameObject( entityParent, true, targetname );
-							sunObj.WorldPosition = ent.Position;
-							var pitch = ent.GetValue( "pitch" )?.ToFloat() ?? ent.Angles.pitch;
-							var forward = ent.Angles.WithPitch( pitch ).ToRotation().Forward;
-							sunObj.WorldRotation = Rotation.LookAt( -forward );
+				if ( ent.ClassName is null )
+					continue;
 
-							var light = sunObj.Components.Create<DirectionalLight>();
+				// try to find handlers based on classname
+				if ( Handlers.TryGetValue( ent.ClassName, out var handler ) )
+				{
+					var newObj = CreatePointEntity( ent, parent );
 
-							// fetch color
-							var lightString = ent.GetValue( "_light" );
-							var colorVec = lightString is not null ? Vector4.Parse( ent.GetValue( "_light" ) ) : new Vector4( 1.0f );
-							var color = Color.FromBytes( (int)colorVec.x, (int)colorVec.y, (int)colorVec.z );
-							light.LightColor = color.WithAlpha( 1.0f );
-						}
-						break;
+					// apply class components via registered handler
+					handler.Invoke( newObj, ent, parent, Context.BuildSettings );
+				}
+				else
+				{
+					if ( !unhandledEntities.Contains( ent.ClassName ) )
+					{
+						unhandledEntities.Add( ent.ClassName );
+						Log.Warning( $"unhandled entity class: {ent.ClassName}" );
+					}
+				}
 
-					default:
-						if ( !unhandledEntities.Contains( ent.ClassName ) )
-						{
-							unhandledEntities.Add( ent.ClassName );
-							Log.Warning( $"unhandled entity class: {ent.ClassName}" );
-						}
-						break;
+				// unhandled entities still count towards total
+				count++;
+				progress.Current = count;
+
+
+				if ( count % entitiesPerFrame == 0 )
+				{
+					await GameTask.Yield();
 				}
 			}
 		}
 	}
 
-	private void HandleModelEntity( LumpEntity ent, GameObject parent )
+	/// <summary>
+	/// Create a basic point entity with Position and Rotation.
+	/// </summary>
+	/// <param name="ent"></param>
+	/// <param name="parent"></param>
+	/// <returns></returns>
+	private static GameObject CreatePointEntity( LumpEntity ent, GameObject parent )
 	{
-		if ( ent.ClassName is null || ent.Model is null )
-			return;
+		var obj = new GameObject( parent, true, ent.TargetName );
+		obj.WorldPosition = ent.Position;
+		obj.WorldRotation = ent.Angles.ToRotation();
 
-		if ( ent.Model.StartsWith( '*' ) )
-		{
-			var brushEntity = new GameObject( true, ent.ClassName );
-			brushEntity.SetParent( parent );
-			brushEntity.WorldPosition = ent.Position;
-			brushEntity.WorldRotation = ent.Angles.ToRotation();
-
-			var propComponent = brushEntity.Components.Create<Prop>();
-			var modelIndex = int.Parse( ent.Model.TrimStart( '*' ) );
-			var polyMesh = Context.CachedPolygonMeshes?[modelIndex];
-
-			if ( polyMesh is null )
-				return;
-
-			propComponent.Model = polyMesh!.Rebuild();
-
-			propComponent.IsStatic = true;
-		}
-		else
-		{
-			if ( !Context.Settings.LoadModels )
-				return;
-
-			var staticProp = new GameObject( true, ent.ClassName );
-			staticProp.SetParent( parent );
-			staticProp.WorldPosition = ent.Position;
-			staticProp.WorldRotation = ent.Angles.ToRotation();
-
-			var propComponent = staticProp.Components.Create<Prop>();
-
-			var model = Model.Load( ent.Model!.Replace( ".mdl", ".vmdl" ) );
-			propComponent.Model = (model is null || model.IsError) ? Model.Error : model;
-
-			propComponent.IsStatic = ent.ClassName.Contains( "static" );
-		}
+		return obj;
 	}
+
+	/// <summary>
+	/// Creates a GameObject based on a brush entity. If the entity doesn't have a valid model this will return null.
+	/// </summary>
+	/// <param name="ent"></param>
+	/// <param name="parent"></param>
+	/// <returns></returns>
+	private GameObject? CreateBrushEntity( LumpEntity ent, GameObject parent )
+	{
+		if ( ent.Model is null || !Context.BuildSettings.ImportEntities )
+			return null;
+
+		var modelIndex = int.Parse( ent.Model.TrimStart( '*' ) );
+		var polyMesh = Context.CachedPolygonMeshes?[modelIndex];
+
+		if ( polyMesh is null )
+			return null;
+
+		var brushEntity = CreatePointEntity( ent, parent );
+
+		var meshComponent = brushEntity.Components.Create<MeshComponent>();
+
+		if ( ent.ClassName!.Contains( "trigger" ) )
+		{
+			meshComponent.Tags.Add( "trigger" );
+			meshComponent.IsTrigger = true;
+			meshComponent.HideInGame = true;
+
+			foreach ( var face in polyMesh.FaceHandles )
+			{
+				polyMesh.SetFaceMaterial( face, "materials/tools/toolstrigger.vmat" );
+			}
+		}
+		meshComponent.Mesh = polyMesh;
+
+		CenterMeshOrigin( meshComponent );
+
+		//var propComponent = brushEntity.Components.Create<Prop>();
+		//propComponent.Model = polyMesh.Rebuild();
+		//propComponent.IsStatic = true;
+
+		return brushEntity;
+	}
+
 }

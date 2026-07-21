@@ -6,14 +6,15 @@ public class FaceLump : BaseLump
 
 	protected override void Parse( BinaryReader reader )
 	{
-		// each face is 56 bytes
-		var faceCount = reader.GetLength() / 56;
+		var structReaders = Context.FormatDescriptor.GetStructReaders( Context.BspVersion );
 
+		// Use the format descriptor's face size, e.g. 56 bytes for v20+, 104 for VTMB v17.
+		var faceCount = reader.GetLength() / structReaders.FaceStructSize;
 		var faces = new Face[faceCount];
 
 		for ( int i = 0; i < faceCount; i++ )
 		{
-			faces[i] = reader.ReadFace();
+			faces[i] = structReaders.ReadFace( reader );
 		}
 
 		//Log.Info( $"FACES: {faces.Count()}" );
@@ -28,15 +29,17 @@ public struct Face
 	public short EdgeCount;
 	public short TexInfo;
 	public short DisplacementInfo;
+	public short SurfaceFogVolumeIndex;
 	public float Area;
 	public int OriginalFaceIndex;
 
-	public Face( int firstEdge, short edgeCount, short texInfo, short dispInfo, float area, int oFace )
+	public Face( int firstEdge, short edgeCount, short texInfo, short dispInfo, short surfaceFogVolumeID, float area, int oFace )
 	{
 		FirstEdge = firstEdge;
 		EdgeCount = edgeCount;
 		TexInfo = texInfo;
 		DisplacementInfo = dispInfo;
+		SurfaceFogVolumeIndex = surfaceFogVolumeID;
 		Area = area;
 		OriginalFaceIndex = oFace;
 	}
@@ -46,19 +49,46 @@ public struct Face
 	/// </summary>
 	/// <param name="context">The Context to take the texInfo etc. from.</param>
 	/// <returns>The name of the texture taken from context.TexDataStringData.</returns>
-	public string? GetFaceMaterial( ImportContext context )
+	public string? GetMaterialName( ImportContext context )
 	{
+		if ( context.TexInfo is null || TexInfo < 0 || TexInfo >= context.TexInfo.Length )
+			return null;
+
 		// get texture/material for face
-		var texData = context.TexInfo?[TexInfo].TexData;
+		var texData = context.TexInfo[TexInfo].TexData;
+		if ( context.TexData is null || texData < 0 || texData >= context.TexData.Length )
+			return null;
+
+		var stringTableIndex = context.TexData[texData].NameStringTableIndex;
+		if ( context.TexDataStringTable is null || stringTableIndex < 0 || stringTableIndex >= context.TexDataStringTable.Length )
+			return null;
+
+		var stringDataIndex = context.TexDataStringTable[stringTableIndex];
+		return context.TexDataStringData?.FromStringTableIndex( stringDataIndex ).ToLower() ?? null;
+	}
+
+	public Vector3 GetReflectivity( ImportContext context )
+	{
+		var texDataIndex = context.TexInfo?[TexInfo].TexData;
+
+		if ( texDataIndex is null )
+			return Vector3.One;
+
+		var texData = context.TexData?[texDataIndex.Value];
 
 		if ( texData is null )
-			return null;
+			return Vector3.One;
 
-		var stringTableIndex = context.TexDataStringTable?[texData.Value];
+		return texData.Value.Reflectivity;
+	}
 
-		if ( stringTableIndex is null )
-			return null;
+	public SurfaceFlags GetSurfaceFlags( ImportContext context )
+	{
+		var texInfo = context.TexInfo?[TexInfo];
 
-		return context.TexDataStringData.FromStringTableIndex( stringTableIndex.Value ).ToLower();
+		if ( texInfo is null )
+			return 0;
+
+		return texInfo.Value.Flags;
 	}
 }

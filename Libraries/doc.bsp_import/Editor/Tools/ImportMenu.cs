@@ -1,6 +1,6 @@
-﻿namespace BspImport;
+﻿namespace BspImport.Tools;
 
-public static class Main
+public static class ImportMenu
 {
 	/// <summary>
 	/// Main entry point for the tool. Prompt user to import a bsp file.
@@ -18,26 +18,21 @@ public static class Main
 		canvas.Layout.Margin = 16;
 		canvas.Layout.Spacing = 4;
 
-		var newSettings = new ImportSettings();
+		var newSettings = new BuildSettings();
 
 		var cookieString = "bsp-import.last-imported-bsp";
 		var settings = Game.Cookies.Get( cookieString, newSettings );
 
 		var ps = new ControlSheet();
-		ps.AddProperty( settings, x => x.FilePath );
-		ps.AddProperty( settings, x => x.ChunkSize );
-		ps.AddProperty( settings, x => x.LoadMaterials );
-		ps.AddProperty( settings, x => x.LoadModels );
-		ps.AddProperty( settings, x => x.ImportEntities );
-		ps.AddProperty( settings, x => x.ImportToolMaterials );
-		ps.AddProperty( settings, x => x.ImportWorldGeometry );
+		ps.AddObject( settings.GetSerialized() );
 
 		canvas.Layout.Add( ps );
+		canvas.Layout.AddStretchCell();
 
 		var btn = new Button( "Import", canvas );
 		btn.MouseClick += () =>
 		{
-			Game.Cookies.Set<ImportSettings>( cookieString, settings );
+			Game.Cookies.Set<BuildSettings>( cookieString, settings );
 			DecompileAndImport( settings );
 			window.Close();
 		};
@@ -52,16 +47,15 @@ public static class Main
 	/// Read bsp byte data, decompile into ImportContext, parse and Build the map geometry and entities into the s&box scene.
 	/// </summary>
 	/// <param name="file"></param>
-	private static void DecompileAndImport( ImportSettings settings )
+	private static void DecompileAndImport( BuildSettings settings )
 	{
-		var data = Editor.FileSystem.Content.ReadAllBytes( settings.FilePath );
-		var name = Path.GetFileName( settings.FilePath );
-		var context = new ImportContext( name, data.ToArray(), settings );
-		context.Decompile();
-		context.Build();
+		var path = settings.FilePath;
+		var data = Editor.FileSystem.Content.ReadAllBytes( path );
+		var name = Path.GetFileName( path );
 
-		var repoURL = "https://github.com/DoctorGurke/sbox-bsp-import";
-		Log.Info( $"Report bugs or contribute @{repoURL}" );
-		Log.Info( "Imported Source 1 BSP File using sbox-bsp-import by DoctorGurke" );
+		var context = new ImportContext( name, data.ToArray() );
+		context.Decompile();
+		context.Build( settings );
 	}
 }
+

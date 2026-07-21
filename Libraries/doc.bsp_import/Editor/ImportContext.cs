@@ -1,18 +1,22 @@
 ﻿using BspImport.Builder;
+using BspImport.Decompiler.Formats;
+using BspImport.Decompiler.Formats.Descriptors;
 
 namespace BspImport;
 
 public class ImportContext
 {
-	public ImportContext( string name, byte[] data, ImportSettings settings )
+	public ImportContext( string name, byte[] data )
 	{
 		Name = name;
 		Data = data;
-		Settings = settings;
 
 		Lumps = new BaseLump[64];
 		Geometry = new();
-		CachedMaterials = new();
+
+		// Start as unknown; MapDecompiler will assign the correct descriptor
+		// after reading the BSP header version (and optionally refining via entities).
+		FormatDescriptor = UnknownBspFormatDescriptor.Instance;
 	}
 
 	/// <summary>
@@ -27,21 +31,42 @@ public class ImportContext
 	/// <summary>
 	/// Construct the decompiled context into the scene.
 	/// </summary>
-	public void Build( GameObject? parent = null )
+	public void Build( BuildSettings settings, GameObject? parent = null )
 	{
+		BuildSettings = settings;
 		var builder = new MapBuilder( this );
 		builder.Build( parent );
 	}
 
 	public string Name { get; private set; }
 	public byte[] Data { get; private set; }
-	public ImportSettings Settings { get; private set; }
+	public BuildSettings BuildSettings { get; private set; } = new BuildSettings();
 
 	public BaseLump[] Lumps;
 
+	/// <summary>
+	/// The exact BSP version integer read from the file header.
+	/// Stored separately from <see cref="FormatDescriptor"/> because one descriptor
+	/// may support multiple versions and struct readers may differ between them.
+	/// Set by <see cref="MapDecompiler"/> immediately after reading the header.
+	/// </summary>
+	public int BspVersion { get; set; }
+
+	/// <summary>
+	/// The detected BSP format descriptor for this file.
+	/// Set by <see cref="MapDecompiler"/> immediately after reading the BSP header version,
+	/// and optionally refined after the entity lump (lump 0) is parsed.
+	/// Consumed by lumps that have format-specific binary layouts (e.g. FaceLump).
+	/// </summary>
+	public IBspFormatDescriptor FormatDescriptor { get; set; }
+
 	// bsp tree structure
-	public Decompiler.Lumps.MapNode[]? Nodes;
+	public MapNode[]? Nodes;
 	public MapLeaf[]? Leafs;
+	public Plane[]? Planes;
+
+	public Brush[]? Brushes { get; set; }
+	public BrushSide[]? BrushSides { get; set; }
 
 	public LumpEntity[]? Entities { get; set; }
 	public MapModel[]? Models { get; set; }
@@ -50,11 +75,10 @@ public class ImportContext
 	public TexInfo[]? TexInfo { get; set; }
 	public TexData[]? TexData { get; set; }
 	public int[]? TexDataStringTable { get; set; }
-	public TexDataStringData TexDataStringData { get; set; }
+	public TexDataStringData? TexDataStringData { get; set; }
 
-	public PolygonMesh? WorldSpawn { get; set; }
 	public PolygonMesh[]? CachedPolygonMeshes { get; set; }
-	public Dictionary<string, Material> CachedMaterials { get; set; }
+	public List<short> SkyboxAreas { get; set; } = new();
 
 	/// <summary>
 	/// Checks that the context has a complete geometry set available for building meshes.

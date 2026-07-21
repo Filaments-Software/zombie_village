@@ -1,77 +1,83 @@
-﻿namespace BspImport.Builder;
+﻿using System.Diagnostics;
+using System.Threading.Tasks;
+
+namespace BspImport.Builder;
 
 public partial class MapBuilder
 {
 	protected ImportContext Context { get; set; }
+	protected BspTreeParser TreeParse { get; set; }
 
 	public MapBuilder( ImportContext context )
 	{
 		Context = context;
+		TreeParse = new BspTreeParser( context );
+
+		SetupEntityHandlers();
 	}
 
 	/// <summary>
 	/// Builds the final decompiled context insto the active editor scene. This will spawn world geometry and map entities, including parsed static props and brush entities.
 	/// </summary>
-	public void Build( GameObject? parent = null )
+	public async void Build( GameObject? parent = null )
 	{
-		using var scope = SceneEditorSession.Scope();
+		using var progress = Editor.Application.Editor.ProgressSection( true );
+		var token = progress.GetCancel();
+
+		// begin scene population
+		using var sceneScope = SceneEditorSession.Scope();
 
 		var name = Context.Name;
-
 		var root = new GameObject( parent, true, name );
 
-		// prepares bsp model meshes (brush entities)
-		BuildModelMeshes();
+		var stopwatch = new Stopwatch();
+		stopwatch.Start();
 
-		// build map worldspawn geometry (model 0)
-		if ( Context.Settings.ImportWorldGeometry )
+		// for skybox culling
+		Context.SkyboxAreas = FindSkyboxAreas();
+
+		// build map worldspawn geometry (model 0), including displacements
+		if ( Context.BuildSettings.ImportWorldGeometry )
 		{
-			var worldspawn = BuildWorldGeometry();
-			worldspawn.SetParent( root );
+			progress.Title = "Building World Geometry";
+			progress.Subtitle = " Test";
+			progress.Icon = "map";
+
+			await GameTask.Delay( 100 );
+			await BuildWorldGeometry( root, progress, meshesPerFrame: 64, token );
 		}
+
+		stopwatch.Stop();
+		Log.Info( $"Build World took: {stopwatch.Elapsed.Seconds}s {stopwatch.Elapsed.Milliseconds}ms" );
+		stopwatch.Restart();
+
+		progress.Title = "Building Entities";
+
 		// builds entities, including prop static and brush entities
-		if ( Context.Settings.ImportEntities )
-			BuildEntities( root );
-
-	}
-
-	/// <summary>
-	/// Builds the map world geometry of the current context, using the previously cached PolygonMesh.
-	/// </summary>
-	protected virtual GameObject BuildWorldGeometry()
-	{
-		var worldspawn = new GameObject( true, "worldspawn" );
-
-		var worldspawnMeshes = ConstructWorldspawn().ToList();
-		var displacementMeshes = ConstructDisplacementMeshes().ToList();
-
-		if ( displacementMeshes.Any() )
+		if ( Context.BuildSettings.ImportEntities )
 		{
-			Log.Info( $"Displacement Meshes: {displacementMeshes.Count}" );
-			var displacementParent = new GameObject( worldspawn, true, "displacements" );
+			var entities = new GameObject( root, true, "Entities" );
 
-			foreach ( var displacement in displacementMeshes )
-			{
-				var dispObject = new GameObject( displacementParent, true, "displacement" );
-				var meshComponent = dispObject.Components.Create<MeshComponent>();
-				meshComponent.Mesh = displacement;
-				CenterMeshOrigin( meshComponent );
-			}
+			// prepares bsp model meshes (brush entities)
+			await GameTask.Delay( 100 );
+			var sw = new Stopwatch();
+			sw.Start();
+
+			await BuildModelMeshes( progress, token );
+
+			sw.Stop();
+			Log.Info( $"Build model meshes took: {sw.Elapsed.Seconds}s {sw.Elapsed.Milliseconds}ms" );
+
+			await GameTask.Delay( 100 );
+			await BuildEntities( entities, progress, entitiesPerFrame: 64, token );
 		}
 
-		if ( worldspawnMeshes.Any() )
-		{
-			Log.Info( $"World Meshes: {worldspawnMeshes.Count}" );
-			var meshParent = new GameObject( worldspawn, true, "world_meshes" );
-			foreach ( var mesh in worldspawnMeshes )
-			{
-				var meshObject = new GameObject( meshParent, true, "world_mesh" );
-				var meshComponent = meshObject.Components.Create<MeshComponent>();
-				meshComponent.Mesh = mesh;
-				CenterMeshOrigin( meshComponent );
-			}
-		}
+		stopwatch.Stop();
+		Log.Info( $"Build Entities took: {stopwatch.Elapsed.Seconds}s {stopwatch.Elapsed.Milliseconds}ms" );
 
-		return worldspawn;
+		var repoURL = "https://github.com/DoctorGurke/sbox-bsp-import";
+
+		Log.Info( $"Report bugs or contribute @{repoURL}" );
+		Log.Info( $"Imported Source 1 BSP File using sbox-bsp-import by DoctorGurke" );
 	}
 }
