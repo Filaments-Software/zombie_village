@@ -3,7 +3,7 @@
     "Enabled": false,
     "ProjectConfig": {
       "Title": "Zombie Village Redone",
-      "Type": null,
+      "Type": "map",
       "Org": "local",
       "Ident": "zombievillageredone",
       "Schema": 0,
@@ -24,6 +24,7 @@
         "facepunch.bench_plastic#144780",
         "facepunch.binbag_a1#17181",
         "facepunch.binbag_flat_a1#17184",
+        "facepunch.binbag_pile_a2#17187",
         "facepunch.brick_single_02#142015",
         "facepunch.brick_wall_debris_small_b#108348",
         "facepunch.bulkhead_light#142020",
@@ -111,7 +112,7 @@
         "facepunch.windowframe_metal_a#33596",
         "facepunch.wooden_door_frame_single_01b#107474",
         "facepunch.wooden_door_frame_single_02b#107476",
-        "fss.bloodsigil#200095",
+        "fss.bloodsigil#306296",
         "polyhaven.kloofendal_overcast_puresky#29859",
         "rust.ladder_300_top#25203",
         "saandy.caged_light02#35997",
@@ -154,7 +155,8 @@
       "Mounts": null,
       "IsStandaloneOnly": false,
       "Metadata": {
-        "ParentPackage": "fss.bloodsigil"
+        "ParentPackage": "fss.bloodsigil",
+        "SingleAssetSource": "zombie_village_redone.vmap"
       }
     }
   }

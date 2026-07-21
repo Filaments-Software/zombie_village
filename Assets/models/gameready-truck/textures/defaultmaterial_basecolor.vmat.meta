@@ -1,0 +1,25 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Defaultmaterial Basecolor",
+      "Type": "material",
+      "Org": "local",
+      "Ident": "defaultmaterial_basecolor",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "additionproject.shelf_01#12698",
+        "facepunch.decal_leak_b1#111349"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "Metadata": {
+        "SingleAssetSource": "models/gameready-truck/textures/defaultmaterial_basecolor.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    }
+  }
+}

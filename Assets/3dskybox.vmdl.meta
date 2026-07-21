@@ -1,0 +1,25 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "3Dskybox",
+      "Type": "model",
+      "Org": "local",
+      "Ident": "3dskybox",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "twothieves.blendgrassmud01#121725",
+        "fss.bloodsigil#306296"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "Metadata": {
+        "SingleAssetSource": "3dskybox.vmdl",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    }
+  }
+}
