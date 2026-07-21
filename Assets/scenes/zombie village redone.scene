@@ -550,7 +550,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e096ed04-b640-43fc-9764-8078760de190"
+                          "$blob": "5819831f-f752-4d67-af7f-29d6c4f4b42f"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -606,7 +606,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "501df118-ab68-43e4-a0e5-22f5213d17f4"
+                          "$blob": "30836288-9e19-4ad8-b65b-5577acb012ff"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -662,7 +662,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e18c8c8f-3d8a-409a-bc31-c899283eb2f0"
+                          "$blob": "fd92cb9d-ec97-4c14-8d19-da63d9095f36"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -718,7 +718,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "76b4356f-3556-4c31-9d4c-aee843de37f5"
+                          "$blob": "9d725e3c-5a24-4585-abc9-11a25285e4da"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -774,7 +774,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "b96ad03c-baac-4187-bcbf-c4ca12bc1564"
+                          "$blob": "5cd285f1-d6c6-48ec-acb0-2925981b3eda"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -830,7 +830,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "c8748863-7906-4ef8-87e4-2db024f6d34c"
+                          "$blob": "443d0150-84a6-4f6e-a766-bd558610455f"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -886,7 +886,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f66c61c5-48c6-4bfd-8ffe-5288a0945ecf"
+                          "$blob": "81360da1-edd8-4329-883b-3d0c54805cf2"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -942,7 +942,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "bfc2831d-4897-4cc7-9297-78bbc1e38913"
+                          "$blob": "d78821d0-4991-4294-bc5e-c937d970b982"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -998,7 +998,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "13fb98af-4b2b-4aa8-a3b5-f9ce5066fd97"
+                          "$blob": "948588a5-2296-443d-8682-fbf10b329ae8"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1054,7 +1054,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "81c0c20a-dbc4-4feb-a4f3-dcac8761d08c"
+                          "$blob": "6d636b72-22e3-4a20-af8b-074ae80f31e8"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1110,7 +1110,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "9c4d9ecf-3a74-499d-bed9-bb97ab7c705b"
+                          "$blob": "269c8687-e6e0-4371-8bf5-23ebacdc9676"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1166,7 +1166,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "6677807c-e320-4140-8945-695d91c8b96a"
+                          "$blob": "20d83f42-37cd-4525-8309-65faa5ec2d20"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1222,7 +1222,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "5bb1df88-08da-4154-ac5e-61cff841cea3"
+                          "$blob": "4fb5406f-6ce2-426e-a853-604ba2f7d76f"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1278,7 +1278,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "97115e2a-b871-49dc-b521-b3e0405a3b5e"
+                          "$blob": "531bdb01-e14c-4446-b8ab-0cf65a34ae5a"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1334,7 +1334,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "1ec542db-7169-4ced-bb60-868807b58589"
+                          "$blob": "f75c3729-f26c-4058-82be-df2aa81e2c34"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1390,7 +1390,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d7fca828-637f-4652-b9b4-4183faf5e0ad"
+                          "$blob": "f552dd6b-49b2-4136-a8b1-5f767220f4ff"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1446,7 +1446,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "96f5e15b-7634-4343-9066-ae7ec23491fb"
+                          "$blob": "ed003ba1-29ba-4e0d-885e-d7ba35ce11a0"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1502,7 +1502,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f9d0e2b3-a36c-40bc-80a3-3bcd6bf075e8"
+                          "$blob": "3ecb0802-5828-45c5-a27f-b7caf0398b99"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1558,7 +1558,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "20ba8a12-b096-42ca-91b3-5442580d6624"
+                          "$blob": "ec85614a-4ee5-4e18-b96f-e443daee29af"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1614,7 +1614,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "31b5975c-9eeb-4470-8854-b74b76a43927"
+                          "$blob": "bb446dbb-cb80-445c-8462-48e781652a71"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1670,7 +1670,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "44cb4bbc-80bb-4563-ad47-939f667b11b3"
+                          "$blob": "2d1b639b-1f59-4032-9ac5-71a227ab97ee"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1726,7 +1726,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "b136194e-860d-4212-8dbc-7a471af52b79"
+                          "$blob": "fc0d5d08-774d-4725-906e-362ef77fc4c8"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1782,7 +1782,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "9488c9aa-40ba-4774-8773-b6c366c217ae"
+                          "$blob": "7461f565-1262-4147-b0fb-ddbc032760f3"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1838,7 +1838,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "c3115fd3-9840-4df0-a235-aabbce9ac187"
+                          "$blob": "29586281-ee56-4c04-8cb2-5a667879fa6a"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1894,7 +1894,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "12ab1a28-fea4-4646-a89f-db0ac64c8782"
+                          "$blob": "a093c10d-beec-4f17-9b3a-e415876caec7"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1950,7 +1950,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "4b9ae91c-9f0c-4d96-a3be-fc207383c27f"
+                          "$blob": "98f4f698-c028-4274-bc55-de325e986064"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2006,7 +2006,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "806d8cca-bfc2-43c4-b2de-3eaedf7aee58"
+                          "$blob": "d33cd149-20f6-489e-a496-7d4678f8c1ae"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2062,7 +2062,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "2daba1b3-6e36-4aaa-a2c8-95d9f5e56331"
+                          "$blob": "08982a40-05bd-45ec-99e1-8ae3818d0ec5"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2118,7 +2118,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "dda2578c-93a4-4369-b940-c4dc55ac094b"
+                          "$blob": "edb55182-e4c3-441c-8c07-2f0bafe20fef"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2174,7 +2174,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "98da43b8-9642-4993-b265-8136144b6230"
+                          "$blob": "1bc340aa-a2df-4488-90b5-d312fd4cd844"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2230,7 +2230,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "7b3dd3b9-9e66-4fd0-bb00-cd1466d1dfd9"
+                          "$blob": "16be1c72-cc9b-4060-844d-4728a66f2ce9"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2286,7 +2286,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "fe3e98a8-0f21-4a99-aeb9-69b7a350ba2c"
+                          "$blob": "d81529d3-5585-4929-800e-358514d2d843"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -17413,7 +17413,7 @@
                 {
                   "__guid": "795fad3b-74a7-4f1a-ba20-bec0278a0d90",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "Static Props",
                   "Position": "-1119,303,0",
                   "Rotation": "0,0,0.34611702,0.938191354",
@@ -19125,8 +19125,8 @@
                           "BodyGroups": 18446744073709551615,
                           "Health": 0,
                           "IsStatic": true,
-                          "MaterialGroup": null,
-                          "Model": "models/sbox_props/shrubs/pine/pine_bush_low_a.vmdl",
+                          "MaterialGroup": "variant",
+                          "Model": "models/sbox_props/shrubs/beech/beech_bush_medium_wall_corner.vmdl",
                           "OnComponentDestroy": null,
                           "OnComponentDisabled": null,
                           "OnComponentEnabled": null,
@@ -19141,16 +19141,16 @@
                         },
                         {
                           "__type": "Sandbox.ModelRenderer",
-                          "__guid": "b00c8321-612b-4c06-a613-cc07ad099bc5",
+                          "__guid": "1f10491b-5439-45cd-9df1-7bf01892869c",
                           "__enabled": true,
                           "Flags": 0,
                           "BodyGroups": 18446744073709551615,
                           "CreateAttachments": false,
                           "LodOverride": null,
-                          "MaterialGroup": null,
+                          "MaterialGroup": "variant",
                           "MaterialOverride": null,
                           "Materials": null,
-                          "Model": "models/sbox_props/shrubs/pine/pine_bush_low_a.vmdl",
+                          "Model": "models/sbox_props/shrubs/beech/beech_bush_medium_wall_corner.vmdl",
                           "OnComponentDestroy": null,
                           "OnComponentDisabled": null,
                           "OnComponentEnabled": null,
@@ -19193,8 +19193,8 @@
                           "BodyGroups": 18446744073709551615,
                           "Health": 0,
                           "IsStatic": true,
-                          "MaterialGroup": null,
-                          "Model": "models/sbox_props/shrubs/pine/pine_bush_low_a.vmdl",
+                          "MaterialGroup": "variant",
+                          "Model": "models/sbox_props/shrubs/beech/beech_bush_medium_wall_corner.vmdl",
                           "OnComponentDestroy": null,
                           "OnComponentDisabled": null,
                           "OnComponentEnabled": null,
@@ -19209,16 +19209,16 @@
                         },
                         {
                           "__type": "Sandbox.ModelRenderer",
-                          "__guid": "da26a6f0-a0a0-4374-ae6b-812990890c4f",
+                          "__guid": "d834c81f-aa2b-4ae1-bf76-42f3955433ca",
                           "__enabled": true,
                           "Flags": 0,
                           "BodyGroups": 18446744073709551615,
                           "CreateAttachments": false,
                           "LodOverride": null,
-                          "MaterialGroup": null,
+                          "MaterialGroup": "variant",
                           "MaterialOverride": null,
                           "Materials": null,
-                          "Model": "models/sbox_props/shrubs/pine/pine_bush_low_a.vmdl",
+                          "Model": "models/sbox_props/shrubs/beech/beech_bush_medium_wall_corner.vmdl",
                           "OnComponentDestroy": null,
                           "OnComponentDisabled": null,
                           "OnComponentEnabled": null,
@@ -28364,6 +28364,1432 @@
                         }
                       ],
                       "Children": []
+                    },
+                    {
+                      "__guid": "a692b2fb-e7c3-4b1b-852f-6f6f23224786",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "308.033447,-56.6167793,0.126247376",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "8bc19aaa-f77a-481f-a7a8-c0f638ef140e",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "88cc30b4-72de-4f5e-95dd-690d8676af1a",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "350.172333,-87.346405,0.0119195282",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "1bcf0d4a-c018-4ad8-aded-678a219cc589",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "e43e73af-2787-4098-bd99-286566fbc209",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "316.714417,-58.7706146,0.0119195282",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "785a10f5-1aa8-4906-a470-100da2e08c84",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "fb5f1e04-7fcb-4d64-80d5-2d5fdbe7fb67",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "289.339783,-35.3904877,0.0119195282",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "55354b3d-6b90-445b-bddd-d4ba2f249623",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "9c0b54d6-59ab-431f-8639-0c3aa9cd4691",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "255.881912,-6.81477356,0.0119195282",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "0bf77290-5ccc-4cb3-97ea-6444e0d083bd",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "5b7d73f9-6afa-424f-aea6-1bdeb6dfe499",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "243.715424,3.57639313,0.0119195282",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "5a9d1ce4-8267-46f0-9086-3ab107ae0497",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "fe922cdc-9047-4301-9ebf-ccbc0198bc2c",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "301.366943,-2.83123779,9.30594444",
+                      "Rotation": "0.110959806,0.0511531755,-0.901338935,0.415522963",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "47bf9a81-49ae-4a79-9160-008bef36de35",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a6.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "97516a58-0ef0-4c99-97ea-01ba0542b393",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "389.301758,-44.6977844,6.11116028",
+                      "Rotation": "-0.0132376961,0.156100795,0.083455652,0.98412019",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "f106fe71-2c58-4171-870f-be122e068733",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a4.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "418342d8-f255-499a-9f86-01eac21b1739",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "449.462585,-51.1604385,0.0332816243",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "d94d279f-715e-4824-b6b8-4352aea6429a",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a1.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "dc8196b5-d194-460e-83e8-f9182c489d1a",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "354.663269,71.8886337,0.0332663953",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "abc90cc5-f87d-4451-b894-f10451bf8b34",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a1.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "a1cfa5fd-768e-46a7-a7bb-6c9af612debc",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "441.982635,7.83151245,0.0332663953",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "3bf25c27-b9a4-47f1-9051-4e62b45273cf",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a1.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "34708308-2f8a-47f4-96c9-c01681c71b88",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "378.43457,-122.005417,0.0332663953",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "540962e4-0393-4196-a678-db7cd102bbc9",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a1.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "867e2ff9-d8b1-4f27-b755-a11554bf543c",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "300.845581,2.71734619,10.276083",
+                      "Rotation": "0.110959806,0.0511531755,-0.901338935,0.415522963",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "0c6489c2-d489-4685-bf86-e6ea6ed41e94",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a4.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "5b6882d5-36ae-41de-ba74-68257b9a1edb",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "344.598083,-124.668411,0.158745587",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "54b0d0c7-570c-43b7-83b4-c66708d0d852",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a4.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "ab9e289f-e228-4b81-9b27-2a335830f18b",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "261.142761,-37.6097679,0.0332663953",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "1fde7df6-1838-4338-beba-ab51bda4a3f5",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a1.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "cedc9599-2789-4acb-b006-e082f91abb01",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "408.720398,-74.2269897,0.11099577",
+                      "Rotation": "0,0,0.418660164,0.908142924",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "35788969-2ab5-4212-a07e-1b830938ce07",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a3.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "542a5d3d-3f60-4c17-8699-e5969cc146d1",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "411.762085,-76.8248825,0.10483411",
+                      "Rotation": "0,0,-0.34611702,0.938191354",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "c28a185b-17c2-42e0-9665-ece8036500ac",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_crn_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "9e1dfe05-877a-44dd-84d9-00de2144a844",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "418.602478,-19.5429077,0.0119195282",
+                      "Rotation": "0,0,0.938191354,0.34611699",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "ce399deb-3a17-40f2-80a8-f507d7bb125c",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "ac6d68ec-000f-4e47-be37-7c71f59712f2",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "394.269623,1.23934174,0.0119195282",
+                      "Rotation": "0,0,0.938191354,0.34611699",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "0cf4927b-07fb-43e9-92a0-95e67475f606",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "d075af07-7963-477a-9f59-8e4fdbabfa62",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "403.394379,-6.55397034,0.0119195282",
+                      "Rotation": "0,0,0.938191354,0.34611699",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "34584520-6d1d-489a-bad4-48ce3ddac3a1",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "ca6508c4-7858-43a8-8c97-d4d35afe8260",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "379.061523,14.2282867,0.0119195282",
+                      "Rotation": "0,0,0.938191354,0.34611699",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "e4475e86-3627-4156-b190-0ebff9eb9fe9",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "58d46523-5f06-4119-b400-f9cca072ba81",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "345.603577,42.8040695,0.110988081",
+                      "Rotation": "0,0,0.938191354,0.34611699",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "3bcb97a3-cb88-4269-a157-5e7466af9951",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a3.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "7d7653b1-c1b9-400a-a894-185df551cb6b",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "321.27063,63.5863342,0.110988081",
+                      "Rotation": "0,0,0.938191354,0.34611699",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "d14c1264-d235-4cd3-9ae1-db4fba79cd43",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a3.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "4819434b-f39e-40a1-bcd3-b0592c1712ef",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "380.588531,-113.324265,0.104851335",
+                      "Rotation": "0,0,-0.908142984,0.418659985",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "e0e3e41b-bf52-4390-b99f-630bc4a25b29",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_crn_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "f27526e9-868e-4bf0-a379-de28584bc7b7",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "442.491699,-34.6858444,0.104851335",
+                      "Rotation": "0,0,-0.220697135,0.975342393",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "9a619f5f-1a8b-4700-9124-bea534346c56",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_crn_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "98fc2a17-0a1e-4d14-9e2a-6cd4a5a6ba4a",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "283.883392,106.03875,0.104851335",
+                      "Rotation": "0,0,0.418660045,0.908143044",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "529efcd1-6114-4d23-bc25-12bb408993ea",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_crn_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "f82de594-732a-4146-842f-90a718c0bc83",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "210.257568,32.1520996,0.104851335",
+                      "Rotation": "0,0,0.884987652,0.465614498",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "a22c4b6c-88e9-484e-8ed5-157beed0b295",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_crn_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "c2f3ca56-d0bd-44b7-8d12-83e62d5228a0",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "prop_static",
+                      "Position": "250.555908,60.8581696,0.11098811",
+                      "Rotation": "0,0,-0.908143163,0.418659806",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "af9039d3-0a0d-42f2-abdc-cc16ab23b885",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_strt_a3.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "64d86ec7-db35-4c59-b73a-ba977f615ac4",
+                      "__version": 2,
+                      "Flags": 32768,
+                      "Name": "prop_static",
+                      "Position": "336.828857,-22.9016647,11.2147045",
+                      "Rotation": "0.110959806,0.0511531755,-0.901338935,0.415522963",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "3d4865bc-58ab-42dc-8e00-9ee41d13150a",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "bb5fb3fa-ff58-4792-aa36-dfa6e96e0cad",
+                      "__version": 2,
+                      "Flags": 32768,
+                      "Name": "prop_static",
+                      "Position": "395.504089,-34.2695923,7.68000793",
+                      "Rotation": "-0.0511531755,0.110959806,0.415522963,0.901338935",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "bd962a96-488b-424c-8d1b-7d03ab073aed",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "62c30260-859a-43cc-b4d7-aefa94cd4bfc",
+                      "__version": 2,
+                      "Flags": 32768,
+                      "Name": "prop_static",
+                      "Position": "332.744995,-46.1602936,8.30425644",
+                      "Rotation": "0.110959806,0.0511531755,-0.901338935,0.415522963",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.ModelRenderer",
+                          "__guid": "ae1503b4-0ea9-4cca-a42c-e7c1c63085f9",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "BodyGroups": 18446744073709551615,
+                          "CreateAttachments": false,
+                          "LodOverride": null,
+                          "MaterialGroup": null,
+                          "MaterialOverride": null,
+                          "Materials": null,
+                          "Model": "models/sbox_props/leaves_scatter/leaves_scatter_pile_a2.vmdl",
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "RenderOptions": {
+                            "GameLayer": true,
+                            "OverlayLayer": false,
+                            "BloomLayer": false,
+                            "AfterUILayer": false
+                          },
+                          "RenderType": "On",
+                          "Tint": "1,1,1,1"
+                        }
+                      ],
+                      "Children": []
                     }
                   ]
                 }
@@ -28418,7 +29844,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "b27334ed-1ebe-46fb-812a-0ad953c0de34"
+                      "$blob": "e82903ed-3005-491c-8939-1e6333790669"
                     },
                     "Materials": [
                       "materials/nature/blenddirtgrass001b.vmat"
@@ -28474,7 +29900,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "b1061454-fd0d-4f38-b14a-321d01ccec52"
+                      "$blob": "06e883bb-621e-47e4-acfc-5e6935e9c0de"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -28530,7 +29956,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "e8c4b0ad-0108-4275-a444-1dd1858aef82"
+                      "$blob": "2b04f215-b91b-4fb5-8d60-87a5070fa23c"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -28586,10 +30012,11 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "4f3ceefa-77be-45b4-8088-20f27564b5ef"
+                      "$blob": "3a5ccd76-8fde-4186-90bd-87f60409b30a"
                     },
                     "Materials": [
-                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
+                      "materials/grass/floor_grass_dirt_leaves_blend_a.vmat",
+                      "materials/grass/floor_grass_dirt_blend_a.vmat"
                     ]
                   },
                   "OnComponentDestroy": null,
@@ -28642,7 +30069,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "21edfb26-ae29-4006-8792-3a293b68a681"
+                      "$blob": "8788ec11-9b3b-480e-8830-a99b6b67e6be"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -28698,7 +30125,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "ed55287c-b99b-4eee-bb29-123b1673e218"
+                      "$blob": "0eee237f-d317-4ab3-a30a-c346f069525b"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -28754,7 +30181,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "bb743eeb-6e35-454e-b233-02a54d693100"
+                      "$blob": "24bb501e-3068-43f8-b8d0-2820a2ade1e6"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -28810,7 +30237,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "f26d2a10-3248-4cd6-b201-fd4acbfff802"
+                      "$blob": "3f799814-688c-470e-8d62-5b20572e21e9"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -28866,7 +30293,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "243f0e30-efff-412a-98c8-d1cff6685f4c"
+                      "$blob": "ef837de4-6687-4a5e-a92d-4bb6f8f17440"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -28922,7 +30349,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "b705505e-3df9-41b2-b143-bea0040b93fc"
+                      "$blob": "5a2e46f4-3466-426d-b44e-f10a015531f3"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -28978,7 +30405,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "ce56f557-f063-4451-80ec-6e553cd31d20"
+                      "$blob": "fa6e0138-d311-42c7-b890-529eefe12d18"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
@@ -29034,7 +30461,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "c259ba90-cdd5-402d-900e-77bbe8e125b7"
+                      "$blob": "6023958c-71f5-40f0-96da-80391ee8a889"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
@@ -29090,7 +30517,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "a92b3825-dee2-4ccb-9dd0-d3b7158950eb"
+                      "$blob": "63c50ffc-c058-4126-b7f6-0c58712cb420"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
@@ -29146,7 +30573,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "3ad5eadd-a7a6-4515-a0d7-343a735c11a1"
+                      "$blob": "76e074e7-c234-44c8-9fde-6c45b98ab92d"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -29202,7 +30629,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "6f87c4b3-a4b2-408d-bd5b-8e637daaa2d2"
+                      "$blob": "f86a1b77-87bf-4397-8721-bcbe9392ae51"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -29258,7 +30685,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "867c91ae-4928-41c8-9bc3-f05f25aae0be"
+                      "$blob": "38bd9b43-ed53-44b5-8f47-af27af9d12b1"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -29314,7 +30741,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "cd705cbf-7ef7-4475-bcc1-50cfe5d84b37"
+                      "$blob": "7e457be0-351c-4992-b4bb-bb0bca9c30e8"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -29389,7 +30816,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "b6155b1b-6660-4fa8-abf0-30c246faa2e8"
+                      "$blob": "790fc5a8-f4d3-4c8d-ae76-4d32d46c0428"
                     },
                     "Materials": [
                       "materials/nature/treeline001a.vmat",
@@ -29481,7 +30908,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "87ff1cec-5e9b-4482-a820-483e7f35b18a"
+                      "$blob": "58711ce3-724a-43c1-9ae1-2f5aaa78855a"
                     },
                     "Materials": [
                       "materials/tools/toolsskybox.vmat"
@@ -29537,7 +30964,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "eaf1589c-8c12-4cc6-9886-c12039d83b50"
+                      "$blob": "a38e70b3-178c-435d-a05b-21d453ea148f"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
@@ -29620,7 +31047,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "5a0e2045-a675-488a-85de-82c515e070a2"
+                      "$blob": "466eb9cf-0576-4934-9b58-1ccb98bf8b14"
                     },
                     "Materials": [
                       "materials/tools/toolsskybox.vmat"
@@ -29676,7 +31103,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "b0216b5b-edde-409e-a123-91d5196fa330"
+                      "$blob": "626f1e38-e63b-45bc-8809-fc9855bb5c6f"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
@@ -29746,7 +31173,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "4d06872f-41f2-47a0-acb5-08a9b50780c2"
+                      "$blob": "0849d47d-7b42-464f-91a3-e1874ebf7cd9"
                     },
                     "Materials": [
                       "materials/tools/toolsskybox.vmat"
@@ -29802,7 +31229,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "45adcf49-d267-49ed-b4bc-00cbdb6493a5"
+                      "$blob": "66760693-bd20-475a-bc8d-28d8aa3fe3fd"
                     },
                     "Materials": [
                       "materials/water/water_canal.vmat"
@@ -29877,7 +31304,7 @@
                   "IsTrigger": true,
                   "Mesh": {
                     "Data": {
-                      "$blob": "c465df7d-6013-4a34-9360-047872362287"
+                      "$blob": "3640aad5-4fa3-48c6-a467-9dadae24dc0a"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -29933,7 +31360,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "2f1007d5-e69a-45e1-8539-aa1df33ffad8"
+                      "$blob": "d667389a-0be2-4c19-b6b7-84c0960f6083"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -29989,7 +31416,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "1453efe3-8b8d-45ba-a477-bd1f17ca9837"
+                      "$blob": "c4e0612f-1a2f-4126-b1e9-c23cb5c57a35"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30045,7 +31472,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "2d960fd4-a625-4b55-8198-8b6c2d8d87cc"
+                      "$blob": "8011c970-c181-4fee-9dcb-1d9f204b1400"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30101,7 +31528,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "f554e05c-33bf-4d4b-8552-0fa5ac116b19"
+                      "$blob": "cf017768-44c6-40d4-a073-8479abe262d2"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30157,7 +31584,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "09ced3f6-7694-4882-8159-02af82a53df2"
+                      "$blob": "b1336ac6-fc78-42d6-83fc-8897e1d143d4"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30213,7 +31640,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "80f68a2a-47a8-425e-989b-9d5501f3e494"
+                      "$blob": "9ac3a68d-1118-4b34-bbe3-56df9c925b4d"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30269,7 +31696,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "f15d4dcf-f715-4fc2-8147-88db1346c6cb"
+                      "$blob": "c86b1815-1a64-4956-a32e-7407246b5818"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30325,7 +31752,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "4c7d3af8-b516-4555-9db0-f4ccb1dd6710"
+                      "$blob": "980657d0-275a-4ffa-9950-c023c0770f20"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30381,7 +31808,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "30eb0582-cf7f-413f-9325-93c0e19e8d3a"
+                      "$blob": "04f3fbf3-ac72-4755-9927-884d5bbbcf93"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30437,7 +31864,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "8848b5b8-a144-435b-aa77-9142fa87a807"
+                      "$blob": "83369788-682b-4a09-8ed6-81b7767daa07"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30493,7 +31920,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "71654c61-95cc-42fa-bd97-5678404be7a9"
+                      "$blob": "c68c25ea-6a53-472b-bafd-e2a0f0064961"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30549,7 +31976,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "b5868a29-5cd5-447d-adb5-634069ed47c2"
+                      "$blob": "499ca12e-0193-4995-8290-75829a7d0222"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30605,7 +32032,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "ff4d32a3-c9c9-4d45-b042-35728e209527"
+                      "$blob": "2d95ff5c-070b-445b-8bbd-1ef93fe61ddc"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -30714,7 +32141,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "e7992fd1-59f7-4b03-98d1-4851d39eb362"
+                      "$blob": "b8c73843-489c-41ca-ba61-f56b8c7b2c59"
                     },
                     "Materials": [
                       "materials/tools/toolsblocklight.vmat"
@@ -30770,7 +32197,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "879989ec-f6b6-42e1-806f-5ea7d60deeb0"
+                      "$blob": "1105c592-690b-4f7d-8ddb-8631106559d1"
                     },
                     "Materials": [
                       "materials/tools/toolsblocklight.vmat"
@@ -30826,7 +32253,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "93bd35ca-bbe5-4d4a-8f3d-671c0a6c38e7"
+                      "$blob": "7ad926f2-edd7-43c5-a8b4-8f8c17bd1cf8"
                     },
                     "Materials": [
                       "materials/tools/toolsblocklight.vmat"
@@ -30882,7 +32309,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "737be84a-594c-4e83-b3e7-5197d555946a"
+                      "$blob": "fcf57a5d-b5d2-42d7-9f1a-69a414811f17"
                     },
                     "Materials": [
                       "materials/tools/toolsblocklight.vmat"
@@ -31086,6 +32513,7 @@
     "eurorp.antenna_01#15765",
     "eurorp.antenna_wire_05#15782",
     "facepunch.3phaseunit#308519",
+    "facepunch.beech_bush_medium_wall_corner#145431",
     "facepunch.beer_bottle#33584",
     "facepunch.bench_plastic#144780",
     "facepunch.bike_frame#308566",
@@ -31106,6 +32534,7 @@
     "facepunch.fence_panel_large_bent#282235",
     "facepunch.fence_panel_large#282236",
     "facepunch.filing_cabinet_01#285629",
+    "facepunch.floor_grass_dirt_blend_a#292974",
     "facepunch.floor_grass_dirt_leaves_blend_a#292971",
     "facepunch.floor_grass_wet_cliff_a#292963",
     "facepunch.floorgrassdirtblendb#293183",
@@ -31114,6 +32543,13 @@
     "facepunch.gas_cylinder#285370",
     "facepunch.gutter_wall_pipe_a#279632",
     "facepunch.gutter_wall_pipe_bracket_a#279636",
+    "facepunch.leafscattercrna2#289756",
+    "facepunch.leaves_pile_a1#289769",
+    "facepunch.leaves_pile_a2#56177",
+    "facepunch.leaves_pile_a4#56179",
+    "facepunch.leaves_pile_a6#289775",
+    "facepunch.leaves_strt_a2#289774",
+    "facepunch.leaves_strt_a3#289777",
     "facepunch.light_bulb_fitting#143325",
     "facepunch.metal_wheely_bin#143867",
     "facepunch.oil_drum#143818",
@@ -31121,7 +32557,6 @@
     "facepunch.old_cooker#142027",
     "facepunch.pallet#280216",
     "facepunch.petrol_can#117475",
-    "facepunch.pine_bush_low_a#145425",
     "facepunch.plastic_crate_01#143383",
     "facepunch.plasticbucketa1#33624",
     "facepunch.road_sign_round_complete#28916",

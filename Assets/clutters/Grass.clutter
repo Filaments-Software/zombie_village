@@ -1,0 +1,51 @@
+{
+  "Entries": [
+    {
+      "Prefab": null,
+      "Model": "models/sbox_props/nature/grass_clumps/grass_clump_b.vmdl",
+      "Weight": 0.82529414,
+      "LocalScale": 1,
+      "CastShadows": true,
+      "EnablePhysics": false,
+      "HasAsset": true,
+      "AssetName": "models/sbox_props/nature/grass_clumps/grass_clump_b.vmdl"
+    },
+    {
+      "Prefab": null,
+      "Model": "models/sbox_props/nature/grass_clumps/grass_clump_d.vmdl",
+      "Weight": 0.75873953,
+      "LocalScale": 1,
+      "CastShadows": true,
+      "EnablePhysics": false,
+      "HasAsset": true,
+      "AssetName": "models/sbox_props/nature/grass_clumps/grass_clump_d.vmdl"
+    },
+    {
+      "Prefab": null,
+      "Model": "models/sbox_props/nature/grass_clumps/grass_clump_a.vmdl",
+      "Weight": 0.45924369,
+      "LocalScale": 1,
+      "CastShadows": true,
+      "EnablePhysics": false,
+      "HasAsset": true,
+      "AssetName": "models/sbox_props/nature/grass_clumps/grass_clump_a.vmdl"
+    }
+  ],
+  "IsEmpty": false,
+  "TileSizeEnum": "Size1024",
+  "TileRadius": 2,
+  "Scatterer": {
+    "Type": "SimpleScatterer",
+    "Scale": "0.800000012 1.20000005",
+    "Density": 0.3664086,
+    "PlaceOnGround": true,
+    "HeightOffset": 0,
+    "AlignToNormal": false
+  },
+  "__references": [
+    "facepunch.grass_clump_a#145217",
+    "facepunch.grass_clump_b#145215",
+    "facepunch.grassclumpd#272292"
+  ],
+  "__version": 0
+}
