@@ -2,10 +2,10 @@
   "publish": {
     "Enabled": true,
     "ProjectConfig": {
-      "Title": "Zombie Village Redone",
+      "Title": "Zombie Village ",
       "Type": "map",
-      "Org": "crypticvision",
-      "Ident": "zombievillageredone",
+      "Org": "fss",
+      "Ident": "zombievillage",
       "Schema": 0,
       "IncludeSourceFiles": false,
       "Resources": null,
