@@ -550,7 +550,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "11614244-c8ea-4c44-b9ef-3dfcbff61a3c"
+                          "$blob": "3932d8cf-6d6c-4434-9687-6000f4754ae6"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -606,7 +606,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "de792181-b71b-4254-b0f8-718de4a727b3"
+                          "$blob": "ce024f40-19df-411f-a264-b7407da3d94b"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -662,7 +662,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "76cd69db-5308-41cc-be81-d50ef2c59c01"
+                          "$blob": "1a026d95-c014-4cf8-b807-9e77692facd8"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -718,7 +718,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "8282ec86-8227-4ca0-b05c-c551ee1729d0"
+                          "$blob": "897b1cfa-3134-4b09-93d1-1e4fbf02c995"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -774,7 +774,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "624038e7-e835-449a-aa45-64524933212b"
+                          "$blob": "642808b4-b7ea-492f-93ba-06e9124a980b"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -830,7 +830,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e523eb01-06c5-4db1-a277-5b4a5e33fc1e"
+                          "$blob": "64034ab0-6981-42e8-85b8-a653b156a7e5"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -886,7 +886,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "4ed3fd71-209d-4a9f-bc8a-9cca1cbc0b73"
+                          "$blob": "34518ec7-8bbd-4fa1-865e-5862963c2142"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -942,7 +942,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "5f0b6a8e-ecf0-445e-908c-87fe72b1cc6a"
+                          "$blob": "d356ea71-51df-4107-80ee-1ce04c8844cb"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -998,7 +998,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "a081f6df-5f3d-4b31-b2c1-61e8c7a8645a"
+                          "$blob": "b2bf336a-2702-4b6b-90c5-423f2ef2da58"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1054,7 +1054,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "7c755de2-b58d-485e-9550-314c6f4fa396"
+                          "$blob": "3e77e3bf-ba5f-4ed3-890d-1e9a9ec85797"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1110,7 +1110,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "0161d98d-f2de-489b-9b3f-1bccd64a7224"
+                          "$blob": "1e493de4-6002-444d-b868-a6515844d8d6"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1166,7 +1166,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "ba8229c9-7cde-4761-b6e0-0dd887311acf"
+                          "$blob": "de6c4a9b-f2ea-4767-899d-2eadd80d6ebc"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1222,7 +1222,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "c9c602d8-a03c-455d-87f5-c0a472f5528c"
+                          "$blob": "92877ac5-171e-4126-bba9-6ea29ab2dfaa"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1278,7 +1278,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "34aeecdb-e881-4580-a329-fc97a60a6d55"
+                          "$blob": "b5dedd3f-170f-4ded-9d70-bdcd5b6beef6"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1334,7 +1334,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d49e678d-33c2-49d4-bf04-cb0f7b356039"
+                          "$blob": "5495af5c-5c98-4767-96fe-8f372132c093"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1390,7 +1390,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "676b9bdb-3273-4383-a387-2272618de7f6"
+                          "$blob": "62b771f6-f448-4f4e-ab35-168c14ce5813"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1446,7 +1446,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "da4cc45e-977e-4fe9-9f46-4af4e49cb69f"
+                          "$blob": "c88d27ee-11f4-427f-bfb6-e450205c081b"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1502,7 +1502,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "085d6da5-bfcc-42a9-ac9c-eb59401aa24e"
+                          "$blob": "da73e6e9-7904-4b7a-8a18-58faa8f34af3"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1558,7 +1558,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d07fe9ae-9a64-4e92-a0b0-03b1ced98a0a"
+                          "$blob": "241d9ea6-1952-4cc5-b7c2-1be41ae585e4"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1614,7 +1614,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e83efa90-6a8e-45e5-b893-b0ec43472350"
+                          "$blob": "8a47c165-ef94-466b-b5de-da5de4b6c939"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1670,7 +1670,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "bdff79d0-d4ef-4465-add7-f0fce5234c1f"
+                          "$blob": "8d3bc204-51a1-4832-9b3c-d0504fe036ab"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1726,7 +1726,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e7ef1dae-952e-4ac8-8bf6-966f51b2f358"
+                          "$blob": "a3bbf2f5-3950-46fb-81d6-4dc8ccc2c8ca"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1782,7 +1782,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "4fee6d70-5435-46d7-ad3b-5156f4edbf81"
+                          "$blob": "d3c3b436-a793-4cd3-8e3c-75dfef25f95d"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1838,7 +1838,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "5c281498-9d96-4e25-a5c9-b4c3696b8f1f"
+                          "$blob": "26e5f231-af0e-4fd3-990f-53b27ff12ab3"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1894,7 +1894,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "19a4f2fe-5211-4ce3-a3f5-e12a1b29412e"
+                          "$blob": "eb283088-5e99-40ac-929a-b635b4b418d7"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -1950,7 +1950,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "8af54293-26e9-4d61-98f7-85f852487083"
+                          "$blob": "c0942758-f878-4ea4-af08-db53252289db"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2006,7 +2006,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "83d09010-a36d-489f-a33b-10fe0a4dc677"
+                          "$blob": "ad734fda-1d86-48d3-b031-6c09a91c74ee"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2062,7 +2062,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "83346098-4e15-4cda-b89e-e0b953848818"
+                          "$blob": "105f3e26-a60c-4472-98f6-ef16bdf0d766"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2118,7 +2118,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "df3a8152-1bf0-46d4-b2e8-0d8f8b49550d"
+                          "$blob": "4d024e53-93f4-444d-a514-3660cee8621a"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2174,7 +2174,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e97c0dbf-09d9-463e-9329-da1066b5de63"
+                          "$blob": "038bf0fa-82ad-40e7-a8cf-92acee15d255"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2230,7 +2230,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "1fbdaddd-4a08-4bf1-a4a1-ca9f6d3ccae6"
+                          "$blob": "64d68e15-aaa2-44cd-a7f6-f1e1fb744e18"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -2286,7 +2286,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "9c931306-4e89-4bca-9f6f-42d585a5a0ec"
+                          "$blob": "1dc71e85-75ba-41b5-ae04-7b5be632b2cd"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -16311,8 +16311,8 @@
                           "__enabled": true,
                           "Flags": 0,
                           "Attenuation": 0,
-                          "ConeInner": 15,
-                          "ConeOuter": 45,
+                          "ConeInner": 11,
+                          "ConeOuter": 65,
                           "Contribution": "Diffuse, Specular, Transmissive",
                           "Cookie": null,
                           "FogMode": "Enabled",
@@ -16357,7 +16357,7 @@
                           "Contribution": "Diffuse, Specular, Transmissive",
                           "FogMode": "Enabled",
                           "FogStrength": 1,
-                          "LightColor": "0.67362,0.92558,0.64145,1",
+                          "LightColor": "0.20209,0.27767,0.19244,1",
                           "OnComponentDestroy": null,
                           "OnComponentDisabled": null,
                           "OnComponentEnabled": null,
@@ -16394,8 +16394,8 @@
                           "__enabled": true,
                           "Flags": 0,
                           "Attenuation": 0,
-                          "ConeInner": 15,
-                          "ConeOuter": 45,
+                          "ConeInner": 11,
+                          "ConeOuter": 65,
                           "Contribution": "Diffuse, Specular, Transmissive",
                           "Cookie": null,
                           "FogMode": "Enabled",
@@ -16440,7 +16440,7 @@
                           "Contribution": "Diffuse, Specular, Transmissive",
                           "FogMode": "Enabled",
                           "FogStrength": 1,
-                          "LightColor": "0.67362,0.92558,0.64145,1",
+                          "LightColor": "0.20209,0.27767,0.19244,1",
                           "OnComponentDestroy": null,
                           "OnComponentDisabled": null,
                           "OnComponentEnabled": null,
@@ -26009,7 +26009,7 @@
                         },
                         {
                           "__type": "Sandbox.ModelRenderer",
-                          "__guid": "7885e03c-4875-46f3-9117-e0b2e9374f54",
+                          "__guid": "7c5b5040-9b20-4cb3-b2fa-d8ce406f98aa",
                           "__enabled": true,
                           "Flags": 0,
                           "BodyGroups": 18446744073709551615,
@@ -26036,7 +26036,7 @@
                         },
                         {
                           "__type": "Sandbox.ModelCollider",
-                          "__guid": "55580378-27e1-4281-a98f-b6b33796f981",
+                          "__guid": "a933e82e-f7a1-45bf-8778-c864d0e890c0",
                           "__enabled": true,
                           "Flags": 0,
                           "ColliderFlags": 0,
@@ -29844,7 +29844,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "7776a2db-a9e8-4551-a2a2-ed309c9b308c"
+                      "$blob": "54a02ec6-087a-46ae-ae2e-73de763d8f21"
                     },
                     "Materials": [
                       "materials/nature/blenddirtgrass001b.vmat"
@@ -29900,7 +29900,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "5d509237-6414-4e87-9c14-44322c21e5f8"
+                      "$blob": "68a6d7df-c37b-48c4-87ed-1a4c74d1e3e5"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -29956,7 +29956,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "4e11bc95-6a4b-4c6b-b4d5-b0e9576217c2"
+                      "$blob": "1d63e722-973a-4bf9-ac64-d587a56905ab"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -30012,7 +30012,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "6a5bc3d5-990a-431c-9b03-33aaffa98709"
+                      "$blob": "2a87456b-d04f-49fc-a9ce-a2d483ac8123"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat",
@@ -30069,7 +30069,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "800aad8a-ac7b-486c-93e0-1e759a0ec2ce"
+                      "$blob": "616217c5-afb3-4cb6-8afe-dc6af014222e"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -30125,7 +30125,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "4610a895-faf0-4e93-9d1b-42549798531f"
+                      "$blob": "f664a759-4ea6-444e-bf6d-f62acea42294"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -30181,7 +30181,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "342fb8a0-9152-4fc4-ab6b-93c0b3ca48d2"
+                      "$blob": "8bf5ca27-9f8a-4388-9e5c-e513f6b6d11d"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -30237,7 +30237,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "8852b0ab-7e06-4c06-bbf6-08613efe339b"
+                      "$blob": "c561013a-f86f-4cb4-a521-ff3b9eb65ebc"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -30293,7 +30293,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "3afc8769-1aef-4b0e-89bf-4c1db16aed48"
+                      "$blob": "461215ed-fe33-4244-a1d4-f4ad1c0ab2ad"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -30349,7 +30349,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "85362a71-e48d-4091-ae49-0d900af2764f"
+                      "$blob": "e7dd8809-717e-486c-b34f-7720b3ae3d30"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -30405,7 +30405,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "5006c9b8-c065-4e01-a67e-28904ac6f936"
+                      "$blob": "ea9636bb-5cd3-4935-a83f-b6057c6819e9"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
@@ -30461,7 +30461,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "ccbc269e-7ed3-4933-84e4-ccd5a955487a"
+                      "$blob": "90f13e73-b4ca-4cc4-9f71-9b7a8d7a067a"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
@@ -30517,7 +30517,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "a6e8f355-c770-4571-b6fd-69ac40ea0da1"
+                      "$blob": "84460d5e-9326-4281-a320-57a8d564d0cc"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
@@ -30573,7 +30573,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "7c82ac72-62d9-48ff-8574-b0ef9965f7bc"
+                      "$blob": "fc4d27c5-34f2-4947-8522-cf3889e7d7b5"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -30629,7 +30629,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "3350ce9c-a5ef-40c6-b4db-bdea8940a53e"
+                      "$blob": "b161a673-2335-4b26-9b15-1e38cb0b85e5"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -30685,7 +30685,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "14bb23be-7a1c-4f73-8b8a-e01cafee29d6"
+                      "$blob": "dc75d63a-488f-4c30-97be-716140e6ebf7"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -30741,7 +30741,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "cd6965d0-f4bb-495c-a200-dfcb576a1052"
+                      "$blob": "c9646ee7-6ec8-4b96-bc3e-a0d450bd69d3"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -30816,7 +30816,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "b761a544-df7a-4142-b7cc-683927cc9463"
+                      "$blob": "fb3bf945-fca8-465f-80ff-bd8c12d91209"
                     },
                     "Materials": [
                       "materials/nature/treeline001a.vmat",
@@ -30908,7 +30908,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "f6ea846c-1236-4681-a690-02883273faee"
+                      "$blob": "97c7eb39-8b82-4044-a0a4-5eccd60e4a54"
                     },
                     "Materials": [
                       "materials/tools/toolsskybox.vmat"
@@ -30964,7 +30964,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "4d5988c8-7fb8-4c99-bf47-e482ebc1a320"
+                      "$blob": "9f53e597-eaff-4ee6-bb8c-9144c9a0fa93"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
@@ -31047,7 +31047,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "eaac583f-dbd5-459b-a352-93294be6a391"
+                      "$blob": "5567e0b5-4b8e-494d-89f9-0649026de5fe"
                     },
                     "Materials": [
                       "materials/tools/toolsskybox.vmat"
@@ -31103,7 +31103,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "f9240634-60c9-4c26-91e7-377d3f8a8e4e"
+                      "$blob": "676726bc-96d0-4598-a0d8-04141de21b4b"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
@@ -31173,7 +31173,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "3c65c2e9-3e88-4b46-ac57-8becd1727956"
+                      "$blob": "ebac1124-cbb7-410e-b44a-46b33d9967e7"
                     },
                     "Materials": [
                       "materials/tools/toolsskybox.vmat"
@@ -31229,7 +31229,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "9018f988-3638-4c91-b1bf-12637877d14b"
+                      "$blob": "568177fc-f1e3-44d7-acf8-58a535bd9928"
                     },
                     "Materials": [
                       "materials/water/water_canal.vmat"
@@ -31304,7 +31304,7 @@
                   "IsTrigger": true,
                   "Mesh": {
                     "Data": {
-                      "$blob": "dbf18b23-4611-45f5-9371-ecbe309fd087"
+                      "$blob": "39977e66-e914-493e-b108-98dcc5fff183"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31360,7 +31360,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "8ef3d142-dd89-4faa-9054-0d46fd2748d4"
+                      "$blob": "7c554d10-41c8-4db0-8900-ca7756680dea"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31416,7 +31416,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "04e928b2-bd67-4714-a00b-a4701fa15f7a"
+                      "$blob": "f7cd13c4-a19d-4237-a620-6669b1a9afcc"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31472,7 +31472,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "11dd4758-51f1-4959-b538-1880fa3824ba"
+                      "$blob": "a1d03fd9-7536-499c-b382-a2df2a94c03a"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31528,7 +31528,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "a947522a-23bf-4342-80e7-4fb65b2f4d8d"
+                      "$blob": "1297f821-c00b-4068-8239-e423bdd176f3"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31584,7 +31584,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "3adc45a8-b151-4ab5-8332-5a83bdd3350e"
+                      "$blob": "8dc531a2-8ea9-4fe9-9d22-937691b76ce7"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31640,7 +31640,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "79dca67f-5d6d-48df-8727-276229c997b4"
+                      "$blob": "dbcb8cae-8e22-49d7-95b4-fff4f692d4ca"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31696,7 +31696,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "27ae3c1c-73c1-4ce1-a67e-5e3d02d1c5bf"
+                      "$blob": "c348bef8-381c-4327-bc43-bd5a0ac85b13"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31752,7 +31752,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "0c7cb7b8-0788-459f-80fc-a8000a39c48d"
+                      "$blob": "fd4532ef-447c-4f3b-adae-fdda7dc26a77"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31808,7 +31808,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "87a2468c-dbb6-4472-a0e9-f75f2a3f9ea7"
+                      "$blob": "76f8347c-ded1-4299-99f0-0aeed7e5fe6b"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31864,7 +31864,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "1fbf3620-c750-435a-896f-4dede7d82b9d"
+                      "$blob": "9401764f-4794-4567-ad53-34ff557beb18"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31920,7 +31920,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "710c4a52-576a-4274-b6e2-cde3a28b4c4d"
+                      "$blob": "a7b416f0-1ad3-4661-918f-90e678b3d2d9"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -31976,7 +31976,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "6b8ec133-e37b-4a03-9080-69d54418a837"
+                      "$blob": "8eb75de6-5648-4b87-a7a2-41bbbdccf7f9"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -32032,7 +32032,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "4466b7d4-c1fa-4d40-9b62-aeccff83fe07"
+                      "$blob": "a3b40910-ff03-4db2-ab83-9d0f02217313"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -32141,7 +32141,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "e2c02089-c501-425f-bf3b-1699313ec112"
+                      "$blob": "db18c44c-035f-4eaf-82da-9950c9a88c83"
                     },
                     "Materials": [
                       "materials/tools/toolsblocklight.vmat"
@@ -32197,7 +32197,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "a57c8fb2-4ef4-43ad-a127-4a461d67dab7"
+                      "$blob": "4f629dda-2113-4ce4-bcc4-658ff2e5db6f"
                     },
                     "Materials": [
                       "materials/tools/toolsblocklight.vmat"
@@ -32253,7 +32253,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "ddda0035-d819-4040-bb83-1755306ea689"
+                      "$blob": "e7aa7bda-5c08-49c2-ac3f-0205d2fea043"
                     },
                     "Materials": [
                       "materials/tools/toolsblocklight.vmat"
@@ -32309,7 +32309,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "72bf8cc2-5b70-4012-a55a-fdae43051f5f"
+                      "$blob": "667b0dcf-06e3-4c86-86ac-228c9f050d2f"
                     },
                     "Materials": [
                       "materials/tools/toolsblocklight.vmat"
@@ -32463,6 +32463,77 @@
           "UpdateStrategy": "OnEnabled",
           "ZFar": 4096,
           "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "91260f43-b031-44b1-97ab-de54f2a05190",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "PostProcessing",
+      "Position": "-885.344788,-263.980957,58.4639244",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.PostProcessVolume",
+          "__guid": "46b9468a-12a0-4d92-8242-e7d2e808962d",
+          "__enabled": true,
+          "Flags": 0,
+          "BlendDistance": 50,
+          "BlendWeight": 1,
+          "EditorPreview": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Priority": 0,
+          "SceneVolume": {
+            "Type": "Infinite",
+            "Sphere": {
+              "Center": "0,0,0",
+              "Radius": 10
+            },
+            "Box": {
+              "Mins": "-50,-50,-50",
+              "Maxs": "50,50,50"
+            },
+            "Capsule": {
+              "CenterA": "0,0,10",
+              "CenterB": "0,0,90",
+              "Radius": 10
+            }
+          }
+        },
+        {
+          "__type": "Sandbox.Tonemapping",
+          "__guid": "b6ac55d0-0d5f-43f6-a586-7b6bbc0d155f",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 3,
+          "AutoExposureEnabled": true,
+          "ExposureCompensation": 0,
+          "ExposureMethod": "RGB",
+          "MaximumExposure": 3,
+          "MinimumExposure": 1,
+          "Mode": "ACES",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Rate": 1
         }
       ],
       "Children": []
