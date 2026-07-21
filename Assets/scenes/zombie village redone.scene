@@ -289,7 +289,7 @@
           "IsTrigger": true,
           "Mesh": {
             "Data": {
-              "$blob": "ed5234bd-1f8e-4463-9e4c-33022652add9"
+              "$blob": "67a271b5-4203-4158-86a9-3efbaa96f38a"
             },
             "Materials": [
               "materials/nature/blendgrassmud01.vmat"
@@ -5722,7 +5722,7 @@
           "IsTrigger": false,
           "Mesh": {
             "Data": {
-              "$blob": "a51b2cdb-847e-46e5-969f-69dd47fb835c"
+              "$blob": "8f6c944a-28ec-4c3f-a960-5465bbfec971"
             },
             "Materials": [
               "materials/dev/reflectivity_30.vmat"
@@ -5778,7 +5778,7 @@
           "IsTrigger": false,
           "Mesh": {
             "Data": {
-              "$blob": "67644fd6-f8d1-44b1-b208-e7fa5c187657"
+              "$blob": "e8a2a0c8-7d89-444f-9d5e-9cdb374ba13f"
             },
             "Materials": [
               "materials/dev/reflectivity_30.vmat"
@@ -5885,7 +5885,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "e7f69ee1-93ae-49cd-8488-1740d69c6d36"
+                          "$blob": "cd97f2ea-8e71-43a1-8ed7-0c48a7dc637e"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -5941,7 +5941,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "971a78c4-1f94-4901-a8aa-a2adac8724e0"
+                          "$blob": "f20d8052-623e-4478-bdab-e69d0dcfddb7"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -5997,7 +5997,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "1e95f7f0-4254-4155-ab4f-6fba2cfa8d31"
+                          "$blob": "724ef2d3-917f-442a-ae7c-347ae4f09723"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6053,7 +6053,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "3e7cb6fd-5f2a-490d-b05c-2f667cba6567"
+                          "$blob": "af60023d-587a-46ac-89ea-822bdd084656"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6109,7 +6109,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "1e487d49-c836-4c68-aa28-849d39137322"
+                          "$blob": "6fbda972-d793-4ce9-be89-3529babd7d0b"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6165,7 +6165,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f9de2f8b-1c63-4728-9c07-6a49d0711fe0"
+                          "$blob": "45179595-09e2-43f7-b469-c7da5d623bb1"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6221,7 +6221,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "0c8b5171-c2b0-4a2d-88b7-ed92f582c503"
+                          "$blob": "913a76fc-cbe7-42af-8347-a2ec3799b420"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6277,7 +6277,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d0224792-d361-40f3-b59b-97913133ef0f"
+                          "$blob": "47a11679-565e-45bb-b373-4997282a1535"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6333,7 +6333,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "9147b267-2f66-43c2-87cf-c605832325e0"
+                          "$blob": "5b6d92aa-8bd8-49a8-9e94-b777473f369f"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6389,7 +6389,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "41bee9c0-fae9-4756-a92e-f4c10e7863be"
+                          "$blob": "192421d7-2bb3-4c60-9c8f-64d4662eca2b"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6445,7 +6445,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d26b9300-d0fe-48f9-bd88-3b2ad1f4f200"
+                          "$blob": "5953c9c0-da2a-48ac-aaee-5faa9fe8c2a8"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6501,7 +6501,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "4e7798eb-da15-4f57-acf3-5bd8b3ff74a6"
+                          "$blob": "73d35a4f-2b97-43a4-a1d7-4d175a9083c9"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6557,7 +6557,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "7e7e75c3-8786-466c-8bf4-eed1a8e5ad88"
+                          "$blob": "a8d839bc-d2a7-4b2b-a53b-027e23ec5dd9"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6613,7 +6613,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d27b5908-ad5e-4903-8784-f2cc0dbba6ff"
+                          "$blob": "9d3c64ae-1575-4a84-9fff-82256fcefe16"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6669,7 +6669,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "8953b782-5ce0-4b6b-b9b7-bc4a394d368e"
+                          "$blob": "8c168072-6f3c-4467-aa09-8842838ff37e"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6725,7 +6725,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "1042d7d2-d6d7-4a75-8282-51dec2f8e80c"
+                          "$blob": "993c4f59-df25-4310-bc4b-c0f9485b672d"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6781,7 +6781,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "edc9aae5-8e0d-4456-997c-5392cacb7b9c"
+                          "$blob": "a4b21c40-ca88-4941-a5df-7f1dd9caa314"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6837,7 +6837,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f944a297-4f48-4d9f-929c-ad62fd165d73"
+                          "$blob": "c8e2279b-19f6-4d81-84d3-716625b33b12"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6893,7 +6893,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "d3985ce3-5745-4fa1-bc12-3464115b2ce2"
+                          "$blob": "935f4e0e-f7b7-46c5-9cb7-ce00feb2f366"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -6949,7 +6949,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "65dc1e0b-8890-4d83-9fce-8552e2543ce5"
+                          "$blob": "502eb5ce-f59f-4d92-8d16-7d91a1fd5d5a"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7005,7 +7005,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "85389b4c-df2f-4cfe-8fd6-3c404abe7ac6"
+                          "$blob": "bacd648c-ed8d-4ca6-95ea-1a2f1cc2ecea"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7061,7 +7061,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "f61cc0bd-e8a5-4788-87d7-60e226e24543"
+                          "$blob": "66f77e2f-46a8-41cd-a62d-d7364d7cdcab"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7117,7 +7117,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "703bcaea-387b-4031-8fba-ad411c2be385"
+                          "$blob": "cdfeefe1-535d-49e2-a4ad-d71ac083d53a"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7173,7 +7173,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "3e49ef4a-7865-47c2-823d-8d305749096a"
+                          "$blob": "d26351dc-05d4-4e23-83b4-c67f69787952"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7229,7 +7229,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "5dd17fac-ef89-4fd9-aa67-8c63db7899ae"
+                          "$blob": "6bd296c8-280d-4406-8faa-7f1c3ab9a1c1"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7285,7 +7285,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "0450a084-d7e6-4b65-8f08-79aeae5dd4d5"
+                          "$blob": "8662f171-35b8-4616-b1cf-96ac804948d9"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7341,7 +7341,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "3840809e-d144-4db0-a257-7e7efc103191"
+                          "$blob": "86a58742-8482-426a-a46e-e9ff7f167aed"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7397,7 +7397,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "1ab1879d-a59f-4e8a-b30e-898d1568cfe8"
+                          "$blob": "742c999c-e6ea-4d6b-a2c1-c1f59c205a83"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7453,7 +7453,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "a0d25f37-2279-4d79-a921-831f74e0ec76"
+                          "$blob": "53d9657c-314d-406f-98fa-a4087c8dd66d"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7509,7 +7509,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "649eac15-c97e-4280-b7af-5c5d3d5d7d70"
+                          "$blob": "50ba203d-ad88-443d-969f-59eb51859dd5"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7565,7 +7565,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "4d9d9afb-1c50-43d0-b77a-948ca44b7c2e"
+                          "$blob": "9a2ebbd1-6919-4ea1-b300-ff62fb7ddc25"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -7621,7 +7621,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "9ce5d47f-399e-44a5-9481-c213ae0094c2"
+                          "$blob": "342e14f2-bfa9-4a71-ba08-ac87497443d3"
                         },
                         "Materials": [
                           "materials/bsp_vertex_color.vmat"
@@ -9636,7 +9636,7 @@
                   "__version": 2,
                   "Flags": 0,
                   "Name": "prop_physics",
-                  "Position": "-600,264,24",
+                  "Position": "-600,264,-2",
                   "Rotation": "0,0,0.195090339,0.980785251",
                   "Scale": "1,1,1",
                   "Tags": "",
@@ -9653,10 +9653,10 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 0,
+                      "Health": 50,
                       "IsStatic": false,
                       "MaterialGroup": null,
-                      "Model": "models/props_junk/wood_crate001a.vmdl",
+                      "Model": "models/sbox_props/wooden_crate/wooden_crate.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -9671,7 +9671,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "c387bc06-f37b-45c8-9815-f189b20e632b",
+                      "__guid": "71544247-4773-4940-bbfe-4f864d72405a",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -9680,7 +9680,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_junk/wood_crate001a.vmdl",
+                      "Model": "models/sbox_props/wooden_crate/wooden_crate.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -9698,14 +9698,14 @@
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
-                      "__guid": "7e5ac22e-0780-47e3-92d6-74f64b255d58",
+                      "__guid": "6bfe37df-93d8-4680-b4e5-8d0bb0a1d99e",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
                       "Elasticity": null,
                       "Friction": null,
                       "IsTrigger": false,
-                      "Model": "models/props_junk/wood_crate001a.vmdl",
+                      "Model": "models/sbox_props/wooden_crate/wooden_crate.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -9723,7 +9723,7 @@
                     },
                     {
                       "__type": "Sandbox.Rigidbody",
-                      "__guid": "a02660a2-1249-45df-815b-fb6a0c7c11be",
+                      "__guid": "42438ea5-1580-4a7e-82b8-b51ff04af1ef",
                       "__enabled": true,
                       "Flags": 0,
                       "AngularDamping": 0,
@@ -9731,7 +9731,7 @@
                       "EnhancedCcd": false,
                       "Gravity": true,
                       "GravityScale": 1,
-                      "ImpactDamage": 0,
+                      "ImpactDamage": 25,
                       "LinearDamping": 0,
                       "Locking": {
                         "X": false,
@@ -9742,8 +9742,8 @@
                         "Roll": false
                       },
                       "MassCenterOverride": "0,0,0",
-                      "MassOverride": 0,
-                      "MinImpactDamageSpeed": 500,
+                      "MassOverride": 7,
+                      "MinImpactDamageSpeed": 1100,
                       "MotionEnabled": true,
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
@@ -9764,7 +9764,7 @@
                   "__version": 2,
                   "Flags": 0,
                   "Name": "prop_physics",
-                  "Position": "-592,312,24",
+                  "Position": "-592,312,-2",
                   "Rotation": "0,0,0.169349506,0.985556066",
                   "Scale": "1,1,1",
                   "Tags": "",
@@ -9781,10 +9781,10 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 0,
+                      "Health": 50,
                       "IsStatic": false,
                       "MaterialGroup": null,
-                      "Model": "models/props_junk/wood_crate001a.vmdl",
+                      "Model": "models/sbox_props/wooden_crate/wooden_crate.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -9799,7 +9799,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "642c6b8f-aef1-4e8f-af3f-6e5ac6f0571a",
+                      "__guid": "467a4e22-53c7-4310-b130-4990f445ff30",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -9808,7 +9808,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_junk/wood_crate001a.vmdl",
+                      "Model": "models/sbox_props/wooden_crate/wooden_crate.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -9826,14 +9826,14 @@
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
-                      "__guid": "93c94466-a5e5-4f87-9ccd-05bf02b4cd6c",
+                      "__guid": "4d51742d-d8d7-4106-b2ec-f93f22b377a1",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
                       "Elasticity": null,
                       "Friction": null,
                       "IsTrigger": false,
-                      "Model": "models/props_junk/wood_crate001a.vmdl",
+                      "Model": "models/sbox_props/wooden_crate/wooden_crate.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -9851,7 +9851,7 @@
                     },
                     {
                       "__type": "Sandbox.Rigidbody",
-                      "__guid": "fe675a1d-7f54-44dd-b536-3084c8c89e43",
+                      "__guid": "95f7a960-4ffa-4f4b-bda6-e3311d1c8957",
                       "__enabled": true,
                       "Flags": 0,
                       "AngularDamping": 0,
@@ -9859,7 +9859,7 @@
                       "EnhancedCcd": false,
                       "Gravity": true,
                       "GravityScale": 1,
-                      "ImpactDamage": 0,
+                      "ImpactDamage": 25,
                       "LinearDamping": 0,
                       "Locking": {
                         "X": false,
@@ -9870,8 +9870,8 @@
                         "Roll": false
                       },
                       "MassCenterOverride": "0,0,0",
-                      "MassOverride": 0,
-                      "MinImpactDamageSpeed": 500,
+                      "MassOverride": 7,
+                      "MinImpactDamageSpeed": 1100,
                       "MotionEnabled": true,
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
@@ -9892,7 +9892,7 @@
                   "__version": 2,
                   "Flags": 0,
                   "Name": "prop_physics",
-                  "Position": "-592,288,64",
+                  "Position": "-592,288,28",
                   "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "",
@@ -9909,10 +9909,10 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 0,
+                      "Health": 50,
                       "IsStatic": false,
                       "MaterialGroup": null,
-                      "Model": "models/props_junk/wood_crate001a.vmdl",
+                      "Model": "models/sbox_props/wooden_crate/wooden_crate.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -9927,7 +9927,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "3d2d2282-3756-4faf-a671-3425412bf8a4",
+                      "__guid": "9d6f268b-fd11-4ae8-b334-35d3378f7852",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -9936,7 +9936,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_junk/wood_crate001a.vmdl",
+                      "Model": "models/sbox_props/wooden_crate/wooden_crate.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -9954,14 +9954,14 @@
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
-                      "__guid": "ca2bcfb4-07b5-40f8-972e-021dd6eddfd7",
+                      "__guid": "082df31f-9ccf-4354-b24c-7e479c12b558",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
                       "Elasticity": null,
                       "Friction": null,
                       "IsTrigger": false,
-                      "Model": "models/props_junk/wood_crate001a.vmdl",
+                      "Model": "models/sbox_props/wooden_crate/wooden_crate.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -9979,7 +9979,7 @@
                     },
                     {
                       "__type": "Sandbox.Rigidbody",
-                      "__guid": "de4c9bc5-49c1-4586-9144-b2c6215a4026",
+                      "__guid": "136d033a-7b6b-4a64-ab71-e6206d046e08",
                       "__enabled": true,
                       "Flags": 0,
                       "AngularDamping": 0,
@@ -9987,7 +9987,7 @@
                       "EnhancedCcd": false,
                       "Gravity": true,
                       "GravityScale": 1,
-                      "ImpactDamage": 0,
+                      "ImpactDamage": 25,
                       "LinearDamping": 0,
                       "Locking": {
                         "X": false,
@@ -9998,8 +9998,8 @@
                         "Roll": false
                       },
                       "MassCenterOverride": "0,0,0",
-                      "MassOverride": 0,
-                      "MinImpactDamageSpeed": 500,
+                      "MassOverride": 7,
+                      "MinImpactDamageSpeed": 1100,
                       "MotionEnabled": true,
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
@@ -15436,7 +15436,7 @@
                   "__version": 2,
                   "Flags": 0,
                   "Name": "prop_physics",
-                  "Position": "-464,416,20",
+                  "Position": "-464,416,4",
                   "Rotation": "0,-0,-0.892978966,0.450098395",
                   "Scale": "1,1,1",
                   "Tags": "",
@@ -15453,10 +15453,10 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 0,
+                      "Health": 55,
                       "IsStatic": false,
                       "MaterialGroup": null,
-                      "Model": "models/props_wasteland/barricade001a.vmdl",
+                      "Model": "models/sbox_props/folding_construction_sign/folding_construction_sign.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -15471,7 +15471,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "730eb0a8-ad73-4885-9cf0-f49e8dfbd5b9",
+                      "__guid": "3ea06668-311d-4d4c-ad3a-b73bd23de0ed",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -15480,7 +15480,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_wasteland/barricade001a.vmdl",
+                      "Model": "models/sbox_props/folding_construction_sign/folding_construction_sign.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -15498,14 +15498,14 @@
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
-                      "__guid": "2b3124c5-ad8c-41b6-8d17-db84c577f3b0",
+                      "__guid": "d1aee94c-8d97-4177-af94-254de95a6bf9",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
                       "Elasticity": null,
                       "Friction": null,
                       "IsTrigger": false,
-                      "Model": "models/props_wasteland/barricade001a.vmdl",
+                      "Model": "models/sbox_props/folding_construction_sign/folding_construction_sign.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -15523,7 +15523,7 @@
                     },
                     {
                       "__type": "Sandbox.Rigidbody",
-                      "__guid": "b4ea494b-01fa-4654-92b8-5418d7b2b392",
+                      "__guid": "0421bcda-065d-42b3-8c0b-ac342c79ca94",
                       "__enabled": true,
                       "Flags": 0,
                       "AngularDamping": 0,
@@ -19895,7 +19895,7 @@
                 {
                   "__guid": "251936a4-31f5-4a17-8a64-9d44b00ffcd3",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1119,303,1",
                   "Rotation": "0,0,0.34611702,0.938191354",
@@ -19988,7 +19988,7 @@
                 {
                   "__guid": "c674b8b6-f0f7-4db3-b40e-7f1c5347ff71",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1152,833,155",
                   "Rotation": "0,0,0.707106769,0.707106769",
@@ -20081,7 +20081,7 @@
                 {
                   "__guid": "642b4bd6-e6d1-4718-a77a-7ab59d6e3967",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1024,834,155",
                   "Rotation": "0,0,0.707106769,0.707106769",
@@ -20174,7 +20174,7 @@
                 {
                   "__guid": "472b489b-6229-4ed1-a4c2-c400ba5c45b9",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-947,849,136",
                   "Rotation": "0,0,0.707106769,0.707106769",
@@ -20267,7 +20267,7 @@
                 {
                   "__guid": "ece60709-6ae6-4093-b573-2dbd842990e1",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-929,932,155",
                   "Rotation": "0,0,0.00436334452,0.999990463",
@@ -20360,7 +20360,7 @@
                 {
                   "__guid": "e63730cd-c3fc-4b7e-862a-820e9bd04e57",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-929,1022,155",
                   "Rotation": "0,0,0.00436334452,0.999990463",
@@ -20453,7 +20453,7 @@
                 {
                   "__guid": "9f88e8f8-a627-493d-bb98-6adc0012c8b2",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-995,1084,155",
                   "Rotation": "0,0,0.707106769,0.707106769",
@@ -20546,7 +20546,7 @@
                 {
                   "__guid": "619e9b78-0355-4c12-b3b8-38c766246413",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1123,1083,155",
                   "Rotation": "0,0,0.707106769,0.707106769",
@@ -20639,7 +20639,7 @@
                 {
                   "__guid": "9da9a405-ed91-40ae-be6c-3fdb175c882e",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-704,-32,128",
                   "Rotation": "0,-0,-0.707106769,0.707106769",
@@ -20732,10 +20732,10 @@
                 {
                   "__guid": "c5e1808b-dc7b-462a-85e2-91c6b757a592",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "-589,624,162",
-                  "Rotation": "0,0,0.713250458,0.700909257",
+                  "Position": "-560,624,188",
+                  "Rotation": "0,0,1,-4.37113883E-08",
                   "Scale": "1,1,1",
                   "Tags": "",
                   "Enabled": true,
@@ -20751,10 +20751,10 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 0,
+                      "Health": 20,
                       "IsStatic": true,
                       "MaterialGroup": null,
-                      "Model": "models/props_trainstation/column_light001b.vmdl",
+                      "Model": "models/props/sconce_wall_light/sconce_wall_light.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -20769,7 +20769,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "64bd9860-8dd7-4804-8630-3a303ffba14b",
+                      "__guid": "616cd43b-98bf-4c43-8510-7031f3c0b065",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -20778,7 +20778,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_trainstation/column_light001b.vmdl",
+                      "Model": "models/props/sconce_wall_light/sconce_wall_light.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -20796,14 +20796,14 @@
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
-                      "__guid": "f2c222a0-2320-4f22-8d3a-4d96f3d640c5",
+                      "__guid": "03b498e8-1ef7-4320-9b11-ebd3280e7fb2",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
                       "Elasticity": null,
                       "Friction": null,
                       "IsTrigger": false,
-                      "Model": "models/props_trainstation/column_light001b.vmdl",
+                      "Model": "models/props/sconce_wall_light/sconce_wall_light.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -20825,10 +20825,10 @@
                 {
                   "__guid": "07d1fe0b-b0a3-4498-8836-dc912669f1e8",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "-806,220,183",
-                  "Rotation": "0,0,0.0130895963,0.999914348",
+                  "Position": "-806,192,208",
+                  "Rotation": "0,0,0.716302037,0.697790444",
                   "Scale": "1,1,1",
                   "Tags": "",
                   "Enabled": true,
@@ -20844,10 +20844,10 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 0,
+                      "Health": 20,
                       "IsStatic": true,
                       "MaterialGroup": null,
-                      "Model": "models/props_trainstation/column_light001b.vmdl",
+                      "Model": "models/props/sconce_wall_light/sconce_wall_light.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -20862,7 +20862,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "a0b33c3f-bb2c-457c-a9f0-afc562520494",
+                      "__guid": "29eb860c-1a20-47e8-be0e-2738cfd90a57",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -20871,7 +20871,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_trainstation/column_light001b.vmdl",
+                      "Model": "models/props/sconce_wall_light/sconce_wall_light.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -20889,14 +20889,14 @@
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
-                      "__guid": "b26720ac-ad87-4f26-9cba-e56cbb69e512",
+                      "__guid": "53d7e794-4f6d-44b5-94b2-a17a3229cf44",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
                       "Elasticity": null,
                       "Friction": null,
                       "IsTrigger": false,
-                      "Model": "models/props_trainstation/column_light001b.vmdl",
+                      "Model": "models/props/sconce_wall_light/sconce_wall_light.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -20918,7 +20918,7 @@
                 {
                   "__guid": "64ba8ffa-2a06-419d-b3f1-3d1016f8ce74",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1372.06995,542.646973,1",
                   "Rotation": "0,0,0.5,0.866025388",
@@ -21011,7 +21011,7 @@
                 {
                   "__guid": "a87cf7f3-435a-4761-b2bd-3892e8949633",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1272,306.697998,200",
                   "Rotation": "0,0,0,1",
@@ -21104,7 +21104,7 @@
                 {
                   "__guid": "83df73aa-2a47-47a1-a9c0-8d004359b23e",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1315,956.697998,200",
                   "Rotation": "0,0,0,1",
@@ -21197,7 +21197,7 @@
                 {
                   "__guid": "7821ae0b-c8a7-48a3-a7cd-28f46173894a",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1207,872.914001,201.419998",
                   "Rotation": "0,0,0,1",
@@ -21290,10 +21290,10 @@
                 {
                   "__guid": "a1b31a1f-b54f-4823-9c20-33da5f46ed69",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "-702.789001,757.736023,95.4199982",
-                  "Rotation": "0,-0,-0.716301918,0.697790504",
+                  "Position": "-702.789001,768,100",
+                  "Rotation": "0.493412375,0.506501913,-0.506501913,0.493412375",
                   "Scale": "1,1,1",
                   "Tags": "",
                   "Enabled": true,
@@ -21309,10 +21309,10 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 0,
+                      "Health": 10,
                       "IsStatic": true,
                       "MaterialGroup": null,
-                      "Model": "models/props_lab/walllight001a.vmdl",
+                      "Model": "models/props/bulkhead_light/bulkhead_light.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -21327,7 +21327,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "0c71be35-58b0-4ee5-90e5-b40372682da1",
+                      "__guid": "f063af29-6508-499c-9ad2-e663b1d620be",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -21336,7 +21336,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_lab/walllight001a.vmdl",
+                      "Model": "models/props/bulkhead_light/bulkhead_light.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -21354,14 +21354,14 @@
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
-                      "__guid": "d3399059-f5fe-4f06-bd8a-75fe61ce01b9",
+                      "__guid": "87f66fae-ab5f-4670-9e9d-fc6772e76ff5",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
                       "Elasticity": null,
                       "Friction": null,
                       "IsTrigger": false,
-                      "Model": "models/props_lab/walllight001a.vmdl",
+                      "Model": "models/props/bulkhead_light/bulkhead_light.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -21383,7 +21383,7 @@
                 {
                   "__guid": "99838588-cf54-4d28-8c53-da6e4c54fe39",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1270,306.697998,79",
                   "Rotation": "0,0,0,1",
@@ -21476,7 +21476,7 @@
                 {
                   "__guid": "b7131969-5cd9-4871-ae57-2700762e4373",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1133.73999,337.210999,159.419998",
                   "Rotation": "0,-0,-0.0130896727,0.999914348",
@@ -21569,7 +21569,7 @@
                 {
                   "__guid": "d099b1e9-d296-455c-8d6d-b19a698e434a",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1280,995,8",
                   "Rotation": "0,0,0.707106769,0.707106769",
@@ -21662,11 +21662,11 @@
                 {
                   "__guid": "3a8c15e9-0655-40e1-89cd-25814a9e2937",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-464,40,0",
                   "Rotation": "0,0,0,1",
-                  "Scale": "1,1,1",
+                  "Scale": "1,1,0.689999819",
                   "Tags": "",
                   "Enabled": true,
                   "NetworkMode": 2,
@@ -21684,7 +21684,7 @@
                       "Health": 0,
                       "IsStatic": true,
                       "MaterialGroup": null,
-                      "Model": "models/props_foliage/shrub_01a.vmdl",
+                      "Model": "models/sbox_props/shrubs/pine/pine_bush_low_a.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -21699,7 +21699,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "861b2058-eb96-430b-8882-b9164c73947a",
+                      "__guid": "393340d6-3448-46e1-9417-56343fbc10bf",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -21708,7 +21708,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_foliage/shrub_01a.vmdl",
+                      "Model": "models/rust_nature/overgrowth/bush_dead.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -21723,31 +21723,6 @@
                       },
                       "RenderType": "On",
                       "Tint": "1,1,1,1"
-                    },
-                    {
-                      "__type": "Sandbox.ModelCollider",
-                      "__guid": "9f4cd71b-12dd-44bb-bd82-fcd6511ec0c2",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "ColliderFlags": 0,
-                      "Elasticity": null,
-                      "Friction": null,
-                      "IsTrigger": false,
-                      "Model": "models/props_foliage/shrub_01a.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnObjectTriggerEnter": null,
-                      "OnObjectTriggerExit": null,
-                      "OnTriggerEnter": null,
-                      "OnTriggerExit": null,
-                      "RollingResistance": null,
-                      "Static": true,
-                      "Surface": null,
-                      "SurfaceVelocity": "0,0,0"
                     }
                   ],
                   "Children": []
@@ -21755,11 +21730,11 @@
                 {
                   "__guid": "243abd8a-afb5-44b9-9179-3c18febb080b",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-368,40,0",
                   "Rotation": "0,0,0,1",
-                  "Scale": "1,1,1",
+                  "Scale": "1,1,0.689999819",
                   "Tags": "",
                   "Enabled": true,
                   "NetworkMode": 2,
@@ -21777,7 +21752,7 @@
                       "Health": 0,
                       "IsStatic": true,
                       "MaterialGroup": null,
-                      "Model": "models/props_foliage/shrub_01a.vmdl",
+                      "Model": "models/sbox_props/shrubs/pine/pine_bush_low_a.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -21792,7 +21767,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "2a23ca96-9738-4775-8e0a-b386526500b3",
+                      "__guid": "dda8a103-cf12-4450-8404-8fab117475e1",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -21801,7 +21776,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_foliage/shrub_01a.vmdl",
+                      "Model": "models/rust_nature/overgrowth/bush_dead.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -21816,31 +21791,6 @@
                       },
                       "RenderType": "On",
                       "Tint": "1,1,1,1"
-                    },
-                    {
-                      "__type": "Sandbox.ModelCollider",
-                      "__guid": "49805c15-f3d9-4892-91e5-ba4eec84ed2b",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "ColliderFlags": 0,
-                      "Elasticity": null,
-                      "Friction": null,
-                      "IsTrigger": false,
-                      "Model": "models/props_foliage/shrub_01a.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnObjectTriggerEnter": null,
-                      "OnObjectTriggerExit": null,
-                      "OnTriggerEnter": null,
-                      "OnTriggerExit": null,
-                      "RollingResistance": null,
-                      "Static": true,
-                      "Surface": null,
-                      "SurfaceVelocity": "0,0,0"
                     }
                   ],
                   "Children": []
@@ -21848,7 +21798,7 @@
                 {
                   "__guid": "a178844e-1db9-48ed-bf89-9f1190f46370",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-208,672,232",
                   "Rotation": "0,0,0,1",
@@ -21941,7 +21891,7 @@
                 {
                   "__guid": "7fa56fbc-44a4-4f6b-823b-08246adb81a8",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-352,888,232",
                   "Rotation": "0,0,0,1",
@@ -22034,7 +21984,7 @@
                 {
                   "__guid": "dae31fa8-66a3-483e-bde5-9dcf4c681105",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-304,776,232",
                   "Rotation": "0,0,0,1",
@@ -22127,7 +22077,7 @@
                 {
                   "__guid": "ad62ad6e-40a8-4c2b-9070-4bf53462fc98",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-24,880,232",
                   "Rotation": "0,0,0,1",
@@ -22220,7 +22170,7 @@
                 {
                   "__guid": "23411d8f-27a8-441a-819c-1736c3720c77",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-16,728,232",
                   "Rotation": "0,0,0,1",
@@ -22313,7 +22263,7 @@
                 {
                   "__guid": "96df19ce-3c09-4383-ad5f-5c248e66d877",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1024,1344,64",
                   "Rotation": "0,0,0,1",
@@ -22406,7 +22356,7 @@
                 {
                   "__guid": "50225d94-91d7-484a-8f36-a2de80e1d811",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-704,1336,64",
                   "Rotation": "0,0,0,1",
@@ -22499,7 +22449,7 @@
                 {
                   "__guid": "f69980e1-d6e9-4383-9b6b-c98c92288ff0",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1632,1320,64",
                   "Rotation": "0,0,0,1",
@@ -22592,7 +22542,7 @@
                 {
                   "__guid": "556ae9f7-2e14-46f8-91a5-bf58232d677d",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1728,744,0",
                   "Rotation": "0,0,0,1",
@@ -22685,7 +22635,7 @@
                 {
                   "__guid": "e2796914-758f-4f90-91ef-1f1c8de772e3",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-2080,464,176",
                   "Rotation": "0,0,0,1",
@@ -22778,7 +22728,7 @@
                 {
                   "__guid": "9478e10a-8128-4893-98be-b50f0f928bbd",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1648,-184,40",
                   "Rotation": "0,0,0,1",
@@ -22871,7 +22821,7 @@
                 {
                   "__guid": "2e6977ae-6555-466a-ae22-4d826f8a3c7f",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-2072,-424,200",
                   "Rotation": "0,0,0,1",
@@ -22964,7 +22914,7 @@
                 {
                   "__guid": "e7382b4e-c464-451c-84cd-f84c8870fa2c",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1176,-840,64",
                   "Rotation": "0,0,0,1",
@@ -23057,7 +23007,7 @@
                 {
                   "__guid": "8511c838-2e9c-4fac-83d1-4eb8b0224259",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-808,-936,64",
                   "Rotation": "0,0,0,1",
@@ -23150,7 +23100,7 @@
                 {
                   "__guid": "c761b715-5fa6-4021-b243-25e29b268976",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-2048,1128,152",
                   "Rotation": "0,0,0,1",
@@ -23243,7 +23193,7 @@
                 {
                   "__guid": "6140e6fc-d87b-4775-b492-b5b117d4fb42",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1205,1044,201.419998",
                   "Rotation": "0,0,0,1",
@@ -23336,7 +23286,7 @@
                 {
                   "__guid": "3faf2b0f-3cee-49a3-9a83-b74c25658c4e",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1364,689,195",
                   "Rotation": "0,0,0,1",
@@ -23429,7 +23379,7 @@
                 {
                   "__guid": "3dabc706-1ca3-4ed8-b551-d62a63a5b775",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1392,448,36",
                   "Rotation": "0,0,0,1",
@@ -23522,7 +23472,7 @@
                 {
                   "__guid": "a98cb508-a8bd-4420-8bde-a9d442c04e09",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1207,1024,36",
                   "Rotation": "0,0,0,1",
@@ -23615,7 +23565,7 @@
                 {
                   "__guid": "9615e056-58ed-4538-a650-a05b7edc8b3c",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-984,1056,0",
                   "Rotation": "0,-0,-0.719339967,0.69465822",
@@ -23708,7 +23658,7 @@
                 {
                   "__guid": "6576b379-e07a-4dcd-a378-cdfc4be1e5f9",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1192,872,0",
                   "Rotation": "0,0,0,1",
@@ -23801,7 +23751,7 @@
                 {
                   "__guid": "54068564-022e-4a69-897c-53ff117cff24",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1192,920,0",
                   "Rotation": "0,0,0,1",
@@ -23894,7 +23844,7 @@
                 {
                   "__guid": "1ffae088-4ad8-4134-822c-c786f86dd161",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1095.23999,1078.02002,104",
                   "Rotation": "0,-0,-0.700909317,0.713250399",
@@ -23987,7 +23937,7 @@
                 {
                   "__guid": "dd1cf013-d453-4512-9e4b-e148df36ed3d",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1248,192,2",
                   "Rotation": "0,-0,-0.25037995,0.968147635",
@@ -24080,7 +24030,7 @@
                 {
                   "__guid": "1d72e4da-debe-494e-ba9a-dd84f12ed327",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-740,124,380",
                   "Rotation": "0,0,0,1",
@@ -24173,7 +24123,7 @@
                 {
                   "__guid": "b42db83c-42bc-458b-83a3-3d6111022309",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-672,0,346",
                   "Rotation": "0,0,0,1",
@@ -24266,7 +24216,7 @@
                 {
                   "__guid": "8696744f-eb3e-481d-8b96-c5cfff0ea8e0",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1242,296,342",
                   "Rotation": "0,0,0,1",
@@ -24359,7 +24309,7 @@
                 {
                   "__guid": "8b757233-8652-4f6a-aaa9-be29e36b9e67",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1143,506,255",
                   "Rotation": "0,0,0.694658399,0.719339788",
@@ -24452,7 +24402,7 @@
                 {
                   "__guid": "b952aea5-bd57-4580-9170-62d88bc4676a",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1143,506,127",
                   "Rotation": "0,0,0.694658399,0.719339788",
@@ -24545,7 +24495,7 @@
                 {
                   "__guid": "8cb3382c-a89f-4aba-8531-0ace2ca1c2ed",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1232,178,440",
                   "Rotation": "0,0,0.74314487,0.669130564",
@@ -24638,7 +24588,7 @@
                 {
                   "__guid": "5b3d9d8b-20ff-4fde-8cdd-b833d407de2e",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1298,961,445",
                   "Rotation": "0,0,0.74314487,0.669130564",
@@ -24731,7 +24681,7 @@
                 {
                   "__guid": "302041fe-488a-424d-a71d-70d92c8161b7",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1302,997,354",
                   "Rotation": "0,-0,-0.598324716,0.801253736",
@@ -24824,9 +24774,9 @@
                 {
                   "__guid": "1869ec10-b452-4386-8b59-53f2e0f47233",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "229.347015,328.889038,7.62939453E-06",
+                  "Position": "229.347015,328.889038,-6",
                   "Rotation": "0,0,-0.850352228,-0.526214004",
                   "Scale": "1,1,1",
                   "Tags": "",
@@ -24917,10 +24867,10 @@
                 {
                   "__guid": "1df94b34-b35d-4c61-a7c2-6b3cbf361b86",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "-719,205,176",
-                  "Rotation": "0,0,0.704014719,0.710185409",
+                  "Position": "-719,196,176",
+                  "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "",
                   "Enabled": true,
@@ -24939,7 +24889,7 @@
                       "Health": 0,
                       "IsStatic": true,
                       "MaterialGroup": null,
-                      "Model": "models/props_lab/powerbox01a.vmdl",
+                      "Model": "models/props/aircon_unit_wall/aircon_unit_small_wall.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -24954,7 +24904,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "09dd9309-5679-4902-87b6-59c1c16476d6",
+                      "__guid": "fb40e4bd-59db-4fc3-86a0-0c53d7739f0c",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -24963,7 +24913,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_lab/powerbox01a.vmdl",
+                      "Model": "models/props/aircon_unit_wall/aircon_unit_small_wall.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -24981,14 +24931,14 @@
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
-                      "__guid": "96bfabd2-5ab3-497f-9296-796cc4505ca4",
+                      "__guid": "24327837-103e-436c-903e-6886dcc4e280",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
                       "Elasticity": null,
                       "Friction": null,
                       "IsTrigger": false,
-                      "Model": "models/props_lab/powerbox01a.vmdl",
+                      "Model": "models/props/aircon_unit_wall/aircon_unit_small_wall.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -25010,10 +24960,10 @@
                 {
                   "__guid": "c1a4abbb-a349-4756-946a-52fc46552168",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "-648,201,176",
-                  "Rotation": "0,0,0.704014719,0.710185409",
+                  "Position": "-648,192,176",
+                  "Rotation": "0,0,0,1",
                   "Scale": "1,1,1",
                   "Tags": "",
                   "Enabled": true,
@@ -25032,7 +24982,7 @@
                       "Health": 0,
                       "IsStatic": true,
                       "MaterialGroup": null,
-                      "Model": "models/props_lab/powerbox01a.vmdl",
+                      "Model": "models/props/aircon_unit_wall/aircon_unit_small_wall.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -25047,7 +24997,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "9ee07420-92f9-4eac-807d-9e3de66aaf7e",
+                      "__guid": "1cd121bf-7caa-4790-a903-1b4475b6aa88",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -25056,7 +25006,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_lab/powerbox01a.vmdl",
+                      "Model": "models/props/aircon_unit_wall/aircon_unit_small_wall.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -25074,14 +25024,14 @@
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
-                      "__guid": "d714fa5e-ee46-433b-b3fd-69e44e8e7482",
+                      "__guid": "f124d332-afbd-48dc-a9ec-f9bbd8ffeceb",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
                       "Elasticity": null,
                       "Friction": null,
                       "IsTrigger": false,
-                      "Model": "models/props_lab/powerbox01a.vmdl",
+                      "Model": "models/props/aircon_unit_wall/aircon_unit_small_wall.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -25103,7 +25053,7 @@
                 {
                   "__guid": "82f0a4ba-1d83-4812-9f68-2959375f140e",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1235,651,174.826004",
                   "Rotation": "0,0,0,1",
@@ -25196,7 +25146,7 @@
                 {
                   "__guid": "036aa077-2279-4c8e-b0b4-fb54f6d2d7f3",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1126,812,19",
                   "Rotation": "0,-0,-0.704014778,0.710185349",
@@ -25289,7 +25239,7 @@
                 {
                   "__guid": "2446c36b-3fc9-437a-b937-28dd8c6512d9",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1299,811,19",
                   "Rotation": "0,-0,-0.704014778,0.710185349",
@@ -25382,7 +25332,7 @@
                 {
                   "__guid": "251e7bb7-b516-4c25-9fca-9a3ac318929e",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1209,1240,190",
                   "Rotation": "0,-0,-0.704014778,0.710185349",
@@ -25475,7 +25425,7 @@
                 {
                   "__guid": "a795acf7-21fc-49d9-89ec-c66810ac7cfc",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1360,1240,190",
                   "Rotation": "0,-0,-0.704014778,0.710185349",
@@ -25568,7 +25518,7 @@
                 {
                   "__guid": "419a9585-da3d-4840-87bc-9f9b93b6a2aa",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "176,352,192",
                   "Rotation": "-0,0,1,-4.37113883E-08",
@@ -25661,7 +25611,7 @@
                 {
                   "__guid": "d76fb0ff-76dc-4524-8165-4c9a089e10e6",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "176,107,192",
                   "Rotation": "-0,0,1,-4.37113883E-08",
@@ -25754,7 +25704,7 @@
                 {
                   "__guid": "b7e6ad33-6a56-4db7-aef3-77f4acf30e9a",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-736,936,128",
                   "Rotation": "0,-0.707106769,0,0.707106769",
@@ -25847,7 +25797,7 @@
                 {
                   "__guid": "29269713-1969-4f38-a429-66cc156179c2",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-864,520,8",
                   "Rotation": "0,0,0,1",
@@ -25940,10 +25890,10 @@
                 {
                   "__guid": "b64f1510-b5b7-43c4-98be-14516979644a",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "-672,208,8",
-                  "Rotation": "0,-0,-0.636078298,0.771624506",
+                  "Position": "-672,208,0",
+                  "Rotation": "0,0,-0.0348996222,0.999390841",
                   "Scale": "1,1,1",
                   "Tags": "",
                   "Enabled": true,
@@ -25962,7 +25912,7 @@
                       "Health": 0,
                       "IsStatic": true,
                       "MaterialGroup": null,
-                      "Model": "models/props_junk/trashcluster01a.vmdl",
+                      "Model": "models/props/binbags/binbag_pile_a1.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -25977,7 +25927,7 @@
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
-                      "__guid": "1a8abe11-8619-4d44-80db-dfec261cddec",
+                      "__guid": "f638480a-733c-4d4c-9f61-0df7a810ce9d",
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
@@ -25986,7 +25936,7 @@
                       "MaterialGroup": null,
                       "MaterialOverride": null,
                       "Materials": null,
-                      "Model": "models/props_junk/trashcluster01a.vmdl",
+                      "Model": "models/props/binbags/binbag_pile_a1.vmdl",
                       "OnComponentDestroy": null,
                       "OnComponentDisabled": null,
                       "OnComponentEnabled": null,
@@ -26001,31 +25951,6 @@
                       },
                       "RenderType": "On",
                       "Tint": "1,1,1,1"
-                    },
-                    {
-                      "__type": "Sandbox.ModelCollider",
-                      "__guid": "5b1c4380-5df3-424a-8ca5-f8a69d58e256",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "ColliderFlags": 0,
-                      "Elasticity": null,
-                      "Friction": null,
-                      "IsTrigger": false,
-                      "Model": "models/props_junk/trashcluster01a.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnObjectTriggerEnter": null,
-                      "OnObjectTriggerExit": null,
-                      "OnTriggerEnter": null,
-                      "OnTriggerExit": null,
-                      "RollingResistance": null,
-                      "Static": true,
-                      "Surface": null,
-                      "SurfaceVelocity": "0,0,0"
                     }
                   ],
                   "Children": []
@@ -26033,7 +25958,7 @@
                 {
                   "__guid": "f4e15914-2d29-4a76-b2ed-48a6cf3392a0",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-632,-512,456",
                   "Rotation": "0,0,0,1",
@@ -26126,7 +26051,7 @@
                 {
                   "__guid": "e7480b51-cfd1-4334-ad43-fceb0e24bb88",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1092,-515,38",
                   "Rotation": "0,0,-1,-4.37113883E-08",
@@ -26219,7 +26144,7 @@
                 {
                   "__guid": "52185f57-d11f-47ca-a8be-e2a35edb1737",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1233,-551,19",
                   "Rotation": "0,0,0.707106769,0.707106769",
@@ -26312,7 +26237,7 @@
                 {
                   "__guid": "3da926a4-7475-4b98-9fb0-0e91e523f606",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1180,-549,37",
                   "Rotation": "0,0,0.793353319,0.60876143",
@@ -26405,7 +26330,7 @@
                 {
                   "__guid": "cbbb5598-5e34-4af5-a0c7-de7587fb7b6d",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1380,-223,1",
                   "Rotation": "0,0,0.34611702,0.938191354",
@@ -26498,7 +26423,7 @@
                 {
                   "__guid": "45deb5f0-7727-40b7-8cd8-22d7a0114c14",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1136,-408,216",
                   "Rotation": "0,0,0,1",
@@ -26591,7 +26516,7 @@
                 {
                   "__guid": "161be9b0-7949-470f-8fac-4125f8b2a781",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1272,-408,128",
                   "Rotation": "0,-0,-0.707106769,0.707106769",
@@ -26684,7 +26609,7 @@
                 {
                   "__guid": "40a407ed-57f9-46f7-993c-f945d8790360",
                   "__version": 2,
-                  "Flags": 0,
+                  "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "-1000,-328,128",
                   "Rotation": "0,-0,-0.707106769,0.707106769",
@@ -26781,7 +26706,7 @@
         {
           "__guid": "1fbc519a-f143-4355-ab2c-40c16cc138d4",
           "__version": 2,
-          "Flags": 0,
+          "Flags": 32768,
           "Name": "Displacements",
           "Position": "0,0,0",
           "Rotation": "0,0,0,1",
@@ -26825,7 +26750,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "c1004856-6562-419c-8b71-f9a255959b4b"
+                      "$blob": "06dfa50b-27e5-4530-b542-ac253786d843"
                     },
                     "Materials": [
                       "materials/nature/blenddirtgrass001b.vmat"
@@ -26881,7 +26806,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "04790037-6f38-4c4c-a7ee-49674e35acd5"
+                      "$blob": "0cd9aecb-88ea-4fd9-b9aa-5e88ffe05721"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -26937,7 +26862,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "52f0ad64-f6d7-4a78-b5d8-019527a61fd1"
+                      "$blob": "04af9f53-78b7-410c-93c3-cedc0ea9477c"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -26993,7 +26918,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "0bab5cf6-b307-40bb-a1b6-0d4b8dba5240"
+                      "$blob": "04363c48-ce41-403d-b214-60a36dd12115"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -27049,7 +26974,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "04a11e49-438b-4fcd-9a0f-1b54053d5712"
+                      "$blob": "765da1de-9b6c-4ebb-8d88-5efaf930f413"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -27105,7 +27030,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "5511ba5a-36ea-4b9f-b4a7-ca5b4a9b73c4"
+                      "$blob": "8d78f899-79f6-4a7d-a10d-e0d2716b7351"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -27161,7 +27086,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "0d2569a9-1120-4922-bd13-c4b1bf8816c4"
+                      "$blob": "7b7309b4-ac85-4399-b3a4-156e1814ce5c"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -27217,7 +27142,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "ee1dedfe-2799-4f57-84a1-c6d0cfb2dfba"
+                      "$blob": "9d606870-440e-4f2d-97b5-64bae75b6f31"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -27273,7 +27198,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "9f13857f-074a-4bbc-9c3d-59b1604ffd43"
+                      "$blob": "d382dc08-d694-43b1-8130-99cb58c99d57"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -27329,7 +27254,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "ec445e35-9df3-45a0-931d-4406c4c76e8f"
+                      "$blob": "a7cbb2ae-4441-4217-a598-437001c533e5"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -27385,7 +27310,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "9546072b-f5fd-41e0-896e-51f1c2cbf8eb"
+                      "$blob": "a96adefd-3a98-489f-b837-e150eeffb776"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
@@ -27441,7 +27366,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "565cc530-0e00-4362-bdce-b4befaad0e45"
+                      "$blob": "4bbe0863-9144-4c92-a398-6d3952514ad0"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
@@ -27497,7 +27422,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "8f287256-9d35-4bd6-a2b0-e77949969eef"
+                      "$blob": "1e45b9cb-308f-459d-81ae-f601bc7df4b4"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/nature/m_nature_cliffface_001a/cliffface001a.vmat"
@@ -27553,7 +27478,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "a3103e51-9115-41ce-b5dc-06329788673f"
+                      "$blob": "917edc29-2e34-4ba1-ad92-34edf73c6a32"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -27609,7 +27534,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "0022a290-0628-4d50-a7b8-a201b0f026d1"
+                      "$blob": "db15a735-3293-4da8-9f1a-74ee8dc8c1b3"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -27665,7 +27590,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "5a22fbe6-fc7c-41f6-a3b9-f54b3701df97"
+                      "$blob": "98548adf-6ca8-477b-bd7f-1ebb642759e5"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_blend_b.vmat"
@@ -27721,7 +27646,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "72ad4b3e-4f88-4500-aede-411652e44fee"
+                      "$blob": "28f923dc-1151-483c-a1ca-591686f50012"
                     },
                     "Materials": [
                       "materials/grass/floor_grass_dirt_leaves_blend_a.vmat"
@@ -27752,7 +27677,7 @@
         {
           "__guid": "21445eb2-8e7b-489d-bbc7-80d1201d7934",
           "__version": 2,
-          "Flags": 0,
+          "Flags": 32768,
           "Name": "Meshes",
           "Position": "0,0,0",
           "Rotation": "0,0,0,1",
@@ -27769,7 +27694,7 @@
             {
               "__guid": "42a15c5b-3feb-4788-a58f-c1ad9eebc5c6",
               "__version": 2,
-              "Flags": 0,
+              "Flags": 32768,
               "Name": "Mesh 0",
               "Position": "-856,2168,320",
               "Rotation": "0,0,0,1",
@@ -27796,22 +27721,21 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "869d7e4b-d18a-4257-a3dc-3bbfd5f4e426"
+                      "$blob": "e765f588-4916-462c-bd6c-cda46a0d115d"
                     },
                     "Materials": [
                       "materials/tools/toolsskybox.vmat",
                       "materials/nature/treeline001a.vmat",
                       "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
-                      "materials/brick/brickwall053d.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_040_set/t_brick_wall_040c.vmat",
                       "half life 2 rtx/materials/concrete/m_concrete_wall_002a/textures/t_concrete_wall_002.vmat",
                       "materials/concrete/concretewall047a.vmat",
                       "half life 2 rtx/materials/metal/m_metal_wall_070_set/metal_wall_070a.vmat",
-                      "materials/maps/zs_zombie_village/nature/blenddirtgrass001b_wvt_patch.vmat",
+                      "materials/grass/floor_grass_wetdirt_cliff_blend_a.vmat",
                       "materials/dev/dev_measuregeneric01.vmat",
                       "materials/plaster/ceiling/ceiling_plaster_03b.vmat",
-                      "materials/maps/zs_zombie_village/metal/metalroof005a_-1056_960_72.vmat",
                       "materials/metal roof 04.vmat",
-                      "materials/concrete/concretefloor001a.vmat",
+                      "materials/concrete/concretefloor019a.vmat",
                       "materials/3dtexturesme/glass_blocks_001/glass_blocks_001.vmat",
                       "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034c.vmat",
                       "half life 2 rtx/materials/tile/m_tile_wall_009_set/m_tilewall009b.vmat",
@@ -27826,7 +27750,21 @@
                       "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048b.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014a.vmat",
-                      "materials/wood/woodfloor005a.vmat"
+                      "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018b.vmat",
+                      "materials/maps/zs_zombie_village/wood/woodstair002b_-1312_968_200.vmat",
+                      "materials/brick/brickwall021a.vmat",
+                      "materials/generic/carpet_b.vmat",
+                      "materials/concrete/damage/concrete_damaged_02.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_035_set/m_plasterwall_035c.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wallpaper_set_1/plasterwallpaper_005a.vmat",
+                      "materials/concrete/concreteceiling002a.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_wall_028a/m_wood_wall_028a.vmat",
+                      "materials/maps/zs_zombie_village/wood/woodfloor007a_-1272_312_200.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_055_set/m_brick_wall_055a.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_floor_002_set/m_wood_stair_002c.vmat"
                     ]
                   },
                   "OnComponentDestroy": null,
@@ -27852,7 +27790,7 @@
             {
               "__guid": "8d8a8b70-7b65-432b-ae1e-9e326b9a9918",
               "__version": 2,
-              "Flags": 0,
+              "Flags": 32768,
               "Name": "Mesh 1",
               "Position": "-1024,352,320",
               "Rotation": "0,0,0,1",
@@ -27879,44 +27817,37 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "146e8f77-4051-4598-ac75-9509ae16c2e4"
+                      "$blob": "aded8a74-d951-41e8-afa1-23f2ac7a6dee"
                     },
                     "Materials": [
-                      "materials/wood/woodfloor005a.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
                       "half life 2 rtx/materials/metal/m_metal_wall_066_set/metal_wall_066a.vmat",
-                      "materials/brick/brickwall053d.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_040_set/t_brick_wall_040c.vmat",
                       "half life 2 rtx/materials/concrete/m_concrete_wall_020a/m_concrete_wall_020.vmat",
-                      "materials/maps/zs_zombie_village/metal/metalroof005a_-720_928_72.vmat",
-                      "materials/concrete/concretefloor008a.vmat",
-                      "half life 2 rtx/materials/metal/m_metal_wall_014a/t_metal_wall_014a.vmat",
-                      "materials/metal/metaltruss022a.vmat",
                       "materials/metal roof 04.vmat",
+                      "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013c.vmat",
+                      "half life 2 rtx/materials/metal/m_metal_wall_014a/t_metal_wall_014a.vmat",
                       "materials/concrete/concretewall047a.vmat",
                       "materials/grass/floor_grass_dirt_blend_b.vmat",
-                      "materials/wood/woodfloor006a.vmat",
                       "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
-                      "materials/maps/zs_zombie_village/brick/brickwall031b_-424_256_72.vmat",
                       "materials/tools/toolsskybox.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048i.vmat",
                       "half life 2 rtx/materials/concrete/m_concrete_wall_002a/textures/t_concrete_wall_002.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048b.vmat",
-                      "materials/plaster/plasterwall034d.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034d.vmat",
                       "half life 2 rtx/materials/wood/m_wood_shelf_001a/woodshelf001a.vmat",
-                      "materials/wood/woodshelf001a.vmat",
-                      "materials/maps/zs_zombie_village/brick/brickwall031b_48_256_72.vmat",
                       "materials/stone/tile/stone_brick_tile_02_dirty.vmat",
                       "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat",
-                      "materials/wood/woodwall011a.vmat",
-                      "materials/plaster/plasterwall018c.vmat",
-                      "materials/wood/woodwall009a.vmat",
-                      "materials/maps/zs_zombie_village/wood/woodfloor007a_-1256_256_72.vmat",
+                      "materials/hotspots/wood_blend_wood_wetrotten_a_hs.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_wall_009a/t_wood_wall_009a.vmat",
                       "materials/maps/zs_zombie_village/wood/woodfloor007a_-1272_312_200.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_055_set/m_brick_wall_055a.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
                       "materials/generic/carpet_b.vmat",
-                      "materials/concrete/concretefloor001a.vmat",
+                      "materials/concrete/concretefloor019a.vmat",
                       "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018b.vmat",
                       "half life 2 rtx/materials/plaster/m_plaster_wallpaper_set_1/plasterwallpaper_005a.vmat"
                     ]
@@ -27942,91 +27873,9 @@
               "Children": []
             },
             {
-              "__guid": "087e74ec-239e-4224-ae70-628a7572b850",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Mesh 2",
-              "Position": "-1536,928,384",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "world",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.MeshComponent",
-                  "__guid": "b4d95db0-9557-4146-bec8-95a7c713f616",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ColliderFlags": 0,
-                  "Collision": "Mesh",
-                  "Color": "1,1,1,1",
-                  "Elasticity": null,
-                  "Friction": null,
-                  "HideInGame": false,
-                  "IsTrigger": false,
-                  "Mesh": {
-                    "Data": {
-                      "$blob": "56bde96e-03b5-4116-acaa-10a8ef339081"
-                    },
-                    "Materials": [
-                      "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
-                      "materials/metal roof 04.vmat",
-                      "materials/tools/toolsskybox.vmat",
-                      "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018b.vmat",
-                      "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
-                      "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat",
-                      "half life 2 rtx/materials/tile/m_tile_floor_009_set/m_tilefloor009a.vmat",
-                      "half life 2 rtx/materials/tile/m_tile_wall_009_set/m_tilewall009b.vmat",
-                      "materials/plaster/ceiling/ceiling_plaster_03b.vmat",
-                      "materials/maps/zs_zombie_village/wood/woodstair002b_-1312_968_200.vmat",
-                      "materials/brick/brickwall053d.vmat",
-                      "materials/brick/brickwall021a.vmat",
-                      "materials/maps/zs_zombie_village/tile/tilewall009b_-1312_912_72.vmat",
-                      "materials/generic/carpet_b.vmat",
-                      "materials/concrete/concretefloor001a.vmat",
-                      "materials/wood/woodfloor006a.vmat",
-                      "materials/concrete/damage/concrete_damaged_02.vmat",
-                      "materials/plaster/plasterwall035c.vmat",
-                      "half life 2 rtx/materials/plaster/m_plaster_wallpaper_set_1/plasterwallpaper_005a.vmat",
-                      "materials/concrete/concreteceiling002a.vmat",
-                      "half life 2 rtx/materials/wood/m_wood_wall_028a/m_wood_wall_028a.vmat",
-                      "materials/maps/zs_zombie_village/wood/woodfloor007a_-1272_312_200.vmat",
-                      "materials/stone/tile/stone_brick_tile_02_dirty.vmat",
-                      "half life 2 rtx/materials/brick/m_brick_wall_055_set/m_brick_wall_055a.vmat",
-                      "materials/plaster/plasterwall018c.vmat",
-                      "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
-                      "half life 2 rtx/materials/wood/m_wood_floor_002_set/m_wood_stair_002c.vmat"
-                    ]
-                  },
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "OnObjectTriggerEnter": null,
-                  "OnObjectTriggerExit": null,
-                  "OnTriggerEnter": null,
-                  "OnTriggerExit": null,
-                  "RenderType": "On",
-                  "RollingResistance": null,
-                  "SmoothingAngle": 0,
-                  "Static": true,
-                  "Surface": null,
-                  "SurfaceVelocity": "0,0,0"
-                }
-              ],
-              "Children": []
-            },
-            {
               "__guid": "3c91a399-fe9e-4841-91da-8b376cd4e1ac",
               "__version": 2,
-              "Flags": 0,
+              "Flags": 32768,
               "Name": "Mesh 3",
               "Position": "-1640,352,381.494629",
               "Rotation": "0,0,0,1",
@@ -28053,26 +27902,25 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "a4c332e2-c039-40be-92f7-a93ba28ae3e7"
+                      "$blob": "7bf0698e-b0dc-4e2b-aef1-4c7fe670029e"
                     },
                     "Materials": [
                       "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
-                      "materials/plaster/plasterwall018c.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat",
                       "materials/maps/zs_zombie_village/wood/woodfloor007a_-1272_312_200.vmat",
-                      "materials/wood/woodwall009a.vmat",
-                      "materials/maps/zs_zombie_village/wood/woodfloor007a_-1256_256_72.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_wall_009a/t_wood_wall_009a.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
                       "materials/tools/toolsskybox.vmat",
                       "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
-                      "materials/brick/brickwall053d.vmat",
+                      "half life 2 rtx/materials/brick/m_brick_wall_040_set/t_brick_wall_040c.vmat",
                       "materials/metal roof 04.vmat",
                       "materials/stone/tile/stone_brick_tile_02_dirty.vmat",
-                      "materials/wood/woodwall011a.vmat",
+                      "materials/hotspots/wood_blend_wood_wetrotten_a_hs.vmat",
                       "materials/wood/woodfloor002a.vmat",
-                      "materials/wood/woodfloor006a.vmat",
-                      "materials/plaster/plasterwall034d.vmat",
+                      "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034d.vmat",
                       "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
-                      "materials/wood/woodshelf001a.vmat",
+                      "half life 2 rtx/materials/wood/m_wood_shelf_001a/woodshelf001a.vmat",
                       "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat"
                     ]
                   },
@@ -28099,7 +27947,7 @@
             {
               "__guid": "2632e3d0-eacc-4419-bea7-15c503aaddac",
               "__version": 2,
-              "Flags": 0,
+              "Flags": 32768,
               "Name": "Water Mesh",
               "Position": "-192,256,-56",
               "Rotation": "0,0,0,1",
@@ -28126,7 +27974,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "aa802c48-a362-4fcd-9109-7db2e7bdf27c"
+                      "$blob": "d466b23a-97f3-4252-a519-fada64c88846"
                     },
                     "Materials": [
                       "materials/water/water_canal.vmat"
@@ -28145,7 +27993,7 @@
                   "RenderType": "On",
                   "RollingResistance": null,
                   "SmoothingAngle": 0,
-                  "Static": false,
+                  "Static": true,
                   "Surface": null,
                   "SurfaceVelocity": "0,0,0"
                 }
@@ -28157,7 +28005,7 @@
         {
           "__guid": "92b5be12-f608-49eb-88c0-b439cd1b1586",
           "__version": 2,
-          "Flags": 0,
+          "Flags": 32768,
           "Name": "Clip Brushes",
           "Position": "0,0,0",
           "Rotation": "0,0,0,1",
@@ -28201,7 +28049,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "dd7215b1-2966-482a-9855-1b3b2956a36d"
+                      "$blob": "46f8df04-afb0-4ac9-87cf-2c66fd6c1e89"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28257,7 +28105,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "30802e38-a014-4476-bc18-0066b3b83fcc"
+                      "$blob": "44de4b77-e37f-43fa-ac4e-b56b77ea4293"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28313,7 +28161,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "fcb33250-0d08-476c-b1a4-e1eba9e82b92"
+                      "$blob": "8100f9dd-6910-4323-8cab-4b6a55bade21"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28369,7 +28217,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "d9b1c32f-672d-4070-88b1-b61755de9420"
+                      "$blob": "4af1e40e-3b92-4c79-ae92-d08a40779747"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28425,7 +28273,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "7add0a1c-387d-4a5c-8dc8-3fb56758b21d"
+                      "$blob": "dd42a76a-6ef1-49d4-be05-f6d56d5e55c1"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28481,7 +28329,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "ece1a2f5-6afc-49c5-a334-4b5ef967758f"
+                      "$blob": "87079e03-9bad-4683-94c3-07c8a263c763"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28537,7 +28385,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "4f13f2b5-6525-4cf2-905e-94f0854a19ba"
+                      "$blob": "c2d50cd2-3612-42ce-9c09-18519e3db0ae"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28593,7 +28441,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "d54797f4-6573-4c14-8de9-b8677baab11b"
+                      "$blob": "ff7488ae-345b-41c3-83a2-aa73c9b2082f"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28649,7 +28497,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "d21ee0e6-62a0-4055-a41f-79c772531aee"
+                      "$blob": "4748e5e8-95c0-4689-bc32-f2e34e5c0dca"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28705,7 +28553,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "5f349d48-04bd-4b6c-9064-611fd6b8cd25"
+                      "$blob": "e4048ed6-0894-4199-8cd7-42f14cf60128"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28761,7 +28609,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "7a6dde26-8a71-4f75-943a-304dace54091"
+                      "$blob": "9873c66a-4f07-4e1a-84c4-768e0e2925a8"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28817,7 +28665,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "0737e698-d863-4c6f-916f-d7dbc2122a6f"
+                      "$blob": "5a833c5e-6c38-49a4-bab6-1eaa0cae5184"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28873,7 +28721,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "487bb483-de3b-4582-bc62-cf66410af69d"
+                      "$blob": "84ff8227-be27-45f5-90e0-a65036349ba9"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28929,7 +28777,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "96b98f43-2063-47ea-88e2-3f2f73d100ab"
+                      "$blob": "d56147ed-6e0a-4170-8da1-8aeb2ce7d35d"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -28958,6 +28806,262 @@
           ]
         }
       ]
+    },
+    {
+      "__guid": "bff699b1-df80-4a34-a59e-ff26913930e9",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "truss_a_128",
+      "Position": "-704,316,42.0000305",
+      "Rotation": "0.49999994,0.49999994,0.499999911,0.499999911",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "b33e7cb9-c95d-4071-95a3-1e7853b7b394",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "Health": 0,
+          "IsStatic": false,
+          "MaterialGroup": null,
+          "Model": "models/props/beam_railing_a/truss_a_128.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnGibsCreated": null,
+          "OnPropBreak": null,
+          "OnPropTakeDamage": null,
+          "StartAsleep": false,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "19f8568c-869a-46f9-a1c7-64b0368bb3a4",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": "models/props/beam_railing_a/truss_a_128.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelCollider",
+          "__guid": "45ccab1b-2727-4dac-acba-ae4cd73e043b",
+          "__enabled": true,
+          "Flags": 0,
+          "ColliderFlags": 0,
+          "Elasticity": null,
+          "Friction": null,
+          "IsTrigger": false,
+          "Model": "models/props/beam_railing_a/truss_a_128.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RollingResistance": null,
+          "Static": false,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
+        },
+        {
+          "__type": "Sandbox.Rigidbody",
+          "__guid": "53bdb3ef-b51e-4a9d-863d-77b28d445261",
+          "__enabled": true,
+          "Flags": 0,
+          "AngularDamping": 0,
+          "EnableImpactDamage": true,
+          "EnhancedCcd": false,
+          "Gravity": true,
+          "GravityScale": 1,
+          "ImpactDamage": 0,
+          "LinearDamping": 0,
+          "Locking": {
+            "X": false,
+            "Y": false,
+            "Z": false,
+            "Pitch": false,
+            "Yaw": false,
+            "Roll": false
+          },
+          "MassCenterOverride": "0,0,0",
+          "MassOverride": 0,
+          "MinImpactDamageSpeed": 500,
+          "MotionEnabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OverrideMassCenter": false,
+          "RigidbodyFlags": 0,
+          "SleepThreshold": 2,
+          "StartAsleep": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "ff314c1f-bf46-43f5-a45d-58edee5758c1",
+      "__version": 2,
+      "Flags": 32768,
+      "Name": "truss_a_128 (1)",
+      "Position": "-702,312,42",
+      "Rotation": "-0.499999881,-0.49999994,-0.49999997,-0.499999911",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "31b55eda-94cf-4328-a359-8a294e2dd2cb",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "Health": 0,
+          "IsStatic": false,
+          "MaterialGroup": null,
+          "Model": "models/props/beam_railing_a/truss_a_128.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnGibsCreated": null,
+          "OnPropBreak": null,
+          "OnPropTakeDamage": null,
+          "StartAsleep": false,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "ac1d47d8-01af-458f-a479-6b677dd6428b",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": "models/props/beam_railing_a/truss_a_128.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelCollider",
+          "__guid": "510a9f14-eda5-47b3-b6b0-641023706003",
+          "__enabled": true,
+          "Flags": 0,
+          "ColliderFlags": 0,
+          "Elasticity": null,
+          "Friction": null,
+          "IsTrigger": false,
+          "Model": "models/props/beam_railing_a/truss_a_128.vmdl",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RollingResistance": null,
+          "Static": true,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
+        },
+        {
+          "__type": "Sandbox.Rigidbody",
+          "__guid": "b9445a67-b70d-41b8-8af2-84fc8cb19e53",
+          "__enabled": true,
+          "Flags": 0,
+          "AngularDamping": 0,
+          "EnableImpactDamage": true,
+          "EnhancedCcd": false,
+          "Gravity": true,
+          "GravityScale": 1,
+          "ImpactDamage": 0,
+          "LinearDamping": 0,
+          "Locking": {
+            "X": false,
+            "Y": false,
+            "Z": false,
+            "Pitch": false,
+            "Yaw": false,
+            "Roll": false
+          },
+          "MassCenterOverride": "0,0,0",
+          "MassOverride": 0,
+          "MinImpactDamageSpeed": 500,
+          "MotionEnabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OverrideMassCenter": false,
+          "RigidbodyFlags": 0,
+          "SleepThreshold": 2,
+          "StartAsleep": false
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {
@@ -29005,10 +29109,13 @@
   "__references": [
     "additionproject.shelf_01#12698",
     "drakefruit.glass_blocks_001#20452",
+    "facepunch.aircon_unit_small_wall#141928",
     "facepunch.bed_frame_02#45168",
     "facepunch.binbag_a2#17182",
     "facepunch.binbag_a3#17183",
+    "facepunch.binbag_pile_a1#282164",
     "facepunch.binbag_pile_a2#17187",
+    "facepunch.bulkhead_light#142020",
     "facepunch.burger_box#143550",
     "facepunch.cabinet_a3#143428",
     "facepunch.carpet_b#85498",
@@ -29020,6 +29127,7 @@
     "facepunch.debris_cinderblock_chunk_1#143354",
     "facepunch.debris_concrete_chunk_07#143362",
     "facepunch.floor_grass_dirt_leaves_blend_a#292971",
+    "facepunch.floor_grass_wet_cliff_a#292963",
     "facepunch.floorgrassdirtblendb#293183",
     "facepunch.flourbag_crumple#143350",
     "facepunch.fold_const_sign#108397",
@@ -29032,6 +29140,7 @@
     "facepunch.old_cooker#142027",
     "facepunch.park_bin#33623",
     "facepunch.petrol_can#117475",
+    "facepunch.pine_bush_low_a#145425",
     "facepunch.pizza_box_gib#29074",
     "facepunch.plastic_chair#143798",
     "facepunch.plastic_crate_01#143383",
@@ -29048,6 +29157,7 @@
     "facepunch.storage_tray_02#43578",
     "facepunch.tablerounda#143496",
     "facepunch.tree_oak_big_b#145475",
+    "facepunch.truss_a_128#281646",
     "facepunch.tv#143951",
     "facepunch.tyre_rim#143523",
     "facepunch.water_drum_01#123277",
@@ -29064,6 +29174,7 @@
     "gbonn.metalroof04#49291",
     "pcjr.trafficcone#4729",
     "polyhaven.kloofendal_overcast_puresky#29859",
+    "rust.bush_dead#304741",
     "smallboxstudio.sinka#113166",
     "twothieves.blendgrassmud01#121725",
     "twothieves.brickwall009a#159431",
@@ -29071,6 +29182,7 @@
     "twothieves.brickwall014l#159427",
     "twothieves.cliffface001a#159446",
     "twothieves.concreteceiling004a#159132",
+    "twothieves.concretefloor019a#121739",
     "twothieves.concretewall047a#121742",
     "twothieves.controlroomchair001a#121648",
     "twothieves.controlroomdesk001a#118494",
@@ -29088,18 +29200,25 @@
     "twothieves.metalwall066a#159269",
     "twothieves.metalwall070a#159275",
     "twothieves.mplasterwall018b#159348",
+    "twothieves.mplasterwall018c#159350",
     "twothieves.mplasterwall034c#159320",
+    "twothieves.mplasterwall034d#159321",
+    "twothieves.mplasterwall035c#159327",
     "twothieves.mtilefloor009a#159378",
     "twothieves.mtilewall009b#159394",
+    "twothieves.mwoodfloor006a#159416",
     "twothieves.mwoodstair002c#159411",
     "twothieves.mwoodwall028a#159418",
     "twothieves.plasterwallpaper005a#159299",
     "twothieves.pushcart01a#121693",
     "twothieves.pushcart01b#121688",
+    "twothieves.tbrickwall040c#159437",
     "twothieves.tconcretefloor013a#159134",
+    "twothieves.tconcretefloor013c#159135",
     "twothieves.tconcretewall002#159160",
     "twothieves.tilefloor011a#137766",
     "twothieves.tmetalwall014a#159252",
+    "twothieves.twoodwall009a#159417",
     "twothieves.woodshelf001a#159412",
     "viasoundcorner.hl2_door_open#19085",
     "viasoundcorner.hl2_door_soft_close#19084"
