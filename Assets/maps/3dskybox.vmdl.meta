@@ -12,12 +12,12 @@
       "PackageReferences": null,
       "EditorReferences": [
         "twothieves.blendgrassmud01#121725",
-        "fss.bloodsigil#306296"
+        "fss.bloodsigil#339808"
       ],
       "Mounts": null,
       "IsStandaloneOnly": false,
       "Metadata": {
-        "SingleAssetSource": "3dskybox.vmdl",
+        "SingleAssetSource": "maps/3dskybox.vmdl",
         "ParentPackage": "fss.bloodsigil"
       }
     }

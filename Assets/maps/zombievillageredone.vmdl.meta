@@ -11,8 +11,9 @@
       "Resources": null,
       "PackageReferences": null,
       "EditorReferences": [
+        "facepunch.concreterough#313517",
         "facepunch.glass_dotted_a#101343",
-        "fss.bloodsigil#306296",
+        "fss.bloodsigil#339808",
         "subzerostudios.carpet012#147059",
         "twothieves.blendgrassmud01#121725",
         "twothieves.brickwall008d#140303",
@@ -49,7 +50,7 @@
       "Mounts": null,
       "IsStandaloneOnly": false,
       "Metadata": {
-        "SingleAssetSource": "zombievillageredone.vmdl",
+        "SingleAssetSource": "maps/zombievillageredone.vmdl",
         "ParentPackage": "fss.bloodsigil"
       }
     }

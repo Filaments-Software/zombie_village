@@ -69,7 +69,7 @@
       "Mounts": null,
       "IsStandaloneOnly": false,
       "Metadata": {
-        "SingleAssetSource": "3dskybox.vmap",
+        "SingleAssetSource": "maps/3dskybox.vmap",
         "ParentPackage": "fss.bloodsigil"
       }
     }

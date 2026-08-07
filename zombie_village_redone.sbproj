@@ -1,8 +1,8 @@
 {
-  "Title": "zombie village redone",
+  "Title": "Zombie Village",
   "Type": "addon",
-  "Org": "crypticvision",
-  "Ident": "zombie_village_redone",
+  "Org": "fss",
+  "Ident": "zombievillage",
   "Schema": 1,
   "IncludeSourceFiles": false,
   "Resources": null,

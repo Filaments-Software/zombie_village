@@ -7,7 +7,10 @@
   "Sounds": [
     "bs-horrorambient1.vsnd"
   ],
+  "OcclusionEnabled": true,
   "Occlusion": true,
+  "ReverbEnabled": true,
+  "Reflections": true,
   "AirAbsorption": true,
   "Transmission": true,
   "OcclusionRadius": 64,
@@ -44,8 +47,8 @@
     }
   ],
   "DefaultMixer": {
-    "Name": "unknown",
-    "Id": "00000000-0000-0000-0000-000000000000"
+    "Name": "game",
+    "Id": "0095a8ed-13eb-4076-a0d9-c6f0550d6b0b"
   },
   "__references": [],
   "__version": 1
