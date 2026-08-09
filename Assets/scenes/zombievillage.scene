@@ -1091,33 +1091,14 @@
                     }
                   ],
                   "Children": []
-                }
-              ]
-            },
-            {
-              "__guid": "21445eb2-8e7b-489d-bbc7-80d1201d7934",
-              "__version": 2,
-              "Flags": 32768,
-              "Name": "Meshes",
-              "Position": "0,0,0",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [],
-              "Children": [
+                },
                 {
-                  "__guid": "42a15c5b-3feb-4788-a58f-c1ad9eebc5c6",
+                  "__guid": "3e713b80-2bb1-42e6-bdee-ad26441b6408",
                   "__version": 2,
-                  "Flags": 32768,
-                  "Name": "Mesh 0",
-                  "Position": "-856,2168,320",
-                  "Rotation": "0,0,0,1",
+                  "Flags": 0,
+                  "Name": "Displacement 17",
+                  "Position": "-726,-243.607285,289.728729",
+                  "Rotation": "0.500000179,0,0,0.866025329",
                   "Scale": "1,1,1",
                   "Tags": "world",
                   "Enabled": true,
@@ -1129,7 +1110,7 @@
                   "Components": [
                     {
                       "__type": "Sandbox.MeshComponent",
-                      "__guid": "6bb3f7b6-ff2b-492e-91c3-c7bc4a86aa63",
+                      "__guid": "23b67727-306c-44a1-a580-9a61b95b5a3a",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -1141,9 +1122,10 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "85dfa0f8-9f61-890b-987f-858b27f0c899"
+                          "$blob": "8cbd55e4-3b3c-8f1a-8149-a5f397f94d94"
                         },
                         "Materials": [
+                          "materials/metal roof 04.vmat",
                           "materials/nature/treeline001a.vmat",
                           "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
                           "half life 2 rtx/materials/brick/m_brick_wall_040_set/t_brick_wall_040c.vmat",
@@ -1151,7 +1133,6 @@
                           "materials/concrete/concretewall047a.vmat",
                           "materials/grass/floor_grass_wetdirt_cliff_blend_a.vmat",
                           "materials/plaster/ceiling/ceiling_plaster_03b.vmat",
-                          "materials/metal roof 04.vmat",
                           "materials/concrete/concretefloor019a.vmat",
                           "materials/3dtexturesme/glass_blocks_001/glass_blocks_001.vmat",
                           "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034c.vmat",
@@ -1177,7 +1158,14 @@
                           "half life 2 rtx/materials/plaster/m_plaster_wallpaper_set_1/plasterwallpaper_005a.vmat",
                           "half life 2 rtx/materials/wood/m_wood_wall_028a/m_wood_wall_028a.vmat",
                           "half life 2 rtx/materials/brick/m_brick_wall_055_set/m_brick_wall_055a.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat"
+                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat",
+                          "half life 2 rtx/materials/metal/m_metal_wall_066_set/metal_wall_066a.vmat",
+                          "half life 2 rtx/materials/concrete/m_concrete_wall_020a/m_concrete_wall_020.vmat",
+                          "materials/concrete/wall/concrete_rough_a.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
+                          "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034d.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_shelf_001a/woodshelf001a.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_wall_009a/t_wood_wall_009a.vmat"
                         ]
                       },
                       "OnComponentDestroy": null,
@@ -1192,7 +1180,7 @@
                       "OnTriggerExit": null,
                       "RenderType": "On",
                       "RollingResistance": null,
-                      "SmoothingAngle": 0,
+                      "SmoothingAngle": 40,
                       "Static": true,
                       "Surface": null,
                       "SurfaceVelocity": "0,0,0"
@@ -1200,6 +1188,81 @@
                   ],
                   "Children": []
                 },
+                {
+                  "__guid": "99e64237-25dd-4313-9d09-51856fa97b0c",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Displacement 18",
+                  "Position": "-696,-248,195.588135",
+                  "Rotation": "0.500000179,0,0,0.866025329",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "1ec2b95f-daf2-4fa5-a77c-9111398849f1",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,1,1,1",
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "966bf5f7-8757-8c10-b845-50ba910505b7"
+                        },
+                        "Materials": [
+                          "half life 2 rtx/materials/concrete/m_concrete_wall_020a/m_concrete_wall_020.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 40,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                }
+              ]
+            },
+            {
+              "__guid": "21445eb2-8e7b-489d-bbc7-80d1201d7934",
+              "__version": 2,
+              "Flags": 32768,
+              "Name": "Meshes",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [],
+              "Children": [
                 {
                   "__guid": "f65ef92a-7b84-42df-8e18-4c426ebcdec4",
                   "__version": 2,
@@ -1247,89 +1310,6 @@
                       "OnTriggerEnter": null,
                       "OnTriggerExit": null,
                       "RenderType": "Off",
-                      "RollingResistance": null,
-                      "SmoothingAngle": 0,
-                      "Static": true,
-                      "Surface": null,
-                      "SurfaceVelocity": "0,0,0"
-                    }
-                  ],
-                  "Children": []
-                },
-                {
-                  "__guid": "8d8a8b70-7b65-432b-ae1e-9e326b9a9918",
-                  "__version": 2,
-                  "Flags": 32768,
-                  "Name": "Mesh 1",
-                  "Position": "-1024,352,320",
-                  "Rotation": "0,0,0,1",
-                  "Scale": "1,1,1",
-                  "Tags": "world",
-                  "Enabled": true,
-                  "NetworkMode": 2,
-                  "NetworkFlags": 0,
-                  "NetworkOrphaned": 0,
-                  "NetworkTransmit": true,
-                  "OwnerTransfer": 1,
-                  "Components": [
-                    {
-                      "__type": "Sandbox.MeshComponent",
-                      "__guid": "0cc7aa5c-8ee6-4610-8018-0c8041607e83",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "ColliderFlags": 0,
-                      "Collision": "Mesh",
-                      "Color": "1,1,1,1",
-                      "Elasticity": null,
-                      "Friction": null,
-                      "HideInGame": false,
-                      "IsTrigger": false,
-                      "Mesh": {
-                        "Data": {
-                          "$blob": "ab07dbda-bdfc-8133-9f8d-6fedbf4fc5de"
-                        },
-                        "Materials": [
-                          "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
-                          "half life 2 rtx/materials/metal/m_metal_wall_066_set/metal_wall_066a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_040_set/t_brick_wall_040c.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_wall_020a/m_concrete_wall_020.vmat",
-                          "materials/metal roof 04.vmat",
-                          "materials/concrete/wall/concrete_rough_a.vmat",
-                          "half life 2 rtx/materials/metal/m_metal_wall_014a/t_metal_wall_014a.vmat",
-                          "materials/concrete/concretewall047a.vmat",
-                          "materials/grass/floor_grass_dirt_blend_b.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048i.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_wall_002a/textures/t_concrete_wall_002.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048b.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034d.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_shelf_001a/woodshelf001a.vmat",
-                          "materials/concrete/floor/floor_tile_blend_02.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat",
-                          "materials/hotspots/wood_blend_wood_wetrotten_a_hs.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_wall_009a/t_wood_wall_009a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_055_set/m_brick_wall_055a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
-                          "materials/generic/carpet_b.vmat",
-                          "materials/concrete/concretefloor019a.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018b.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wallpaper_set_1/plasterwallpaper_005a.vmat"
-                        ]
-                      },
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnObjectTriggerEnter": null,
-                      "OnObjectTriggerExit": null,
-                      "OnTriggerEnter": null,
-                      "OnTriggerExit": null,
-                      "RenderType": "On",
                       "RollingResistance": null,
                       "SmoothingAngle": 0,
                       "Static": true,
@@ -1788,7 +1768,7 @@
                   "Flags": 32768,
                   "Name": "prop_static",
                   "Position": "418.107239,383.296661,134",
-                  "Rotation": "0,0,-0.34611702,0.938191354",
+                  "Rotation": "0.162916452,-0.0601030439,-0.340858638,0.923937798",
                   "Scale": "1,1,1",
                   "Tags": "",
                   "Enabled": true,
@@ -2345,8 +2325,8 @@
                   "__version": 2,
                   "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "633.539795,-118.951103,188",
-                  "Rotation": "0,0,0.938191354,0.34611699",
+                  "Position": "597.866333,-235.931427,138.156448",
+                  "Rotation": "0,0,0.908143163,-0.418659806",
                   "Scale": "1,1,1",
                   "Tags": "",
                   "Enabled": true,
@@ -2438,8 +2418,8 @@
                   "__version": 2,
                   "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "165.918365,-287.682312,208",
-                  "Rotation": "0,0,0.430511236,0.902585268",
+                  "Position": "-1.19726562,-443.245178,130.743805",
+                  "Rotation": "0,0,0.942641199,0.333807409",
                   "Scale": "1,1,1",
                   "Tags": "",
                   "Enabled": true,
@@ -9606,167 +9586,6 @@
                   "Children": []
                 },
                 {
-                  "__guid": "52185f57-d11f-47ca-a8be-e2a35edb1737",
-                  "__version": 2,
-                  "Flags": 32768,
-                  "Name": "prop_static",
-                  "Position": "-651.05658,-586.755737,0",
-                  "Rotation": "0,0,0.418659806,0.908143163",
-                  "Scale": "1,1,1",
-                  "Tags": "",
-                  "Enabled": true,
-                  "NetworkMode": 2,
-                  "NetworkFlags": 0,
-                  "NetworkOrphaned": 0,
-                  "NetworkTransmit": true,
-                  "OwnerTransfer": 1,
-                  "Components": [
-                    {
-                      "__type": "Sandbox.Prop",
-                      "__guid": "28bd884e-d56f-4b8d-b222-288b0a08dfd3",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "BodyGroups": 18446744073709551615,
-                      "Health": 0,
-                      "IsStatic": true,
-                      "MaterialGroup": null,
-                      "Model": "models/rust_props/kitchen_furniture/kitchen_cabinet_100.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnGibsCreated": null,
-                      "OnPropBreak": null,
-                      "OnPropTakeDamage": null,
-                      "StartAsleep": false,
-                      "Tint": "1,1,1,1"
-                    },
-                    {
-                      "__type": "Sandbox.ModelRenderer",
-                      "__guid": "a75a63be-04d2-4b9c-984f-b35b3593421b",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "BodyGroups": 18446744073709551615,
-                      "CreateAttachments": false,
-                      "LodOverride": null,
-                      "MaterialGroup": null,
-                      "MaterialOverride": null,
-                      "Materials": null,
-                      "Model": "models/rust_props/kitchen_furniture/kitchen_cabinet_100.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "RenderOptions": {
-                        "GameLayer": true,
-                        "OverlayLayer": false,
-                        "BloomLayer": false,
-                        "AfterUILayer": false
-                      },
-                      "RenderType": "On",
-                      "Tint": "1,1,1,1"
-                    }
-                  ],
-                  "Children": []
-                },
-                {
-                  "__guid": "3da926a4-7475-4b98-9fb0-0e91e523f606",
-                  "__version": 2,
-                  "Flags": 32768,
-                  "Name": "prop_static",
-                  "Position": "-599.714478,-608.249634,0",
-                  "Rotation": "0,0,0.533614516,0.845727801",
-                  "Scale": "1,1,1",
-                  "Tags": "",
-                  "Enabled": true,
-                  "NetworkMode": 2,
-                  "NetworkFlags": 0,
-                  "NetworkOrphaned": 0,
-                  "NetworkTransmit": true,
-                  "OwnerTransfer": 1,
-                  "Components": [
-                    {
-                      "__type": "Sandbox.Prop",
-                      "__guid": "ed8af672-480c-4df4-bc82-7c4ef0cf208d",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "BodyGroups": 18446744073709551615,
-                      "Health": 20,
-                      "IsStatic": true,
-                      "MaterialGroup": null,
-                      "Model": "models/props/fridge/fridge.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnGibsCreated": null,
-                      "OnPropBreak": null,
-                      "OnPropTakeDamage": null,
-                      "StartAsleep": false,
-                      "Tint": "1,1,1,1"
-                    },
-                    {
-                      "__type": "Sandbox.ModelRenderer",
-                      "__guid": "21731b28-01d3-4d94-996d-8385374ba6cf",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "BodyGroups": 18446744073709551615,
-                      "CreateAttachments": false,
-                      "LodOverride": null,
-                      "MaterialGroup": null,
-                      "MaterialOverride": null,
-                      "Materials": null,
-                      "Model": "models/props/fridge/fridge.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "RenderOptions": {
-                        "GameLayer": true,
-                        "OverlayLayer": false,
-                        "BloomLayer": false,
-                        "AfterUILayer": false
-                      },
-                      "RenderType": "On",
-                      "Tint": "1,1,1,1"
-                    },
-                    {
-                      "__type": "Sandbox.ModelCollider",
-                      "__guid": "bcfd65f7-2258-4496-a9d0-5038fd9719ec",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "ColliderFlags": 0,
-                      "Elasticity": null,
-                      "Friction": null,
-                      "IsTrigger": false,
-                      "Model": "models/props/fridge/fridge.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnObjectTriggerEnter": null,
-                      "OnObjectTriggerExit": null,
-                      "OnTriggerEnter": null,
-                      "OnTriggerExit": null,
-                      "RollingResistance": null,
-                      "Static": true,
-                      "Surface": null,
-                      "SurfaceVelocity": "0,0,0"
-                    }
-                  ],
-                  "Children": []
-                },
-                {
                   "__guid": "cbbb5598-5e34-4af5-a0c7-de7587fb7b6d",
                   "__version": 2,
                   "Flags": 32768,
@@ -14646,7 +14465,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-700.031006,757.664001,77",
+              "Position": "-702.908875,749.235718,100.021034",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14673,7 +14492,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 400,
+                  "Radius": 100,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14978,7 +14797,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-805.096008,231.007996,202",
+              "Position": "-844.6073,-35.2607956,123.60437",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -15008,7 +14827,7 @@
                   "Radius": 150,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
-                  "Shadows": false
+                  "Shadows": true
                 }
               ],
               "Children": []
@@ -15018,7 +14837,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-805.086975,230.007996,203",
+              "Position": "-844.598267,-34.8265915,124.799629",
               "Rotation": "0.497813582,0.502176881,-0.497813582,0.502176881",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -15061,8 +14880,8 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-600,625,181",
-              "Rotation": "0,0,0,1",
+              "Position": "-512.153625,498.209229,129.346252",
+              "Rotation": "0,0,0.707106769,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
               "Enabled": true,
@@ -15088,7 +14907,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 400,
+                  "Radius": 200,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -15101,8 +14920,8 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-599,625,182",
-              "Rotation": "0,0.707106769,0,0.707106769",
+              "Position": "-512.153625,499.044678,128.482635",
+              "Rotation": "-0.49999997,0.49999997,0.49999997,0.49999997",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
               "Enabled": true,
@@ -15131,7 +14950,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 500,
+                  "Radius": 100,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -15346,10 +15165,10 @@
                 {
                   "__type": "Sandbox.EnvmapProbe",
                   "__guid": "2bb963f5-5b81-4e21-a4eb-5a4bb7a069d4",
-                  "__enabled": false,
+                  "__enabled": true,
                   "Flags": 0,
                   "__version": 1,
-                  "BakedTexture": null,
+                  "BakedTexture": "scenes/zombievillage_scene_data/envmap/bake_2bb963f5-5b81-4e21-a4eb-5a4bb7a069d4.vtex",
                   "Bounds": {
                     "Mins": "-160,-152,-48",
                     "Maxs": "152,88,80"
@@ -15375,30 +15194,6 @@
                   "UpdateStrategy": "OnEnabled",
                   "ZFar": 4096,
                   "ZNear": 16
-                },
-                {
-                  "__type": "Sandbox.IndirectLightVolume",
-                  "__guid": "366c5d42-55eb-4dcf-9437-644a1ea00460",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "Bounds": {
-                    "Mins": "-160,-152.520309,-49.4862976",
-                    "Maxs": "152,88.2836609,80.4341431"
-                  },
-                  "Contrast": 1,
-                  "DistanceTexture": null,
-                  "InsideGeometry": "Relocate",
-                  "IrradianceTexture": null,
-                  "NormalBias": 1.6260161,
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "ProbeDensity": 30,
-                  "RelocationTexture": null,
-                  "RenderExcludeTags": ""
                 }
               ],
               "Children": []
@@ -15446,6 +15241,58 @@
                   "Projection": "Box",
                   "RenderExcludeTags": "",
                   "Resolution": "Medium",
+                  "Texture": "textures/cubemaps/default2.vtex",
+                  "TintColor": "1,1,1,1",
+                  "UpdateStrategy": "OnEnabled",
+                  "ZFar": 4096,
+                  "ZNear": 16
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "e9a059a4-2f0e-4e32-abe6-c12274cbbdef",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Envmap Probe",
+              "Position": "-898.480591,319.364716,53.7531967",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.EnvmapProbe",
+                  "__guid": "11c04af7-3960-4006-a5e0-453d0d942b62",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "__version": 1,
+                  "BakedTexture": "scenes/zombievillage_scene_data/envmap/bake_11c04af7-3960-4006-a5e0-453d0d942b62.vtex",
+                  "Bounds": {
+                    "Mins": "-1000,-1000,-1000",
+                    "Maxs": "1000,1000,1000"
+                  },
+                  "DelayBetweenUpdates": 0.1,
+                  "Feathering": 0.02,
+                  "FrameInterval": 5,
+                  "MaxDistance": 512,
+                  "Mode": "Baked",
+                  "MultiBounce": false,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "Priority": 0,
+                  "Projection": "Box",
+                  "RenderExcludeTags": "zgas",
+                  "Resolution": "Large",
                   "Texture": "textures/cubemaps/default2.vtex",
                   "TintColor": "1,1,1,1",
                   "UpdateStrategy": "OnEnabled",
@@ -15548,6 +15395,111 @@
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
                   "Strength": 0.084033616
+                }
+              ],
+              "Children": []
+            }
+          ]
+        },
+        {
+          "__guid": "90eaa2a5-c2d4-4a54-91eb-25a46e9b0565",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "DDGI",
+          "Position": "-781.612427,194.710236,421.671631",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [],
+          "Children": [
+            {
+              "__guid": "c420457c-ba8e-4d67-b7b1-174c8bc8d77f",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Indirect Light Volume",
+              "Position": "267.542603,317.281158,-249.972366",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.IndirectLightVolume",
+                  "__guid": "567cf48f-4d77-447e-aae3-27dc9876928f",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Bounds": {
+                    "Mins": "-1027.71973,-1295.75049,-256",
+                    "Maxs": "600,799.446289,945.919678"
+                  },
+                  "Contrast": 1,
+                  "DistanceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_distance_567cf48f-4d77-447e-aae3-27dc9876928f.vtex",
+                  "InsideGeometry": "Relocate",
+                  "IrradianceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_irradiance_567cf48f-4d77-447e-aae3-27dc9876928f.vtex",
+                  "NormalBias": 5,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "ProbeDensity": 4,
+                  "RelocationTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_relocation_567cf48f-4d77-447e-aae3-27dc9876928f.vtex",
+                  "RenderExcludeTags": ""
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "85974f2b-912d-40cd-9528-58113af1c114",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Indirect Light Volume",
+              "Position": "-421.054565,460.253815,-421.655823",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.IndirectLightVolume",
+                  "__guid": "cc23c4de-2363-4e5b-bd2a-788e63875c23",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Bounds": {
+                    "Mins": "-284.348785,-333.559235,-34.784729",
+                    "Maxs": "1494.01086,512,637.920227"
+                  },
+                  "Contrast": 1,
+                  "DistanceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_distance_cc23c4de-2363-4e5b-bd2a-788e63875c23.vtex",
+                  "InsideGeometry": "Relocate",
+                  "IrradianceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_irradiance_cc23c4de-2363-4e5b-bd2a-788e63875c23.vtex",
+                  "NormalBias": 5,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "ProbeDensity": 8,
+                  "RelocationTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_relocation_cc23c4de-2363-4e5b-bd2a-788e63875c23.vtex",
+                  "RenderExcludeTags": ""
                 }
               ],
               "Children": []
@@ -20174,126 +20126,6 @@
           "Children": []
         },
         {
-          "__guid": "12074410-2269-4901-a5a7-361bdceb5e9a",
-          "__version": 2,
-          "Flags": 0,
-          "Name": "prop_physics",
-          "Position": "-1274,479.000031,135.999985",
-          "Rotation": "0,0,0.774392605,-0.63270539",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkFlags": 0,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.Prop",
-              "__guid": "5b115548-1397-4459-b6a6-ffc784ee5bf8",
-              "__enabled": true,
-              "Flags": 0,
-              "BodyGroups": 18446744073709551615,
-              "Health": 0,
-              "IsStatic": false,
-              "MaterialGroup": null,
-              "Model": "models/props/trim_sheets/wardrobes/wardrobe_01.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "OnGibsCreated": null,
-              "OnPropBreak": null,
-              "OnPropTakeDamage": null,
-              "StartAsleep": false,
-              "Tint": "1,1,1,1"
-            },
-            {
-              "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "9afc021b-ed21-4b7b-a5c7-e550f79f9f61",
-              "__enabled": true,
-              "Flags": 0,
-              "AnimationGraph": null,
-              "BodyGroups": 18446744073709551615,
-              "BoneMergeTarget": null,
-              "CreateAttachments": false,
-              "CreateBoneObjects": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/props/trim_sheets/wardrobes/wardrobe_01.vmdl",
-              "Morphs": {},
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "Parameters": {
-                "bools": {},
-                "ints": {},
-                "floats": {},
-                "vectors": {},
-                "rotations": {}
-              },
-              "PlaybackRate": 1,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
-              },
-              "RenderType": "On",
-              "Sequence": {
-                "Name": null,
-                "Looping": true,
-                "Blending": false
-              },
-              "Tint": "1,1,1,1",
-              "UseAnimGraph": true
-            },
-            {
-              "__type": "Sandbox.ModelPhysics",
-              "__guid": "22668b2e-720b-4352-a078-266acb52f9a0",
-              "__enabled": true,
-              "Flags": 0,
-              "Bodies": [],
-              "IgnoreRoot": false,
-              "Joints": [],
-              "Locking": {
-                "X": false,
-                "Y": false,
-                "Z": false,
-                "Pitch": false,
-                "Yaw": false,
-                "Roll": false
-              },
-              "Model": "models/props/trim_sheets/wardrobes/wardrobe_01.vmdl",
-              "MotionEnabled": true,
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "PhysicsWereCreated": false,
-              "Renderer": {
-                "_type": "component",
-                "component_id": "9afc021b-ed21-4b7b-a5c7-e550f79f9f61",
-                "go": "12074410-2269-4901-a5a7-361bdceb5e9a",
-                "component_type": "SkinnedModelRenderer"
-              },
-              "RigidbodyFlags": 0,
-              "StartAsleep": false
-            }
-          ],
-          "Children": []
-        },
-        {
           "__guid": "4bbb8802-36c9-4e51-a1da-bdfdca1b7ebc",
           "__version": 2,
           "Flags": 0,
@@ -22788,126 +22620,6 @@
               "OverrideMassCenter": false,
               "RigidbodyFlags": 0,
               "SleepThreshold": 2,
-              "StartAsleep": false
-            }
-          ],
-          "Children": []
-        },
-        {
-          "__guid": "b5386b93-f2e8-4f67-89b9-621fd56e7675",
-          "__version": 2,
-          "Flags": 0,
-          "Name": "prop_physics",
-          "Position": "-811,23,-5.7220459E-06",
-          "Rotation": "0,0,0.0465934277,0.998913944",
-          "Scale": "1,1,1",
-          "Tags": "",
-          "Enabled": true,
-          "NetworkMode": 2,
-          "NetworkFlags": 0,
-          "NetworkOrphaned": 0,
-          "NetworkTransmit": true,
-          "OwnerTransfer": 1,
-          "Components": [
-            {
-              "__type": "Sandbox.Prop",
-              "__guid": "26967dd0-e4ea-4ba0-8390-37c39de1ef78",
-              "__enabled": true,
-              "Flags": 0,
-              "BodyGroups": 18446744073709551615,
-              "Health": 0,
-              "IsStatic": false,
-              "MaterialGroup": null,
-              "Model": "models/props/trim_sheets/wardrobes/wardrobe_01.vmdl",
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "OnGibsCreated": null,
-              "OnPropBreak": null,
-              "OnPropTakeDamage": null,
-              "StartAsleep": false,
-              "Tint": "1,1,1,1"
-            },
-            {
-              "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "4484e3be-822c-4be7-8739-483485bda1ae",
-              "__enabled": true,
-              "Flags": 0,
-              "AnimationGraph": null,
-              "BodyGroups": 18446744073709551615,
-              "BoneMergeTarget": null,
-              "CreateAttachments": false,
-              "CreateBoneObjects": false,
-              "LodOverride": null,
-              "MaterialGroup": null,
-              "MaterialOverride": null,
-              "Materials": null,
-              "Model": "models/props/trim_sheets/wardrobes/wardrobe_01.vmdl",
-              "Morphs": {},
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "Parameters": {
-                "bools": {},
-                "ints": {},
-                "floats": {},
-                "vectors": {},
-                "rotations": {}
-              },
-              "PlaybackRate": 1,
-              "RenderOptions": {
-                "GameLayer": true,
-                "OverlayLayer": false,
-                "BloomLayer": false,
-                "AfterUILayer": false
-              },
-              "RenderType": "On",
-              "Sequence": {
-                "Name": null,
-                "Looping": true,
-                "Blending": false
-              },
-              "Tint": "1,1,1,1",
-              "UseAnimGraph": true
-            },
-            {
-              "__type": "Sandbox.ModelPhysics",
-              "__guid": "40e0d445-3cc4-4e6c-9696-20ecd89fa7ef",
-              "__enabled": true,
-              "Flags": 0,
-              "Bodies": [],
-              "IgnoreRoot": false,
-              "Joints": [],
-              "Locking": {
-                "X": false,
-                "Y": false,
-                "Z": false,
-                "Pitch": false,
-                "Yaw": false,
-                "Roll": false
-              },
-              "Model": "models/props/trim_sheets/wardrobes/wardrobe_01.vmdl",
-              "MotionEnabled": true,
-              "OnComponentDestroy": null,
-              "OnComponentDisabled": null,
-              "OnComponentEnabled": null,
-              "OnComponentFixedUpdate": null,
-              "OnComponentStart": null,
-              "OnComponentUpdate": null,
-              "PhysicsWereCreated": false,
-              "Renderer": {
-                "_type": "component",
-                "component_id": "4484e3be-822c-4be7-8739-483485bda1ae",
-                "go": "b5386b93-f2e8-4f67-89b9-621fd56e7675",
-                "component_type": "SkinnedModelRenderer"
-              },
-              "RigidbodyFlags": 0,
               "StartAsleep": false
             }
           ],
@@ -27880,6 +27592,180 @@
             }
           ],
           "Children": []
+        },
+        {
+          "__guid": "d77d651b-16a2-4b15-9d1e-6479477df8dc",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "fridge",
+          "Position": "-1176.17017,-539.246277,0.121810906",
+          "Rotation": "0,0,0.775544405,0.631293058",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.Prop",
+              "__guid": "2deac18c-bed3-4b13-81eb-c2dfc64ff802",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "Health": 20,
+              "IsStatic": false,
+              "MaterialGroup": null,
+              "Model": "models/props/fridge/fridge.vmdl",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OnGibsCreated": null,
+              "OnPropBreak": null,
+              "OnPropTakeDamage": null,
+              "StartAsleep": false,
+              "Tint": "1,1,1,1"
+            },
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "d50eab42-2f92-48c4-9b57-36743b56df16",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/props/fridge/fridge.vmdl",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            },
+            {
+              "__type": "Sandbox.ModelCollider",
+              "__guid": "2ae882b8-5ff9-4d7b-815e-d4877672427b",
+              "__enabled": true,
+              "Flags": 0,
+              "ColliderFlags": 0,
+              "Elasticity": null,
+              "Friction": null,
+              "IsTrigger": false,
+              "Model": "models/props/fridge/fridge.vmdl",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OnObjectTriggerEnter": null,
+              "OnObjectTriggerExit": null,
+              "OnTriggerEnter": null,
+              "OnTriggerExit": null,
+              "RollingResistance": null,
+              "Static": false,
+              "Surface": null,
+              "SurfaceVelocity": "0,0,0"
+            },
+            {
+              "__type": "Sandbox.Rigidbody",
+              "__guid": "87bed9aa-0071-4954-991e-4b063535c0fe",
+              "__enabled": true,
+              "Flags": 0,
+              "AngularDamping": 0,
+              "EnableImpactDamage": true,
+              "EnhancedCcd": false,
+              "Gravity": true,
+              "GravityScale": 1,
+              "ImpactDamage": 0,
+              "LinearDamping": 0,
+              "Locking": {
+                "X": false,
+                "Y": false,
+                "Z": false,
+                "Pitch": false,
+                "Yaw": false,
+                "Roll": false
+              },
+              "MassCenterOverride": "0,0,0",
+              "MassOverride": 65,
+              "MinImpactDamageSpeed": 500,
+              "MotionEnabled": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OverrideMassCenter": false,
+              "RigidbodyFlags": 0,
+              "SleepThreshold": 2,
+              "StartAsleep": false
+            }
+          ],
+          "Children": []
+        },
+        {
+          "__guid": "ac4d7df2-6712-47b8-8be0-c393f893cdd4",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "kitchen_cabinet_100",
+          "Position": "-1232.57812,-549.846863,0.0278959274",
+          "Rotation": "0,0,0.668781221,0.743459284",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "71d52728-a9aa-45e7-a1bb-126974134b01",
+              "__enabled": true,
+              "Flags": 0,
+              "BodyGroups": 18446744073709551615,
+              "CreateAttachments": false,
+              "LodOverride": null,
+              "MaterialGroup": null,
+              "MaterialOverride": null,
+              "Materials": null,
+              "Model": "models/rust_props/kitchen_furniture/kitchen_cabinet_100.vmdl",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "RenderOptions": {
+                "GameLayer": true,
+                "OverlayLayer": false,
+                "BloomLayer": false,
+                "AfterUILayer": false
+              },
+              "RenderType": "On",
+              "Tint": "1,1,1,1"
+            }
+          ],
+          "Children": []
         }
       ]
     },
@@ -28565,7 +28451,7 @@
                   "HealthRegen": 20,
                   "MaterialOverride": null,
                   "MaxHealth": 1000,
-                  "Model": "models/citizen_human/citizen_human_male.vmdl",
+                  "Model": "models/zs/sigil/skinned/sigil.vmdl",
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
                   "OnComponentEnabled": null,
@@ -28602,7 +28488,7 @@
                   "HealthRegen": 20,
                   "MaterialOverride": null,
                   "MaxHealth": 1000,
-                  "Model": "models/citizen_human/citizen_human_male.vmdl",
+                  "Model": "models/zs/sigil/skinned/sigil.vmdl",
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
                   "OnComponentEnabled": null,
@@ -28638,8 +28524,8 @@
               "__version": 2,
               "Flags": 0,
               "Name": "zombiespawnpoint (5)",
-              "Position": "30,170,-11.3768749",
-              "Rotation": "0,0,0,1",
+              "Position": "32.9045448,387.961304,7.52233219",
+              "Rotation": "0,0,1,-4.37113883E-08",
               "Scale": "1,1,1",
               "Tags": "",
               "Enabled": true,
@@ -28657,7 +28543,7 @@
                   "Color": "0,0,0,0",
                   "IsZombie": true,
                   "MaterialOverride": null,
-                  "Model": "models/citizen_human/citizen_human_male.vmdl",
+                  "Model": "models/zs/zombie/basic/zombie.vmdl",
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
                   "OnComponentEnabled": null,
@@ -28673,8 +28559,8 @@
               "__version": 2,
               "Flags": 0,
               "Name": "zombiespawnpoint (4)",
-              "Position": "30,436,-11.3768749",
-              "Rotation": "0,0,0,1",
+              "Position": "25.816391,122.05574,7.52233219",
+              "Rotation": "0,0,1,-4.37113883E-08",
               "Scale": "1,1,1",
               "Tags": "",
               "Enabled": true,
@@ -28692,7 +28578,7 @@
                   "Color": "0,0,0,0",
                   "IsZombie": true,
                   "MaterialOverride": null,
-                  "Model": "models/citizen_human/citizen_human_male.vmdl",
+                  "Model": "models/zs/zombie/basic/zombie.vmdl",
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
                   "OnComponentEnabled": null,
@@ -28708,8 +28594,8 @@
               "__version": 2,
               "Flags": 0,
               "Name": "zombiespawnpoint (3)",
-              "Position": "30,298,-11.3768749",
-              "Rotation": "0,0,0,1",
+              "Position": "29.4937038,260.006744,7.52233219",
+              "Rotation": "0,0,1,-4.37113883E-08",
               "Scale": "1,1,1",
               "Tags": "",
               "Enabled": true,
@@ -28727,7 +28613,7 @@
                   "Color": "0,0,0,0",
                   "IsZombie": true,
                   "MaterialOverride": null,
-                  "Model": "models/citizen_human/citizen_human_male.vmdl",
+                  "Model": "models/zs/zombie/basic/zombie.vmdl",
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
                   "OnComponentEnabled": null,
@@ -28743,8 +28629,8 @@
               "__version": 2,
               "Flags": 0,
               "Name": "zombiespawnpoint (2)",
-              "Position": "30,122,-11.3768749",
-              "Rotation": "0,0,0,1",
+              "Position": "34.183609,435.944275,7.52233219",
+              "Rotation": "0,0,1,-4.37113883E-08",
               "Scale": "1,1,1",
               "Tags": "",
               "Enabled": true,
@@ -28762,7 +28648,7 @@
                   "Color": "0,0,0,0",
                   "IsZombie": true,
                   "MaterialOverride": null,
-                  "Model": "models/citizen_human/citizen_human_male.vmdl",
+                  "Model": "models/zs/zombie/basic/zombie.vmdl",
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
                   "OnComponentEnabled": null,
@@ -28778,8 +28664,8 @@
               "__version": 2,
               "Flags": 0,
               "Name": "zombiespawnpoint (1)",
-              "Position": "30,352,-11.3768749",
-              "Rotation": "0,0,0,1",
+              "Position": "28.0547562,206.025909,7.52233219",
+              "Rotation": "0,0,1,-4.37113883E-08",
               "Scale": "1,1,1",
               "Tags": "",
               "Enabled": true,
@@ -28797,7 +28683,7 @@
                   "Color": "0,0,0,0",
                   "IsZombie": true,
                   "MaterialOverride": null,
-                  "Model": "models/citizen_human/citizen_human_male.vmdl",
+                  "Model": "models/zs/zombie/basic/zombie.vmdl",
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
                   "OnComponentEnabled": null,
@@ -28813,8 +28699,8 @@
               "__version": 2,
               "Flags": 0,
               "Name": "zombiespawnpoint",
-              "Position": "30,232,-11.3768749",
-              "Rotation": "0,0,0,1",
+              "Position": "31.2524185,325.983307,7.52233219",
+              "Rotation": "0,0,1,-4.37113883E-08",
               "Scale": "1,1,1",
               "Tags": "",
               "Enabled": true,
@@ -28832,7 +28718,7 @@
                   "Color": "0,0,0,0",
                   "IsZombie": true,
                   "MaterialOverride": null,
-                  "Model": "models/citizen_human/citizen_human_male.vmdl",
+                  "Model": "models/zs/zombie/basic/zombie.vmdl",
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
                   "OnComponentEnabled": null,
@@ -28848,135 +28734,402 @@
         {
           "__guid": "b7a2e19c-7ec9-4335-a650-14a4043d3a5f",
           "__version": 2,
-          "__Prefab": "prefabs/mapping/zgas.prefab",
-          "__PrefabInstancePatch": {
-            "AddedObjects": [],
-            "RemovedObjects": [],
-            "PropertyOverrides": [
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "5c6a00c2-0ab7-4ee8-98d4-51d869faeaf9"
-                },
-                "Property": "Position",
-                "Value": "0,224,32"
+          "Flags": 0,
+          "Name": "zgas",
+          "Position": "0,224,32",
+          "Rotation": "0,0,0,1",
+          "Scale": "1,1,1",
+          "Tags": "zgas",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ZGas",
+              "__guid": "e843e327-6f72-4041-9f93-2664d615a94b",
+              "__enabled": true,
+              "Flags": 0,
+              "Bounds": {
+                "Mins": "-25,-130,-24.9999619",
+                "Maxs": "510,216,159"
               },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "30a3221f-0762-4990-8522-8fae2b83bf60"
-                },
-                "Property": "Bounds",
-                "Value": {
-                  "Mins": "-25,-130,-24.9999619",
-                  "Maxs": "510,216,159"
-                }
+              "CoughIntervalMax": 12,
+              "CoughIntervalMin": 5,
+              "CoughSound": "audio/player/cough.sound",
+              "Emitter": {
+                "_type": "component",
+                "component_id": "2b226b40-431e-40f8-b804-9fd948e0d1db",
+                "go": "5280b665-d182-458f-8d81-e31829184f57",
+                "component_type": "ParticleBoxEmitter"
               },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "8b94640a-00d1-43ce-8687-0583a66f38b7"
-                },
-                "Property": "Flags",
-                "Value": 33
+              "GasDensity": 10,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "PostProcessVolume": {
+                "_type": "component",
+                "component_id": "c77d11ec-655b-4880-809c-f254aef0badf",
+                "go": "db766679-9d32-42ba-b784-40dc02ccaf18",
+                "component_type": "PostProcessVolume"
               },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "8b94640a-00d1-43ce-8687-0583a66f38b7"
-                },
-                "Property": "Center",
-                "Value": "242.5,43,67.0000229"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "8b94640a-00d1-43ce-8687-0583a66f38b7"
-                },
-                "Property": "Scale",
-                "Value": "535,346,183.999969"
-              },
-              {
-                "Target": {
-                  "Type": "GameObject",
-                  "IdValue": "cc54cd1b-bd96-4d0f-ac0c-69da8c971a43"
-                },
-                "Property": "Position",
-                "Value": "242.5,43,67.0000229"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "7f4817b4-7281-498e-b586-771415a3451c"
-                },
-                "Property": "Flags",
-                "Value": 1
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "7f4817b4-7281-498e-b586-771415a3451c"
-                },
-                "Property": "Rate",
-                "Value": 32.415237
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "7f4817b4-7281-498e-b586-771415a3451c"
-                },
-                "Property": "Size",
-                "Value": "535,346,183.999969"
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "f9b3c8b5-c671-4402-98b7-927c142eaaf0"
-                },
-                "Property": "Flags",
-                "Value": 1
-              },
-              {
-                "Target": {
-                  "Type": "Component",
-                  "IdValue": "f9b3c8b5-c671-4402-98b7-927c142eaaf0"
-                },
-                "Property": "SceneVolume",
-                "Value": {
-                  "Type": "Box",
-                  "Sphere": {
-                    "Center": "0,0,0",
-                    "Radius": 10
+              "ShowHiddenComponents": false
+            },
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "98fa5fac-663e-4d81-8fcb-19dcc434d228",
+              "__enabled": true,
+              "Flags": 33,
+              "Center": "242.5,43,67.0000229",
+              "ColliderFlags": 0,
+              "Elasticity": null,
+              "Friction": null,
+              "IsTrigger": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "OnObjectTriggerEnter": null,
+              "OnObjectTriggerExit": null,
+              "OnTriggerEnter": null,
+              "OnTriggerExit": null,
+              "RollingResistance": null,
+              "Scale": "535,346,183.999969",
+              "Static": false,
+              "Surface": null,
+              "SurfaceVelocity": "0,0,0"
+            }
+          ],
+          "Children": [
+            {
+              "__guid": "5280b665-d182-458f-8d81-e31829184f57",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Smoke ",
+              "Position": "242.5,43,67.0000229",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "particles",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.ParticleEffect",
+                  "__guid": "45f8d36c-109e-44f8-8fb7-4a87a52eb188",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "__version": 3,
+                  "Alpha": {
+                    "Type": "Curve",
+                    "Evaluation": "Life",
+                    "CurveA": [
+                      {
+                        "x": 0,
+                        "y": 0,
+                        "in": -4.0000024,
+                        "out": 4.0000024,
+                        "mode": "Mirrored"
+                      },
+                      {
+                        "x": 0.20812808,
+                        "y": 0.475,
+                        "in": 0,
+                        "out": 0,
+                        "mode": "Mirrored"
+                      },
+                      {
+                        "x": 1,
+                        "y": 0,
+                        "in": 0,
+                        "out": 0,
+                        "mode": "Mirrored"
+                      }
+                    ],
+                    "CurveB": [
+                      {
+                        "x": 0.5,
+                        "y": 0.5,
+                        "in": 0,
+                        "out": 0,
+                        "mode": "Mirrored"
+                      }
+                    ]
                   },
-                  "Box": {
-                    "Mins": "-25,-130,-24.9999619",
-                    "Maxs": "510,216,159"
+                  "ApplyAlpha": true,
+                  "ApplyColor": true,
+                  "ApplyRotation": true,
+                  "ApplyShape": true,
+                  "Bounce": 1,
+                  "Brightness": 1,
+                  "Bumpiness": 0,
+                  "Collision": true,
+                  "CollisionIgnore": null,
+                  "CollisionPrefab": null,
+                  "CollisionPrefabAlign": false,
+                  "CollisionPrefabChance": 1,
+                  "CollisionPrefabRotation": 0,
+                  "CollisionRadius": 1,
+                  "ConstantMovement": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0
                   },
-                  "Capsule": {
-                    "CenterA": "0,0,10",
-                    "CenterB": "0,0,90",
-                    "Radius": 10
+                  "Damping": 5,
+                  "DieOnCollisionChance": 1E+10,
+                  "FollowerPrefab": null,
+                  "FollowerPrefabChance": 1,
+                  "FollowerPrefabKill": true,
+                  "Force": true,
+                  "ForceDirection": "0,0,100",
+                  "ForceScale": 1,
+                  "ForceSpace": "World",
+                  "Friction": 1,
+                  "Gradient": "0,1,0.33334,1",
+                  "InitialVelocity": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "Lifetime": {
+                    "Type": "Range",
+                    "Evaluation": "Seed",
+                    "Constants": "5,8,0,0"
+                  },
+                  "LocalSpace": 0,
+                  "MaxParticles": 250,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnParticleCreated": null,
+                  "OnParticleDestroyed": null,
+                  "OrbitalForce": {
+                    "X": 0,
+                    "Y": 0,
+                    "Z": 0
+                  },
+                  "OrbitalPull": 0,
+                  "PerParticleTimeScale": 1,
+                  "Pitch": 0,
+                  "PreWarm": 0,
+                  "PushStrength": 0,
+                  "Roll": 0,
+                  "Scale": {
+                    "Type": "Range",
+                    "Evaluation": "Seed",
+                    "Constants": "128.576004,128.576004,0,0"
+                  },
+                  "SequenceId": 0,
+                  "SequenceSpeed": 0.5,
+                  "SequenceTime": 1,
+                  "SheetSequence": true,
+                  "SnapToFrame": false,
+                  "StartDelay": 0,
+                  "StartVelocity": {
+                    "Type": "Range",
+                    "Evaluation": "Seed",
+                    "Constants": "10,70,0,0"
+                  },
+                  "Stretch": 0,
+                  "TimeScale": 1,
+                  "Timing": "GameTime",
+                  "Tint": "0,0.51349,0.17117,1",
+                  "UsePrefabFeature": false,
+                  "Yaw": {
+                    "Type": "Range",
+                    "Evaluation": "Seed",
+                    "Constants": "0,360,0,0"
                   }
+                },
+                {
+                  "__type": "Sandbox.ParticleSpriteRenderer",
+                  "__guid": "2c3a472f-64e1-4b43-9bba-9fc387b68deb",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "__version": 2,
+                  "Additive": true,
+                  "Alignment": "LookAtCamera",
+                  "BlurAmount": 0.6280992,
+                  "BlurOpacity": 0.91,
+                  "BlurSpacing": 0.73,
+                  "DepthFeather": 0,
+                  "FaceVelocity": false,
+                  "FogStrength": 1,
+                  "LeadingTrail": true,
+                  "Lighting": false,
+                  "MotionBlur": true,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "Opaque": false,
+                  "PlaybackSpeed": 1,
+                  "RenderOptions": {
+                    "GameLayer": true,
+                    "OverlayLayer": false,
+                    "BloomLayer": false,
+                    "AfterUILayer": false
+                  },
+                  "RotationOffset": 0,
+                  "Scale": 2,
+                  "Shadows": false,
+                  "SortMode": "Unsorted",
+                  "Sprite": "textures/zs/zgas/zgas_particle.sprite",
+                  "StartingAnimationName": "Default",
+                  "TextureFilter": "Bilinear"
+                },
+                {
+                  "__type": "Sandbox.ParticleBoxEmitter",
+                  "__guid": "2b226b40-431e-40f8-b804-9fd948e0d1db",
+                  "__enabled": true,
+                  "Flags": 1,
+                  "Burst": 0,
+                  "Delay": 0,
+                  "DestroyOnEnd": false,
+                  "Duration": 5,
+                  "Loop": true,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnEdge": false,
+                  "Rate": 32.415237,
+                  "RateOverDistance": 0,
+                  "Size": "535,346,183.999969"
                 }
-              }
-            ],
-            "MovedObjects": []
-          },
-          "__PrefabIdToInstanceId": {
-            "5c6a00c2-0ab7-4ee8-98d4-51d869faeaf9": "b7a2e19c-7ec9-4335-a650-14a4043d3a5f",
-            "30a3221f-0762-4990-8522-8fae2b83bf60": "e843e327-6f72-4041-9f93-2664d615a94b",
-            "8b94640a-00d1-43ce-8687-0583a66f38b7": "98fa5fac-663e-4d81-8fcb-19dcc434d228",
-            "cc54cd1b-bd96-4d0f-ac0c-69da8c971a43": "5280b665-d182-458f-8d81-e31829184f57",
-            "c61596a1-738d-4b50-b1ac-9be63def8591": "45f8d36c-109e-44f8-8fb7-4a87a52eb188",
-            "1be58801-e489-4cf3-a909-b466f5e197ee": "2c3a472f-64e1-4b43-9bba-9fc387b68deb",
-            "7f4817b4-7281-498e-b586-771415a3451c": "2b226b40-431e-40f8-b804-9fd948e0d1db",
-            "fe60bb17-a5cb-45cf-bed9-9c5bd3474d94": "db766679-9d32-42ba-b784-40dc02ccaf18",
-            "f9b3c8b5-c671-4402-98b7-927c142eaaf0": "c77d11ec-655b-4880-809c-f254aef0badf",
-            "6033a3d3-a96b-450f-abd1-35cbaaf271cf": "43699a41-4096-4df8-8475-32e34b186737",
-            "81d052ff-66ab-4b3d-ac1a-1fd81a0b9868": "6a8db04a-8232-4468-b80f-bff86d196f24",
-            "1bb6a1bc-1fff-4f88-b283-e6b127ea708e": "1b36a0a8-2789-4036-bde1-20c5b6edafbf",
-            "b721e6f4-13fc-4d35-9518-756c62ee42ce": "7fdc3d0b-d93c-4783-ab98-4d976e3c4a85"
-          }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "db766679-9d32-42ba-b784-40dc02ccaf18",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PostProcessVolume",
+              "Position": "0,0,0",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.PostProcessVolume",
+                  "__guid": "c77d11ec-655b-4880-809c-f254aef0badf",
+                  "__enabled": false,
+                  "Flags": 1,
+                  "BlendDistance": 29.126213,
+                  "BlendWeight": 0.76375407,
+                  "EditorPreview": false,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "Priority": 0,
+                  "SceneVolume": {
+                    "Type": "Box",
+                    "Sphere": {
+                      "Center": "0,0,0",
+                      "Radius": 10
+                    },
+                    "Box": {
+                      "Mins": "-25,-130,-24.9999619",
+                      "Maxs": "510,216,159"
+                    },
+                    "Capsule": {
+                      "CenterA": "0,0,10",
+                      "CenterB": "0,0,90",
+                      "Radius": 10
+                    }
+                  }
+                },
+                {
+                  "__type": "Sandbox.Vignette",
+                  "__guid": "43699a41-4096-4df8-8475-32e34b186737",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Center": "0.5,0.5",
+                  "Color": "1.13334,2,0,1",
+                  "Intensity": 1.5,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "Roundness": 0,
+                  "Smoothness": 1
+                },
+                {
+                  "__type": "Sandbox.FilmGrain",
+                  "__guid": "6a8db04a-8232-4468-b80f-bff86d196f24",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Intensity": 0.28014183,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "Response": 1
+                },
+                {
+                  "__type": "Sandbox.ColorAdjustments",
+                  "__guid": "1b36a0a8-2789-4036-bde1-20c5b6edafbf",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Blend": 1,
+                  "Brightness": 2,
+                  "Contrast": 2,
+                  "HueRotate": 0,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "Saturation": 2
+                },
+                {
+                  "__type": "Sandbox.Blur",
+                  "__guid": "7fdc3d0b-d93c-4783-ab98-4d976e3c4a85",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "Size": 0.59574467
+                }
+              ],
+              "Children": []
+            }
+          ]
         }
       ]
     },
@@ -29144,6 +29297,734 @@
                 }
               ],
               "Children": []
+            },
+            {
+              "__guid": "7acee523-f1e3-4f61-a8a0-3f0bd5d932b8",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip",
+              "Position": "-667.301941,270.024841,1373.09033",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "bfa72285-8a55-408a-a5d4-e4ca537602ca",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "6c26f056-7506-8edb-b841-db8c3e2358f2"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "70151ced-a819-4b2c-9182-b56cb8441a1e",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (1)",
+              "Position": "-1242.55896,728.468445,942.604797",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "54884af7-ab27-48ed-9d59-5a8f93630491",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "a69604d4-9ec0-85b7-b117-48029e296dd4"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "90ffc907-0046-4b32-bd2f-e82215d21704",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (2)",
+              "Position": "-1278.65454,257.839264,885.030212",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "8b25ffd4-c3ee-48de-acc0-05ddbe269fe2",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "48a78c91-8070-8134-a633-47835f70b4a5"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "8a62d628-0de6-49f0-91ea-df23a823a819",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (3)",
+              "Position": "-1407.56567,309.233765,798.882935",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "ca7439d1-4c4c-4e11-834c-cd6d367ab036",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "913351d0-ca10-8fbf-a479-1dbc392a2572"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "692eed8c-fa2b-406c-ac04-a0b5fe7bacf5",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (4)",
+              "Position": "-1129.92822,-415.108826,931.531921",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "e729c48c-8912-4f90-aa20-c8c1f411bc30",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "1e2ad7ee-223f-8ae0-8ef1-4a1ee83a96a2"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "87493a6a-ea35-4e21-b96a-b86836b2b81d",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (5)",
+              "Position": "-694.130005,-33.0598755,854.737427",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "460a7ef3-222a-479e-b292-51f745c600de",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "21fab35c-ff2a-8b76-8ec5-c10f7114106c"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "2b6e4ee8-0a04-49df-84e6-96f9283f1e84",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (6)",
+              "Position": "-191.288452,-1.55947685,662.699219",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "27497358-8c78-4254-80d1-222fcf2016fb",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "d91b049d-0e6c-8965-ada8-761103e4ded1"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "99477c86-f131-4158-938c-f91823f4067f",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (7)",
+              "Position": "177.866959,258.896088,948.43457",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "d1c9ad60-cb92-4a5a-84e0-6b58088f4890",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "6d09198d-2da4-84ad-b0ae-33d835e2b7e6"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "261d6dcd-f4b7-4b90-8acd-ce258161b845",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (8)",
+              "Position": "-559.833313,796.588745,944.000305",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "001fa69c-c763-4303-b6c2-5c7f5d691428",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "5eac836c-5269-8917-b778-a0263b453653"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "45bfe9f9-d899-497d-a76b-9ac68d49f234",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (9)",
+              "Position": "-730.155518,759.986023,885.910706",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "eb812ab0-c1fb-4833-8cff-a78bb68173be",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "82f35fd7-4596-8609-a583-4a6c312f38db"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "c6f9e596-0f42-4d79-820f-7b32d84ec89d",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (10)",
+              "Position": "-907.468018,992.656921,741.828674",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "1bd5d6f9-2cc1-49e7-b622-d43245bb0de6",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "ad102fa7-d10e-8191-8283-1c69ed4b6b38"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "b73dd9b4-66a4-4982-b63d-2a4c79f57988",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (11)",
+              "Position": "-1232.32056,955.705933,990.097961",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "db58fc27-55ed-4a38-af64-de40285ee223",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "430495e1-048d-84b8-b338-e9b6bff3a345"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "513b8bd6-b8e3-47e9-8104-876bf0167125",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "PlayerClip (12)",
+              "Position": "-519.89093,1086.08862,730.072693",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "world",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.MeshComponent",
+                  "__guid": "da7ee560-fbe1-4a69-8e71-6be318fc72a6",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ColliderFlags": 0,
+                  "Collision": "Mesh",
+                  "Color": "1,1,1,1",
+                  "Elasticity": null,
+                  "Friction": null,
+                  "HideInGame": false,
+                  "IsTrigger": false,
+                  "Mesh": {
+                    "Data": {
+                      "$blob": "100a5ea1-b894-8d20-9692-ce3969904756"
+                    },
+                    "Materials": [
+                      "materials/tools/toolsclip.vmat"
+                    ]
+                  },
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "OnObjectTriggerEnter": null,
+                  "OnObjectTriggerExit": null,
+                  "OnTriggerEnter": null,
+                  "OnTriggerExit": null,
+                  "RenderType": "On",
+                  "RollingResistance": null,
+                  "SmoothingAngle": 40,
+                  "Static": true,
+                  "Surface": null,
+                  "SurfaceVelocity": "0,0,0"
+                }
+              ],
+              "Children": []
             }
           ]
         }
@@ -29260,7 +30141,7 @@
           "Repeat": true,
           "ReverbEnabled": false,
           "ReverbOverride": false,
-          "SoundEvent": "bs-horrorambient1.sound",
+          "SoundEvent": "audio/bs-horrorambient1.sound",
           "SoundOverride": true,
           "StopOnNew": false,
           "TargetMixer": {
@@ -29396,14 +30277,13 @@
     "facepunch.truss_a_128#281646",
     "facepunch.tyre_rim#143523",
     "facepunch.vista_coolingtower#307131",
-    "facepunch.wardrobe01#275721",
     "facepunch.water_drum_01#123277",
     "facepunch.wet_floor_sign#143534",
     "facepunch.wood_blend_wood_wetrotten_a_hs#291837",
     "facepunch.wooden_chair_a#43573",
     "facepunch.wooden_crate#143950",
     "fpopium.worklight_a#184790",
-    "fss.bloodsigil#339808",
+    "fss.bloodsigil#340049",
     "gbonn.metalroof04#49291",
     "gtavteam.gta5vretmlshelfrk#92643",
     "jammie.ceiling_light_01a#88408",
