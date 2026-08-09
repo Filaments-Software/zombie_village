@@ -1093,102 +1093,6 @@
                   "Children": []
                 },
                 {
-                  "__guid": "3e713b80-2bb1-42e6-bdee-ad26441b6408",
-                  "__version": 2,
-                  "Flags": 0,
-                  "Name": "Displacement 17",
-                  "Position": "-726,-243.607285,289.728729",
-                  "Rotation": "0.500000179,0,0,0.866025329",
-                  "Scale": "1,1,1",
-                  "Tags": "world",
-                  "Enabled": true,
-                  "NetworkMode": 2,
-                  "NetworkFlags": 0,
-                  "NetworkOrphaned": 0,
-                  "NetworkTransmit": true,
-                  "OwnerTransfer": 1,
-                  "Components": [
-                    {
-                      "__type": "Sandbox.MeshComponent",
-                      "__guid": "23b67727-306c-44a1-a580-9a61b95b5a3a",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "ColliderFlags": 0,
-                      "Collision": "Mesh",
-                      "Color": "1,1,1,1",
-                      "Elasticity": null,
-                      "Friction": null,
-                      "HideInGame": false,
-                      "IsTrigger": false,
-                      "Mesh": {
-                        "Data": {
-                          "$blob": "8cbd55e4-3b3c-8f1a-8149-a5f397f94d94"
-                        },
-                        "Materials": [
-                          "materials/metal roof 04.vmat",
-                          "materials/nature/treeline001a.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_040_set/t_brick_wall_040c.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_wall_002a/textures/t_concrete_wall_002.vmat",
-                          "materials/concrete/concretewall047a.vmat",
-                          "materials/grass/floor_grass_wetdirt_cliff_blend_a.vmat",
-                          "materials/plaster/ceiling/ceiling_plaster_03b.vmat",
-                          "materials/concrete/concretefloor019a.vmat",
-                          "materials/3dtexturesme/glass_blocks_001/glass_blocks_001.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034c.vmat",
-                          "half life 2 rtx/materials/tile/m_tile_wall_009_set/m_tilewall009b.vmat",
-                          "half life 2 rtx/materials/tile/m_tile_floor_009_set/m_tilefloor009a.vmat",
-                          "half life 2 rtx/materials/tile/tile_floor_011_set/tilefloor011a.vmat",
-                          "materials/grass/floor_grass_dirt_blend_b.vmat",
-                          "materials/hotspots/wood_blend_wood_wetrotten_a_hs.vmat",
-                          "materials/concrete/floor/floor_tile_blend_02.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048i.vmat",
-                          "half life 2 rtx/materials/metal/m_metal_wall_014a/t_metal_wall_014a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048b.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014a.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018b.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_floor_002_set/m_wood_stair_002c.vmat",
-                          "materials/generic/carpet_b.vmat",
-                          "materials/concrete/damage/concrete_damaged_02.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_035_set/m_plasterwall_035c.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wallpaper_set_1/plasterwallpaper_005a.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_wall_028a/m_wood_wall_028a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_055_set/m_brick_wall_055a.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat",
-                          "half life 2 rtx/materials/metal/m_metal_wall_066_set/metal_wall_066a.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_wall_020a/m_concrete_wall_020.vmat",
-                          "materials/concrete/wall/concrete_rough_a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034d.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_shelf_001a/woodshelf001a.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_wall_009a/t_wood_wall_009a.vmat"
-                        ]
-                      },
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnObjectTriggerEnter": null,
-                      "OnObjectTriggerExit": null,
-                      "OnTriggerEnter": null,
-                      "OnTriggerExit": null,
-                      "RenderType": "On",
-                      "RollingResistance": null,
-                      "SmoothingAngle": 40,
-                      "Static": true,
-                      "Surface": null,
-                      "SurfaceVelocity": "0,0,0"
-                    }
-                  ],
-                  "Children": []
-                },
-                {
                   "__guid": "99e64237-25dd-4313-9d09-51856fa97b0c",
                   "__version": 2,
                   "Flags": 0,
@@ -1376,76 +1280,6 @@
                   "Children": []
                 },
                 {
-                  "__guid": "3c91a399-fe9e-4841-91da-8b376cd4e1ac",
-                  "__version": 2,
-                  "Flags": 32768,
-                  "Name": "Mesh 3",
-                  "Position": "-1640,352,381.494629",
-                  "Rotation": "0,0,0,1",
-                  "Scale": "1,1,1",
-                  "Tags": "world",
-                  "Enabled": true,
-                  "NetworkMode": 2,
-                  "NetworkFlags": 0,
-                  "NetworkOrphaned": 0,
-                  "NetworkTransmit": true,
-                  "OwnerTransfer": 1,
-                  "Components": [
-                    {
-                      "__type": "Sandbox.MeshComponent",
-                      "__guid": "dafea622-d794-44d4-ae45-8b92ceffc694",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "ColliderFlags": 0,
-                      "Collision": "Mesh",
-                      "Color": "1,1,1,1",
-                      "Elasticity": null,
-                      "Friction": null,
-                      "HideInGame": false,
-                      "IsTrigger": false,
-                      "Mesh": {
-                        "Data": {
-                          "$blob": "a3d8114d-7f88-8217-af01-f075f5e466cc"
-                        },
-                        "Materials": [
-                          "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_wall_009a/t_wood_wall_009a.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
-                          "half life 2 rtx/materials/brick/m_brick_wall_040_set/t_brick_wall_040c.vmat",
-                          "materials/metal roof 04.vmat",
-                          "materials/concrete/floor/floor_tile_blend_02.vmat",
-                          "materials/hotspots/wood_blend_wood_wetrotten_a_hs.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_floor_002a/woodfloor_002a.vmat",
-                          "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034d.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
-                          "half life 2 rtx/materials/wood/m_wood_shelf_001a/woodshelf001a.vmat",
-                          "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat"
-                        ]
-                      },
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnObjectTriggerEnter": null,
-                      "OnObjectTriggerExit": null,
-                      "OnTriggerEnter": null,
-                      "OnTriggerExit": null,
-                      "RenderType": "On",
-                      "RollingResistance": null,
-                      "SmoothingAngle": 0,
-                      "Static": true,
-                      "Surface": null,
-                      "SurfaceVelocity": "0,0,0"
-                    }
-                  ],
-                  "Children": []
-                },
-                {
                   "__guid": "752bf6b8-2284-4018-9ed1-73fc82421761",
                   "__version": 2,
                   "Flags": 0,
@@ -1550,6 +1384,173 @@
                       "RenderType": "On",
                       "RollingResistance": null,
                       "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "1e122821-5e79-49bb-98b9-e0b50a21a33b",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Block",
+                  "Position": "-1620,-569,50.3386574",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "7295721a-01bb-43da-a799-72675c78b95f",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,1,1,1",
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "ab25be54-5fc8-8b4d-86a5-e14d466e676f"
+                        },
+                        "Materials": [
+                          "materials/tools/toolsblocklight.vmat",
+                          "materials/metal roof 04.vmat",
+                          "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_040_set/t_brick_wall_040c.vmat",
+                          "half life 2 rtx/materials/concrete/m_concrete_wall_002a/textures/t_concrete_wall_002.vmat",
+                          "materials/concrete/concretewall047a.vmat",
+                          "materials/grass/floor_grass_wetdirt_cliff_blend_a.vmat",
+                          "materials/plaster/ceiling/ceiling_plaster_03b.vmat",
+                          "materials/concrete/concretefloor019a.vmat",
+                          "materials/3dtexturesme/glass_blocks_001/glass_blocks_001.vmat",
+                          "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034c.vmat",
+                          "half life 2 rtx/materials/tile/m_tile_wall_009_set/m_tilewall009b.vmat",
+                          "half life 2 rtx/materials/tile/m_tile_floor_009_set/m_tilefloor009a.vmat",
+                          "half life 2 rtx/materials/tile/tile_floor_011_set/tilefloor011a.vmat",
+                          "materials/grass/floor_grass_dirt_blend_b.vmat",
+                          "materials/hotspots/wood_blend_wood_wetrotten_a_hs.vmat",
+                          "materials/concrete/floor/floor_tile_blend_02.vmat",
+                          "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048i.vmat",
+                          "half life 2 rtx/materials/metal/m_metal_wall_014a/t_metal_wall_014a.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_048_set/m_brick_wall_048b.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014a.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
+                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018b.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_floor_002_set/m_wood_stair_002c.vmat",
+                          "materials/generic/carpet_b.vmat",
+                          "materials/concrete/damage/concrete_damaged_02.vmat",
+                          "half life 2 rtx/materials/plaster/m_plaster_wall_035_set/m_plasterwall_035c.vmat",
+                          "half life 2 rtx/materials/plaster/m_plaster_wallpaper_set_1/plasterwallpaper_005a.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_wall_028a/m_wood_wall_028a.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_055_set/m_brick_wall_055a.vmat",
+                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat",
+                          "half life 2 rtx/materials/metal/m_metal_wall_066_set/metal_wall_066a.vmat",
+                          "half life 2 rtx/materials/concrete/m_concrete_wall_020a/m_concrete_wall_020.vmat",
+                          "materials/concrete/wall/concrete_rough_a.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
+                          "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034d.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_shelf_001a/woodshelf001a.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_wall_009a/t_wood_wall_009a.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 40,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "6076bf89-d81c-4bcb-8340-a779a920c6c1",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Block",
+                  "Position": "-1533.5,-426,31.6311474",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "b4be40e2-34f6-4f6f-adb6-cebe0796c208",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,1,1,1",
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "fd4cd895-1eaf-857a-b7f1-f1e38b4c5a6f"
+                        },
+                        "Materials": [
+                          "materials/tools/toolsblocklight.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_009a/brickwall009a.vmat",
+                          "half life 2 rtx/materials/plaster/m_plaster_wall_18_set/m_plasterwall018c.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_floor_006a/m_wood_floor_006a.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_wall_009a/t_wood_wall_009a.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_014_set/brickwall014l.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_031_set/m_brick_wall_031b.vmat",
+                          "half life 2 rtx/materials/brick/m_brick_wall_040_set/t_brick_wall_040c.vmat",
+                          "materials/metal roof 04.vmat",
+                          "materials/concrete/floor/floor_tile_blend_02.vmat",
+                          "materials/hotspots/wood_blend_wood_wetrotten_a_hs.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_floor_002a/woodfloor_002a.vmat",
+                          "half life 2 rtx/materials/plaster/m_plaster_wall_034_set/m_plasterwall034d.vmat",
+                          "half life 2 rtx/materials/concrete/m_concrete_ceiling_004a/concrete_ceiling_004a.vmat",
+                          "half life 2 rtx/materials/wood/m_wood_shelf_001a/woodshelf001a.vmat",
+                          "half life 2 rtx/materials/concrete/m_concrete_floor_013a/textures/t_concrete_floor_013a.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 40,
                       "Static": true,
                       "Surface": null,
                       "SurfaceVelocity": "0,0,0"
@@ -3069,7 +3070,7 @@
                   "__version": 2,
                   "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "3.20811367,42.2504501,159.419998",
+                  "Position": "3.20820522,42.2503662,159.419998",
                   "Rotation": "0.236037016,0.666548193,-0.253404438,0.660141051",
                   "Scale": "1,1,1",
                   "Tags": "",
@@ -3126,7 +3127,7 @@
                         "BloomLayer": false,
                         "AfterUILayer": false
                       },
-                      "RenderType": "On",
+                      "RenderType": "Off",
                       "Tint": "1,1,1,1"
                     },
                     {
@@ -9683,7 +9684,7 @@
                   "__version": 2,
                   "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "-456.499878,-508.316681,264",
+                  "Position": "-479.243622,-534.946167,264",
                   "Rotation": "0.34611702,0.938191354,1.51292561E-08,-4.10096455E-08",
                   "Scale": "1,1,1",
                   "Tags": "",
@@ -9700,7 +9701,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 10,
+                      "Health": 0,
                       "IsStatic": true,
                       "MaterialGroup": "metal_on",
                       "Model": "models/props/light_bulb_fitting/light_bulb_fitting.vmdl",
@@ -9714,7 +9715,7 @@
                       "OnPropBreak": null,
                       "OnPropTakeDamage": null,
                       "StartAsleep": false,
-                      "Tint": "1,1,1,1"
+                      "Tint": "0.03721,0.03721,0.03721,1"
                     },
                     {
                       "__type": "Sandbox.ModelRenderer",
@@ -9741,7 +9742,7 @@
                         "AfterUILayer": false
                       },
                       "RenderType": "On",
-                      "Tint": "1,1,1,1"
+                      "Tint": "0.03721,0.03721,0.03721,1"
                     },
                     {
                       "__type": "Sandbox.ModelCollider",
@@ -13634,11 +13635,94 @@
           "Components": [],
           "Children": [
             {
+              "__guid": "27864f93-cedd-4d6d-adeb-fe3985e7a27a",
+              "__version": 2,
+              "Flags": 32768,
+              "Name": "Sun",
+              "Position": "-201.507996,38.4370117,367",
+              "Rotation": "-0.293607891,0.314855874,0.615561664,0.660109103",
+              "Scale": "1,1,1",
+              "Tags": "light_directional,light",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.DirectionalLight",
+                  "__guid": "96e33de0-f954-4862-b469-c76b8ae0e8e3",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "ContactShadows": true,
+                  "Contribution": "Diffuse, Specular, Transmissive",
+                  "FogMode": "Enabled",
+                  "FogStrength": 1,
+                  "LightColor": "0.68627,0.6902,0.81176,1",
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "ShadowBias": 0.0005,
+                  "ShadowCascadeCount": 4,
+                  "ShadowCascadeSplitRatio": 0.9009009,
+                  "ShadowHardness": 0,
+                  "Shadows": true,
+                  "SkyColor": "0,0,0,0",
+                  "Visualizer": {}
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "647d681a-8a00-4c4f-9521-e2776a11b4ca",
+              "__version": 2,
+              "Flags": 32768,
+              "Name": "light",
+              "Position": "-1096,1064,104",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "light_point,light",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.PointLight",
+                  "__guid": "70818c60-6780-4c00-8ecc-f167eee5dbb0",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "Attenuation": 1,
+                  "Contribution": "Diffuse, Specular, Transmissive",
+                  "FogMode": "Enabled",
+                  "FogStrength": 1,
+                  "LightColor": "0.86667,0.87059,0.75294,1",
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "Radius": 400,
+                  "ShadowBias": 0.0005,
+                  "ShadowHardness": 0,
+                  "Shadows": true
+                }
+              ],
+              "Children": []
+            },
+            {
               "__guid": "4d857a6a-fd25-4f54-a11a-25d4b02a5c6b",
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "160.92775,352.523132,182.280396",
+              "Position": "144.5,353,160",
               "Rotation": "0,0.707106769,0,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -13668,7 +13752,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 300,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -13681,7 +13765,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "159.92775,352.523132,167.94519",
+              "Position": "143.5,353,181",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -13708,7 +13792,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 250,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": false
@@ -13721,7 +13805,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "164.887131,108,182.543152",
+              "Position": "144.5,108,160",
               "Rotation": "0,0.707106769,0,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -13751,7 +13835,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 300,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -13764,7 +13848,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "163.716782,108,164.55452",
+              "Position": "143.5,108,181",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -13791,7 +13875,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 250,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": false
@@ -13831,7 +13915,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 250,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -13874,7 +13958,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 400,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -13917,7 +14001,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 400,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -13930,7 +14014,7 @@
               "__version": 2,
               "Flags": 0,
               "Name": "light_spot",
-              "Position": "-1136,-379.959961,254.850647",
+              "Position": "-1136,-414.97995,249",
               "Rotation": "0,0.707106769,0,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -13947,8 +14031,8 @@
                   "__enabled": true,
                   "Flags": 0,
                   "Attenuation": 1,
-                  "ConeInner": 15,
-                  "ConeOuter": 45,
+                  "ConeInner": 40,
+                  "ConeOuter": 80,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "Cookie": null,
                   "FogMode": "Enabled",
@@ -13960,7 +14044,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 130,
+                  "Radius": 250,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -13969,14 +14053,14 @@
               "Children": []
             },
             {
-              "__guid": "7c4cc642-e4b2-447e-84e0-1983bf3766c2",
+              "__guid": "5d2543f1-8ded-4c4f-9d59-45563196eb2b",
               "__version": 2,
               "Flags": 0,
-              "Name": "light",
-              "Position": "-1136,-379.959961,241.793884",
-              "Rotation": "0,0,0,1",
+              "Name": "light_spot",
+              "Position": "-1136,-414.97995,245",
+              "Rotation": "0,-0.707106829,0,0.707106709",
               "Scale": "1,1,1",
-              "Tags": "light_point,light",
+              "Tags": "light_spot,light",
               "Enabled": true,
               "NetworkMode": 2,
               "NetworkFlags": 0,
@@ -13985,12 +14069,15 @@
               "OwnerTransfer": 1,
               "Components": [
                 {
-                  "__type": "Sandbox.PointLight",
-                  "__guid": "2a6dcb0b-88f9-49d4-91d8-d114d8ca6862",
+                  "__type": "Sandbox.SpotLight",
+                  "__guid": "0d2230b6-7aaa-4d15-80f3-34a240d9f3df",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 2,
+                  "Attenuation": 1,
+                  "ConeInner": 40,
+                  "ConeOuter": 80,
                   "Contribution": "Diffuse, Specular, Transmissive",
+                  "Cookie": null,
                   "FogMode": "Enabled",
                   "FogStrength": 1,
                   "LightColor": "0.89412,0.98824,0.72941,1",
@@ -14000,10 +14087,10 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 200,
+                  "Radius": 75,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
-                  "Shadows": false
+                  "Shadows": true
                 }
               ],
               "Children": []
@@ -14013,7 +14100,7 @@
               "__version": 2,
               "Flags": 0,
               "Name": "light_spot",
-              "Position": "-1272,-408,118.840073",
+              "Position": "-1272,-408,108",
               "Rotation": "0,0.707106769,0,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -14029,10 +14116,10 @@
                   "__guid": "e3fb640f-b4c8-464e-813e-6cbd964e4770",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 1,
+                  "Attenuation": 0,
                   "ConeInner": 11,
-                  "ConeOuter": 60,
-                  "Contribution": "Diffuse, Specular",
+                  "ConeOuter": 65,
+                  "Contribution": "Diffuse, Specular, Transmissive",
                   "Cookie": null,
                   "FogMode": "Enabled",
                   "FogStrength": 1,
@@ -14043,7 +14130,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 200,
+                  "Radius": 250,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14056,7 +14143,7 @@
               "__version": 2,
               "Flags": 0,
               "Name": "light",
-              "Position": "-1272,-408,118.169556",
+              "Position": "-1272,-408,114",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14072,7 +14159,7 @@
                   "__guid": "4bd0cbe6-d466-4b74-b10c-276af1fbd0bf",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 1,
+                  "Attenuation": 1.2195122,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "FogMode": "Enabled",
                   "FogStrength": 1,
@@ -14086,7 +14173,7 @@
                   "Radius": 100,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
-                  "Shadows": false
+                  "Shadows": true
                 }
               ],
               "Children": []
@@ -14112,9 +14199,9 @@
                   "__guid": "b7e5fc48-1018-4ccf-9afc-13c782dbbd3c",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 1,
+                  "Attenuation": 0,
                   "ConeInner": 11,
-                  "ConeOuter": 60,
+                  "ConeOuter": 65,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "Cookie": null,
                   "FogMode": "Enabled",
@@ -14126,7 +14213,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 200,
+                  "Radius": 250,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14155,7 +14242,7 @@
                   "__guid": "14c29321-b420-4668-a9d9-598d062b7b68",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 1,
+                  "Attenuation": 3.0833335,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "FogMode": "Enabled",
                   "FogStrength": 1,
@@ -14169,7 +14256,7 @@
                   "Radius": 100,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
-                  "Shadows": false
+                  "Shadows": true
                 }
               ],
               "Children": []
@@ -14206,7 +14293,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 250,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14219,7 +14306,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-1187.63171,1044,200.145981",
+              "Position": "-1206,1044,184",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14235,7 +14322,7 @@
                   "__guid": "312e1456-a997-4a69-ac27-26a3df60d75b",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 2,
+                  "Attenuation": 1,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "FogMode": "Enabled",
                   "FogStrength": 1,
@@ -14246,53 +14333,10 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 100,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "27864f93-cedd-4d6d-adeb-fe3985e7a27a",
-              "__version": 2,
-              "Flags": 32768,
-              "Name": "light_environment",
-              "Position": "-201.507996,38.4370117,367",
-              "Rotation": "-0.293607891,0.314855874,0.615561664,0.660109103",
-              "Scale": "1,1,1",
-              "Tags": "light_directional,light",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.DirectionalLight",
-                  "__guid": "96e33de0-f954-4862-b469-c76b8ae0e8e3",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "ContactShadows": true,
-                  "Contribution": "Diffuse, Specular, Transmissive",
-                  "FogMode": "Enabled",
-                  "FogStrength": 1,
-                  "LightColor": "0.68627,0.6902,0.81176,1",
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "ShadowBias": 0.0005,
-                  "ShadowCascadeCount": 4,
-                  "ShadowCascadeSplitRatio": 0.9009009,
-                  "ShadowHardness": 0,
-                  "Shadows": true,
-                  "SkyColor": "0,0,0,0",
-                  "Visualizer": {}
                 }
               ],
               "Children": []
@@ -14302,7 +14346,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-1133.66003,339.968994,141",
+              "Position": "-1138,337,159",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14329,7 +14373,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 400,
+                  "Radius": 100,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14342,7 +14386,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-1270.02075,306.208984,109.576797",
+              "Position": "-1270,336,104",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14358,7 +14402,7 @@
                   "__guid": "e0571358-82ee-497b-96c6-709436dd2a4a",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 2,
+                  "Attenuation": 1,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "FogMode": "Enabled",
                   "FogStrength": 1,
@@ -14369,7 +14413,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 200,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14382,7 +14426,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-1270.02075,306.208984,118.713982",
+              "Position": "-1270,336,96",
               "Rotation": "0,0.707106769,0,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -14412,7 +14456,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 130,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14441,7 +14485,7 @@
                   "__guid": "93977ca8-9aec-4dfe-bbb4-72c9141184ad",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 2,
+                  "Attenuation": 1,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "FogMode": "Enabled",
                   "FogStrength": 1,
@@ -14465,7 +14509,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-1189.5647,875.674011,201.164902",
+              "Position": "-1207,875.674011,183",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14481,7 +14525,7 @@
                   "__guid": "2e74084e-6094-471b-8ff9-a6362b6ecf32",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 2,
+                  "Attenuation": 1,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "FogMode": "Enabled",
                   "FogStrength": 1,
@@ -14492,7 +14536,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 100,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14505,7 +14549,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-1315,956.696167,239.531708",
+              "Position": "-1315,984.737976,232",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14521,7 +14565,7 @@
                   "__guid": "e4147366-6d60-4c2e-b03a-2724445625fb",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 2,
+                  "Attenuation": 1,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "FogMode": "Enabled",
                   "FogStrength": 1,
@@ -14532,7 +14576,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 180,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": false
@@ -14545,7 +14589,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-1315,956.696167,254.902603",
+              "Position": "-1315,984.737976,224",
               "Rotation": "0,0.707106769,0,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -14575,7 +14619,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 130,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14588,7 +14632,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-1272,306.914673,224.724564",
+              "Position": "-1272,334.738037,232",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14615,7 +14659,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 200,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": false
@@ -14628,7 +14672,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-1272,306.914673,236.241211",
+              "Position": "-1272,334.738037,224",
               "Rotation": "0,0.707106769,0,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -14658,7 +14702,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 130,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14671,7 +14715,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-1355.93005,545.873291,74",
+              "Position": "-1355.93005,541.994995,74",
               "Rotation": "-0.0788732395,0.125006542,0.527753174,0.836438298",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -14687,7 +14731,7 @@
                   "__guid": "90818892-59a2-461e-85fa-09ff560483ae",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 0.5,
+                  "Attenuation": 1,
                   "ConeInner": 15,
                   "ConeOuter": 45,
                   "Contribution": "Diffuse, Specular, Transmissive",
@@ -14701,7 +14745,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 450,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14714,7 +14758,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-1371.23315,556.786011,74",
+              "Position": "-1377.06995,556.786011,74",
               "Rotation": "-0.0710946545,0.129588455,0.475705504,0.867096663",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -14730,7 +14774,7 @@
                   "__guid": "fa07fb7e-87d4-4afc-a2d7-c88e2eeeaad6",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 0.5,
+                  "Attenuation": 1,
                   "ConeInner": 15,
                   "ConeOuter": 45,
                   "Contribution": "Diffuse, Specular, Transmissive",
@@ -14744,7 +14788,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 450,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14827,7 +14871,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 150,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14840,7 +14884,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-511.723053,498.209229,100.23526",
+              "Position": "-512.153625,498.209229,129.346252",
               "Rotation": "0,0,0.707106769,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14856,7 +14900,7 @@
                   "__guid": "cb04b0df-72db-4709-b3fd-f353e9369927",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 2.602,
+                  "Attenuation": 1,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "FogMode": "Enabled",
                   "FogStrength": 1,
@@ -14867,7 +14911,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 100,
+                  "Radius": 200,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14880,7 +14924,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-510.872986,498.735077,130.765289",
+              "Position": "-512.153625,499.044678,128.482635",
               "Rotation": "-0.49999997,0.49999997,0.49999997,0.49999997",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -14910,7 +14954,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 150,
+                  "Radius": 100,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -14923,7 +14967,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light",
-              "Position": "-704,-32,108.492538",
+              "Position": "-704,-32,113",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "light_point,light",
@@ -14950,10 +14994,10 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 150,
+                  "Radius": 400,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
-                  "Shadows": true
+                  "Shadows": false
                 }
               ],
               "Children": []
@@ -14963,7 +15007,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-704,-32,115.676346",
+              "Position": "-704,-32,108",
               "Rotation": "0,0.707106769,0,0.707106769",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -14979,9 +15023,9 @@
                   "__guid": "dbc65e35-80ff-4ea8-a8e4-705fc4e1064b",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 1,
-                  "ConeInner": 11,
-                  "ConeOuter": 60,
+                  "Attenuation": 0,
+                  "ConeInner": 15,
+                  "ConeOuter": 45,
                   "Contribution": "Diffuse, Specular, Transmissive",
                   "Cookie": null,
                   "FogMode": "Enabled",
@@ -14993,7 +15037,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 250,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -15006,7 +15050,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-1109.25623,301.265472,74",
+              "Position": "-1104.01001,297,74",
               "Rotation": "-0.0565642118,0.136558071,0.378480017,0.913731515",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -15022,7 +15066,7 @@
                   "__guid": "21291f88-cf60-41b9-a823-3d9b45812487",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 0.5,
+                  "Attenuation": 0,
                   "ConeInner": 15,
                   "ConeOuter": 45,
                   "Contribution": "Diffuse, Specular, Transmissive",
@@ -15036,7 +15080,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 400,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -15049,7 +15093,7 @@
               "__version": 2,
               "Flags": 32768,
               "Name": "light_spot",
-              "Position": "-1118.59534,311.128906,74",
+              "Position": "-1119,318,74",
               "Rotation": "-0.048122026,0.139756516,0.321992069,0.935132861",
               "Scale": "1,1,1",
               "Tags": "light_spot,light",
@@ -15065,7 +15109,7 @@
                   "__guid": "e4a98398-c57a-4f74-8638-9438240795bc",
                   "__enabled": true,
                   "Flags": 0,
-                  "Attenuation": 0.5,
+                  "Attenuation": 0,
                   "ConeInner": 15,
                   "ConeOuter": 45,
                   "Contribution": "Diffuse, Specular, Transmissive",
@@ -15079,7 +15123,7 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "Radius": 400,
+                  "Radius": 500,
                   "ShadowBias": 0.0005,
                   "ShadowHardness": 0,
                   "Shadows": true
@@ -15115,7 +15159,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -15128,10 +15172,10 @@
                   "__enabled": true,
                   "Flags": 0,
                   "__version": 1,
-                  "BakedTexture": "scenes/zombievillage_scene_data/envmap/bake_2bb963f5-5b81-4e21-a4eb-5a4bb7a069d4.vtex",
+                  "BakedTexture": null,
                   "Bounds": {
-                    "Mins": "-358.992065,-485.062286,-48",
-                    "Maxs": "549.4599,98.5837784,263.419312"
+                    "Mins": "-160,-152,-48",
+                    "Maxs": "152,88,80"
                   },
                   "DelayBetweenUpdates": 0.1,
                   "Feathering": 0.02,
@@ -15167,7 +15211,7 @@
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -15215,11 +15259,11 @@
               "__version": 2,
               "Flags": 0,
               "Name": "Envmap Probe",
-              "Position": "-898.480591,319.364716,53.7531967",
+              "Position": "-954,515,53.7531967",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -15232,16 +15276,16 @@
                   "__enabled": true,
                   "Flags": 0,
                   "__version": 1,
-                  "BakedTexture": "scenes/zombievillage_scene_data/envmap/bake_11c04af7-3960-4006-a5e0-453d0d942b62.vtex",
+                  "BakedTexture": null,
                   "Bounds": {
-                    "Mins": "-1000,-1000,-1000",
-                    "Maxs": "1000,1000,1000"
+                    "Mins": "-1000,-1303,-65",
+                    "Maxs": "1192,1000,960"
                   },
                   "DelayBetweenUpdates": 0.1,
                   "Feathering": 0.02,
                   "FrameInterval": 5,
                   "MaxDistance": 512,
-                  "Mode": "Baked",
+                  "Mode": "Realtime",
                   "MultiBounce": false,
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
@@ -15253,6 +15297,58 @@
                   "Projection": "Box",
                   "RenderExcludeTags": "zgas",
                   "Resolution": "Large",
+                  "Texture": "textures/cubemaps/default2.vtex",
+                  "TintColor": "1,1,1,1",
+                  "UpdateStrategy": "OnEnabled",
+                  "ZFar": 4096,
+                  "ZNear": 16
+                }
+              ],
+              "Children": []
+            },
+            {
+              "__guid": "42ce22da-1924-4c53-a6a3-bfee1cdb7758",
+              "__version": 2,
+              "Flags": 0,
+              "Name": "Envmap Probe",
+              "Position": "-1147,-392,193",
+              "Rotation": "0,0,0,1",
+              "Scale": "1,1,1",
+              "Tags": "",
+              "Enabled": true,
+              "NetworkMode": 2,
+              "NetworkFlags": 0,
+              "NetworkOrphaned": 0,
+              "NetworkTransmit": true,
+              "OwnerTransfer": 1,
+              "Components": [
+                {
+                  "__type": "Sandbox.EnvmapProbe",
+                  "__guid": "542ef49d-98b7-4f0d-8dd0-d6f1be167321",
+                  "__enabled": true,
+                  "Flags": 0,
+                  "__version": 1,
+                  "BakedTexture": null,
+                  "Bounds": {
+                    "Mins": "-254,-187,-58",
+                    "Maxs": "315,138,75"
+                  },
+                  "DelayBetweenUpdates": 0.1,
+                  "Feathering": 0.02,
+                  "FrameInterval": 5,
+                  "MaxDistance": 512,
+                  "Mode": "Realtime",
+                  "MultiBounce": false,
+                  "OnComponentDestroy": null,
+                  "OnComponentDisabled": null,
+                  "OnComponentEnabled": null,
+                  "OnComponentFixedUpdate": null,
+                  "OnComponentStart": null,
+                  "OnComponentUpdate": null,
+                  "Priority": 0,
+                  "Projection": "Box",
+                  "RenderExcludeTags": "",
+                  "Resolution": "Small",
                   "Texture": "textures/cubemaps/default2.vtex",
                   "TintColor": "1,1,1,1",
                   "UpdateStrategy": "OnEnabled",
@@ -15302,12 +15398,12 @@
                   "__guid": "539930af-c108-4580-a246-d33a92d0111f",
                   "__enabled": true,
                   "Flags": 0,
-                  "Blur": 1,
-                  "EndDistance": 2000,
-                  "FalloffExponent": 2.6399994,
+                  "Blur": 0.8,
+                  "EndDistance": 1500,
+                  "FalloffExponent": 2,
                   "HeightExponent": 2,
                   "HeightStart": 2000,
-                  "HeightWidth": 0,
+                  "HeightWidth": 1,
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
                   "OnComponentEnabled": null,
@@ -15320,44 +15416,6 @@
                 }
               ],
               "Children": []
-            },
-            {
-              "__guid": "fd32c44b-341e-4b93-b1eb-bb219ef57a20",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Volumetric Fog",
-              "Position": "-559.999573,300.736603,69.7028809",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.VolumetricFogVolume",
-                  "__guid": "a00e09b6-d1f7-4e68-a9c6-b48808c614f1",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "Bounds": {
-                    "Mins": "-1145.57996,-896,-256",
-                    "Maxs": "1145.57996,896,256"
-                  },
-                  "Color": "1,1,1,1",
-                  "FalloffExponent": 0.8695652,
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "Strength": 0.084033616
-                }
-              ],
-              "Children": []
             }
           ]
         },
@@ -15366,7 +15424,7 @@
           "__version": 2,
           "Flags": 0,
           "Name": "DDGI",
-          "Position": "-781.612427,194.710236,421.671631",
+          "Position": "0,0,0",
           "Rotation": "0,0,0,1",
           "Scale": "1,1,1",
           "Tags": "",
@@ -15379,15 +15437,15 @@
           "Components": [],
           "Children": [
             {
-              "__guid": "c420457c-ba8e-4d67-b7b1-174c8bc8d77f",
+              "__guid": "8d3863c9-4ca1-427f-9141-9369e0fd3173",
               "__version": 2,
               "Flags": 0,
               "Name": "Indirect Light Volume",
-              "Position": "267.542603,317.281158,-249.972366",
+              "Position": "-1008,408,71",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
-              "Enabled": true,
+              "Enabled": false,
               "NetworkMode": 2,
               "NetworkFlags": 0,
               "NetworkOrphaned": 0,
@@ -15396,17 +15454,17 @@
               "Components": [
                 {
                   "__type": "Sandbox.IndirectLightVolume",
-                  "__guid": "567cf48f-4d77-447e-aae3-27dc9876928f",
+                  "__guid": "52847070-58cb-41c5-9b92-0031c2ec22a4",
                   "__enabled": true,
                   "Flags": 0,
                   "Bounds": {
-                    "Mins": "-1027.71973,-1295.75049,-256",
-                    "Maxs": "600,799.446289,945.919678"
+                    "Mins": "-1306,-1667,-99",
+                    "Maxs": "1929,1642,889"
                   },
                   "Contrast": 1,
-                  "DistanceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_distance_567cf48f-4d77-447e-aae3-27dc9876928f.vtex",
+                  "DistanceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_distance_52847070-58cb-41c5-9b92-0031c2ec22a4.vtex",
                   "InsideGeometry": "Relocate",
-                  "IrradianceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_irradiance_567cf48f-4d77-447e-aae3-27dc9876928f.vtex",
+                  "IrradianceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_irradiance_52847070-58cb-41c5-9b92-0031c2ec22a4.vtex",
                   "NormalBias": 5,
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
@@ -15414,19 +15472,19 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "ProbeDensity": 5,
-                  "RelocationTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_relocation_567cf48f-4d77-447e-aae3-27dc9876928f.vtex",
-                  "RenderExcludeTags": ""
+                  "ProbeDensity": 4,
+                  "RelocationTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_relocation_52847070-58cb-41c5-9b92-0031c2ec22a4.vtex",
+                  "RenderExcludeTags": "zgas"
                 }
               ],
               "Children": []
             },
             {
-              "__guid": "85974f2b-912d-40cd-9528-58113af1c114",
+              "__guid": "11b818e6-8ea6-4731-87d6-e5584d2a12a1",
               "__version": 2,
               "Flags": 0,
               "Name": "Indirect Light Volume",
-              "Position": "-421.054565,460.253815,-421.655823",
+              "Position": "-1146,-411,194",
               "Rotation": "0,0,0,1",
               "Scale": "1,1,1",
               "Tags": "",
@@ -15439,17 +15497,17 @@
               "Components": [
                 {
                   "__type": "Sandbox.IndirectLightVolume",
-                  "__guid": "cc23c4de-2363-4e5b-bd2a-788e63875c23",
+                  "__guid": "87bbbad9-ac7d-4073-a0cf-2fdb5d891a48",
                   "__enabled": true,
                   "Flags": 0,
                   "Bounds": {
-                    "Mins": "-284.348785,-333.559235,-34.784729",
-                    "Maxs": "1494.01086,512,637.920227"
+                    "Mins": "-252,-156,-192",
+                    "Maxs": "299,146,69"
                   },
                   "Contrast": 1,
-                  "DistanceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_distance_cc23c4de-2363-4e5b-bd2a-788e63875c23.vtex",
-                  "InsideGeometry": "Relocate",
-                  "IrradianceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_irradiance_cc23c4de-2363-4e5b-bd2a-788e63875c23.vtex",
+                  "DistanceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_distance_87bbbad9-ac7d-4073-a0cf-2fdb5d891a48.vtex",
+                  "InsideGeometry": "Deactivate",
+                  "IrradianceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_irradiance_87bbbad9-ac7d-4073-a0cf-2fdb5d891a48.vtex",
                   "NormalBias": 5,
                   "OnComponentDestroy": null,
                   "OnComponentDisabled": null,
@@ -15457,51 +15515,8 @@
                   "OnComponentFixedUpdate": null,
                   "OnComponentStart": null,
                   "OnComponentUpdate": null,
-                  "ProbeDensity": 8,
-                  "RelocationTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_relocation_cc23c4de-2363-4e5b-bd2a-788e63875c23.vtex",
-                  "RenderExcludeTags": ""
-                }
-              ],
-              "Children": []
-            },
-            {
-              "__guid": "0d3e876b-2062-4eb5-8647-62576bf45b85",
-              "__version": 2,
-              "Flags": 0,
-              "Name": "Indirect Light Volume",
-              "Position": "-428.905151,-625.108521,-421.674377",
-              "Rotation": "0,0,0,1",
-              "Scale": "1,1,1",
-              "Tags": "",
-              "Enabled": true,
-              "NetworkMode": 2,
-              "NetworkFlags": 0,
-              "NetworkOrphaned": 0,
-              "NetworkTransmit": true,
-              "OwnerTransfer": 1,
-              "Components": [
-                {
-                  "__type": "Sandbox.IndirectLightVolume",
-                  "__guid": "8108d333-5482-40c5-94d7-430f0390dcf1",
-                  "__enabled": true,
-                  "Flags": 0,
-                  "Bounds": {
-                    "Mins": "-316.714508,-298.512024,-41.4152985",
-                    "Maxs": "1518.68652,832.894653,558.183167"
-                  },
-                  "Contrast": 1,
-                  "DistanceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_distance_8108d333-5482-40c5-94d7-430f0390dcf1.vtex",
-                  "InsideGeometry": "Relocate",
-                  "IrradianceTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_irradiance_8108d333-5482-40c5-94d7-430f0390dcf1.vtex",
-                  "NormalBias": 5,
-                  "OnComponentDestroy": null,
-                  "OnComponentDisabled": null,
-                  "OnComponentEnabled": null,
-                  "OnComponentFixedUpdate": null,
-                  "OnComponentStart": null,
-                  "OnComponentUpdate": null,
-                  "ProbeDensity": 8,
-                  "RelocationTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_relocation_8108d333-5482-40c5-94d7-430f0390dcf1.vtex",
+                  "ProbeDensity": 20,
+                  "RelocationTexture": "scenes/zombievillage_scene_data/ddgi/indirect light volume_relocation_87bbbad9-ac7d-4073-a0cf-2fdb5d891a48.vtex",
                   "RenderExcludeTags": ""
                 }
               ],
@@ -15568,7 +15583,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "5994e390-e1f6-4c2d-b4aa-ab40667b467f",
+              "__guid": "d981424e-9c29-49d9-a19f-192c63c2cd04",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -15595,7 +15610,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "c2847d38-4d7c-4a6c-bd19-b7c0e5355629",
+              "__guid": "4ed68a2a-241f-4f8f-894c-44bccbe1a464",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -15620,7 +15635,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "b2e3b08f-1593-4357-8657-6ff5f4f5dc85",
+              "__guid": "72d685a6-3768-4186-9a89-a109fd1d7c83",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -15696,7 +15711,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "dc3cb808-a5fe-49c4-9343-92ba8753ecb9",
+              "__guid": "2a1f3b62-f930-496f-bdb6-61d046d661ec",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -15723,7 +15738,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "b3a17eb8-8408-45dd-b295-a7eff03db580",
+              "__guid": "94dd783b-4fd8-4758-ad10-4eb57c523374",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -15748,7 +15763,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "7cd9e319-65ca-46e8-8662-d1d4e68c2013",
+              "__guid": "4bf6ad6d-1135-4692-8f7a-45c212d3686d",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -15824,7 +15839,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "2020d9a8-6da2-4245-8690-b1c2edc1ea06",
+              "__guid": "89e32615-d036-4872-b05e-410c949f2104",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -15851,7 +15866,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "a5b6ac5d-3f3b-4706-a147-7912fefa5f77",
+              "__guid": "95a0b491-2e2f-402a-a021-5b6bf9206e1f",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -15876,7 +15891,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "b959b8f8-277a-4778-9421-5bf9447ef8e3",
+              "__guid": "3689a7ad-9225-4c46-bcbd-b2255e1848f6",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -15952,7 +15967,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "05581f23-ba96-4ee5-baa0-ec42694ee0ad",
+              "__guid": "46e0d5bf-fc6a-432f-9436-89594214e411",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -15979,7 +15994,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "6cbdc8a1-4248-491a-ab07-829f2ce65d2b",
+              "__guid": "592c1923-6250-4c06-bf5c-f1341f97f336",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -16004,7 +16019,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "cfd265c2-2194-4f7d-afaa-1f3d76dc5094",
+              "__guid": "3c88383e-2d2d-426a-866a-4e496c94b739",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -16080,7 +16095,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "8750eb0d-2809-4de5-89e9-f9b8a879be4e",
+              "__guid": "f1c750b3-b2ff-4fe7-bd4e-dec58d47c138",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -16107,7 +16122,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "c405bfdd-d9dc-4466-af6d-36ccd54e9ebe",
+              "__guid": "49e30056-e6ef-4791-9162-9e295f06c1aa",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -16132,7 +16147,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "a5b403b6-c141-4bc5-a5c5-84798252777d",
+              "__guid": "e000d239-caf4-4d96-bf76-7c53e9d009ea",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -16208,7 +16223,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "4c8d47d2-f488-4f5c-9fe0-484adb6f03d0",
+              "__guid": "283756be-95a9-40d0-94c4-b6cd3f5f121e",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -16235,7 +16250,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "7d89713b-791d-47df-9fdb-89d498c220e4",
+              "__guid": "9abf4d71-115a-4136-b42d-c088cde9213a",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -16260,7 +16275,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "f6fab7dc-bb75-4099-919f-ec88fe56afee",
+              "__guid": "ac05d6a6-0b87-4220-86d2-e77bb8d290b0",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -16336,7 +16351,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "d71cc2a3-0554-4766-b11d-85b3d76d3545",
+              "__guid": "93f9a7bf-600a-4449-bd4f-f6e945d3dcf0",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -16363,7 +16378,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "1cbfea67-25d5-45aa-8e62-f79d0a5d5022",
+              "__guid": "40c0e7b8-e44d-4438-8e29-7725ecc2f95e",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -16388,7 +16403,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "618df145-1dfa-4599-8f23-50a410ad1a55",
+              "__guid": "bd2a8a22-da0d-42d3-a5bb-b64dfaf3f6a1",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -16464,7 +16479,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "81463688-2887-40d2-b274-697f5a1db938",
+              "__guid": "0a0c8d7c-53ab-4d15-9f04-0ce496286221",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -16491,7 +16506,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "47c46cae-907d-475a-937f-ef74dfcb0e9b",
+              "__guid": "4eaea579-274b-48a5-9a91-e7a96ab95e5f",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -16516,7 +16531,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "d64b4a46-bc36-466d-b0ee-3fb0a04891d2",
+              "__guid": "e0b9a761-3100-4cef-b60c-34cff02dee0e",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -16592,7 +16607,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "6aa9d4ad-72d0-45ff-9f36-a692058d6506",
+              "__guid": "26978acb-7502-4524-bfad-f290fd877954",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -16619,7 +16634,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "c6405708-3a54-406f-8cda-0b07b35c39a1",
+              "__guid": "64f9c09e-42ad-4697-8e07-19702267babb",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -16644,7 +16659,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "387dc02a-2794-440e-9fa2-4098aba162ff",
+              "__guid": "801528c6-ec25-45c8-89c4-fd773466a7e1",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -16720,7 +16735,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "746d5652-1a60-4a8a-8054-ed522b495649",
+              "__guid": "4ffbfb21-2045-4bf1-9b15-200455f4e2e2",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -16747,7 +16762,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "2e11eee8-6af7-4c02-b3dc-6f9cf86a8f40",
+              "__guid": "d114b0f0-93af-4ba1-945f-396df8f66885",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -16772,7 +16787,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "7296a92c-6238-4de2-9aeb-33fdf7406d23",
+              "__guid": "e8562a21-eb9e-4d19-8961-c1475929d596",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -16848,7 +16863,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "797adba5-9ccd-4061-b19f-c1a102aa00dc",
+              "__guid": "11c6fb61-3133-45bb-9a6c-8c19762ad136",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -16875,7 +16890,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "dc084dfd-17e7-4b01-9838-4750d84ebe17",
+              "__guid": "f496255c-eead-47aa-8371-5ba78642ed6a",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -16900,7 +16915,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "52cb572e-c880-4758-8501-63d1945a398a",
+              "__guid": "84a7fee8-c640-4d9d-8796-0cb4d23074be",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -16976,7 +16991,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "05ed1c0e-3fbd-4ad4-ad71-6ec2cabf1968",
+              "__guid": "de98bbe7-b581-4ddb-b65f-edfb35ab5d8b",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -17003,7 +17018,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "046833ba-19d2-460a-970e-d2e40fc39087",
+              "__guid": "1a60e4d4-8d0d-4bb0-9720-3da2af0162f8",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -17028,7 +17043,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "17422a0a-36a1-4e03-9729-2c710acda4ed",
+              "__guid": "a7826330-5195-4f8f-9b12-33cf88e8dd79",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -17104,7 +17119,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "2573364a-30da-4282-b996-a456e3d7d89c",
+              "__guid": "60c754cf-0b2d-424c-b9cf-0ebb9bdfa9d9",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -17131,7 +17146,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "3d65c53a-d741-4bc2-a049-0f20bf6ba0a0",
+              "__guid": "52559702-8a7f-4018-b9d4-868dd12c92a7",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -17156,7 +17171,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "6bd69909-d6f1-47ec-9b3e-7dfaebbd1d53",
+              "__guid": "3133ac6e-ed25-409b-87e9-12f35d65d07e",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -17232,7 +17247,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "eb53bba6-3ad9-46d6-9a1d-3220c47901ac",
+              "__guid": "83dcec82-be15-41c6-b136-41672cbac746",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -17259,7 +17274,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "2c1d78f9-551a-4674-97ca-39cf1316219e",
+              "__guid": "450364db-0aee-4111-be8c-937bc65c72c3",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -17284,7 +17299,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "ed66c8a5-d2ef-48ba-af40-4a9378615822",
+              "__guid": "7e2cc2bc-9296-4127-8eaf-ac6e7032462a",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -17360,7 +17375,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "71285662-3563-4da5-badc-1553c3a6ee45",
+              "__guid": "2e03747a-3bd5-49bd-9809-c4a47e9b63f7",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -17387,7 +17402,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "5918aacb-d968-496c-b7bc-3a849ea95ed0",
+              "__guid": "9e376e76-e415-477b-9fd5-55d20fe2b48f",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -17412,7 +17427,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "da575e90-2b46-4933-95fd-153313644f26",
+              "__guid": "205713c4-e411-4733-b2e0-57278b226f59",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -17488,7 +17503,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "3784ef0b-fb30-41c3-aae3-bec39a964a93",
+              "__guid": "4d4750bd-34e6-46d2-8172-c1de74ad4398",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -17515,7 +17530,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "e86defb5-f792-4a33-8103-784b9be73b0f",
+              "__guid": "5dc48a49-565a-421e-91ba-24913371609b",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -17540,7 +17555,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "c053e59f-6021-4308-bf3b-34258520248e",
+              "__guid": "cae8a4f0-3733-43b0-a986-4868fac32d0f",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -17616,7 +17631,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "1f00d83f-caa1-46cf-85e9-ca60f8ae9389",
+              "__guid": "466ff45e-380d-4b73-8e11-a8214fe0058c",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -17643,7 +17658,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "1004ff8f-aa35-4892-8ec0-52b52c09b4c3",
+              "__guid": "6e9a3291-ad24-4506-849b-11aa54aab954",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -17668,7 +17683,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "c94e2712-087b-4ee3-acf1-8c1e463fc2d8",
+              "__guid": "3de1277f-82e8-4a47-ab54-c0e9568841d1",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -17744,7 +17759,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "81da98ad-4c49-4379-97bb-eda8dab39f8c",
+              "__guid": "cc6ccbfd-5f6e-48d3-9d74-d48a9187fd43",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -17771,7 +17786,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "40f9adff-fa5f-496b-84f0-050535eac6c8",
+              "__guid": "9be69d64-5613-4c82-8623-75d9698729fc",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -17796,7 +17811,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "1e388007-a6fd-480b-89b9-5eabe1f1aef4",
+              "__guid": "8d0350f6-fee2-48d8-85da-aaf1b5053308",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -17872,7 +17887,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "a488f926-2460-4a9c-a10e-1243fe242931",
+              "__guid": "8c95178f-38ed-4ae0-b67a-f6ccf4d53d15",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -17899,7 +17914,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "540a0404-85b9-4304-ba3d-4f7aec94d02d",
+              "__guid": "896b5b49-4407-44b5-9e5c-597c63a3292b",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -17924,7 +17939,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "54913ee4-acf3-4ecf-b6a4-057c2cf825f2",
+              "__guid": "422761ce-9f69-4e52-9516-b2a374c92cfd",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -18000,7 +18015,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "bd34a26b-ba34-45b7-9bc1-afc98eb5d03c",
+              "__guid": "912d1852-d365-4992-9bc0-f61af47b39d6",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -18027,7 +18042,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "63c49099-4aba-4986-8d1b-b648ecf9264c",
+              "__guid": "816d5fa1-95e2-4793-81ba-cf7cfb5e2b16",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -18052,7 +18067,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "012cff8a-04b2-464b-9c36-0a7e7375bb76",
+              "__guid": "cd32560f-6419-4e10-9993-a9f2c5bf6653",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -18128,7 +18143,7 @@
             },
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "3f2004ac-e301-4b3c-9cdd-70e9e95e2e12",
+              "__guid": "b2ecdabb-65e1-4249-8365-60a1cff817f9",
               "__enabled": true,
               "Flags": 0,
               "AnimationGraph": null,
@@ -18173,7 +18188,7 @@
             },
             {
               "__type": "Sandbox.ModelPhysics",
-              "__guid": "e6ba80de-357a-470a-afc1-f0c6535a94e9",
+              "__guid": "86faefb0-1e81-441b-9953-3a89043a8409",
               "__enabled": true,
               "Flags": 0,
               "Bodies": [],
@@ -18198,7 +18213,7 @@
               "PhysicsWereCreated": false,
               "Renderer": {
                 "_type": "component",
-                "component_id": "3f2004ac-e301-4b3c-9cdd-70e9e95e2e12",
+                "component_id": "b2ecdabb-65e1-4249-8365-60a1cff817f9",
                 "go": "1b3f8bd7-a177-4eed-8e8c-5c061d8b83e2",
                 "component_type": "SkinnedModelRenderer"
               },
@@ -18248,7 +18263,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "4663803e-8c1a-4539-a32c-98d4ed9831b8",
+              "__guid": "10b9f038-9129-41a4-b3f0-a16a2c60b352",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -18275,7 +18290,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "282f8195-0135-4218-bee7-b0568738966b",
+              "__guid": "0bd1e5d4-b951-45fc-801c-46ccae58672c",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -18300,7 +18315,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "2c9f091e-6059-459f-a0ed-3f78a0659625",
+              "__guid": "79f7cb86-5baf-43aa-a0f2-ed761907d469",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -18376,7 +18391,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "48d2b37b-a999-4381-a78f-beeaffd23783",
+              "__guid": "0e196abd-fc41-4f15-b59d-0f1a84db0241",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -18403,7 +18418,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "6ed8dce2-fc04-4053-bf18-6076953b5a37",
+              "__guid": "5f237b66-5f28-432b-9301-d909cbbd0159",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -18428,7 +18443,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "6de5c4cb-68a9-41a6-964b-75a942bb99dd",
+              "__guid": "5ba23ec3-fd62-4d15-964c-e9449669bd81",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -18504,7 +18519,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "80fe6466-5935-43a5-b14c-60fed6df73ed",
+              "__guid": "b49ff8f1-11de-48fa-a4ff-7c2905ad81b5",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -18531,7 +18546,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "b9ee1472-7d78-4d8e-8c13-3afa9dc73561",
+              "__guid": "0b254e97-df34-4114-80df-a976b2d18c06",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -18556,7 +18571,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "0cc5d8d0-5406-4c25-8286-ea5986454fae",
+              "__guid": "7a1d1dae-a38d-4a94-b041-8f74e203e835",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -18632,7 +18647,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "6eedb425-98fc-4df0-9018-e210840f748d",
+              "__guid": "8154c159-18d7-4daf-a07f-c2552e0a13cc",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -18659,7 +18674,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "c18b1323-b9f1-438f-96bf-bab6890cc461",
+              "__guid": "776ab1bf-341d-409d-982e-a1fad6c94c80",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -18684,7 +18699,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "8d85a1d8-ca07-452d-8032-7192f746f6bb",
+              "__guid": "4dacd55b-6d62-4d88-a237-667ede79bfea",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -18760,7 +18775,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "3559e799-29cf-4dd8-8204-937aa78983fb",
+              "__guid": "16bd9c7f-2355-442d-8e9d-f2d3e2a8fb58",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -18787,7 +18802,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "9fe92d94-75e8-4c2c-abec-8958cedd0ca9",
+              "__guid": "be83fed5-e116-4c5d-bb88-2b3e4337120b",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -18812,7 +18827,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "41e0d20d-5dcf-455a-82c5-4955a9bcefea",
+              "__guid": "02d72c38-f2c0-47fe-99b3-5ef8332c59d4",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -18888,7 +18903,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "da74d01c-9439-469f-8e7d-1b8cb40814d4",
+              "__guid": "d0cedc21-8b7e-4365-a856-cfafb178db01",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -18915,7 +18930,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "9f5ebfca-4901-4e68-87fc-25a060275566",
+              "__guid": "0341c388-c7ba-4d00-a9d3-0e852a10f3c7",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -18940,7 +18955,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "f5ba62df-6b2b-43ac-a447-b8b93d7772ad",
+              "__guid": "b115c4ae-b829-4673-92fe-bae0da0dea6f",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -19016,7 +19031,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "49e3dd40-e3dc-4522-a2a0-5b88a6aaf45b",
+              "__guid": "18b3244a-9b18-4c9f-8dd7-4ad81a17613a",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -19043,7 +19058,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "c00bbc2d-c59b-4cc4-8365-a6084f473754",
+              "__guid": "c2086b8c-9ba7-4508-ba9c-55e582c15e64",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -19068,7 +19083,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "52baa49e-0f19-4e52-a708-8451f9436118",
+              "__guid": "1f5e1fc9-1333-4eb0-a9c1-9e24e34c70ef",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -19144,7 +19159,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "33b1dcec-0480-4412-a7cf-bdd75ccf9475",
+              "__guid": "92133593-a484-4103-ac0e-39a7383512f5",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -19171,7 +19186,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "e3603778-bf24-4d37-952f-1b308089bd6e",
+              "__guid": "7a459331-6689-478b-bcac-9f308f37615d",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -19196,7 +19211,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "b169e327-1541-4f0a-9ec1-fcbb9777efcb",
+              "__guid": "9f3ab162-623f-4004-aee9-642cdbf4aff9",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -19272,7 +19287,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "2a094cb1-7922-4e43-ac79-b20bf2f9be6b",
+              "__guid": "cebe59d3-2b07-41e8-a7d7-90fbfe712f08",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -19299,7 +19314,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "bfb4dc4f-1a30-4b55-80cf-cd4bbf93af1d",
+              "__guid": "e440c5fe-92de-4232-9d1f-9d3781902f9e",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -19324,7 +19339,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "64a22fd2-6aa2-4231-8142-15c047e1cbef",
+              "__guid": "279ee7a7-a797-4c3d-82a4-a58a9f73a33d",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -19400,7 +19415,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "bb7c2b68-8925-41c2-978a-31094ea2e62f",
+              "__guid": "305be0af-648a-419e-b94f-6bc1988cbc1b",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -19427,7 +19442,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "f5b85289-d6b1-417d-9a20-e27bc983c03e",
+              "__guid": "aa314a51-0a52-409f-9566-183dab7595a7",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -19452,7 +19467,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "32f1ce96-575f-4e82-a3aa-54e9a153b6df",
+              "__guid": "051107f9-7d6b-46dc-9094-fb19ce509528",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -19528,7 +19543,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "0b3af9b6-5b34-4e04-bea8-a6f52456ef90",
+              "__guid": "6be4d4cb-46d7-4a80-a907-16a3400b157e",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -19555,7 +19570,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "792779bf-0fe9-4732-b0dc-67f76695d771",
+              "__guid": "c23f088d-926b-4305-b2b9-9eb066c300a0",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -19580,7 +19595,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "d80b14e4-7238-4702-b5da-3fdd4c9d296c",
+              "__guid": "99355707-a21d-49fc-883f-0e4a8e582635",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -19656,7 +19671,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "166eefc9-4036-4bc6-bb71-8d6a6defc330",
+              "__guid": "3cb5fdfd-10da-4e03-87e4-921cb04ca80f",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -19683,7 +19698,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "00cefe1c-b635-4aa8-926a-17d01fbf8c84",
+              "__guid": "1877fbb9-14da-4343-914b-ea7bd5c64afc",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -19708,7 +19723,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "37c4ca77-9bd1-4404-93d8-f4ab8d927ffc",
+              "__guid": "d2687939-d251-4dd7-bf05-5343f0aa2ee1",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -19784,7 +19799,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "a871efca-d744-4c4b-a532-80a29918d108",
+              "__guid": "82197ed6-9442-4fd5-a0c7-b7ed74d67b10",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -19811,7 +19826,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "d958b6e5-b20c-48dc-990f-c4aff21c040d",
+              "__guid": "eeef47bf-b753-4ead-b021-2d34e785a017",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -19836,7 +19851,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "ea30b440-d385-4728-a47b-aacf4ddf6541",
+              "__guid": "5a3983a3-ba3e-437f-ac5d-accb4ac52686",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -19912,7 +19927,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "910a05f7-71c2-4b0e-9a93-752142c8809f",
+              "__guid": "3dd51337-4af4-40b9-8f52-437d77f0e2ba",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -19939,7 +19954,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "d378e997-8b38-48c5-992d-c9945d3d389c",
+              "__guid": "cddc47f4-58ae-45dc-8750-34f0ffc49ca4",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -19964,7 +19979,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "1d445149-d916-404e-b573-af6e71909644",
+              "__guid": "817a332a-ba53-4b55-852f-48805d3c0de2",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -20040,7 +20055,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "b6c325ec-820a-42bc-8c76-d3d2dc96f22c",
+              "__guid": "2dc3922b-9138-4442-8ddf-1fab7c83296d",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -20067,7 +20082,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "90813ea4-62e0-4a7e-b6b0-e3559cfd7305",
+              "__guid": "2a778ace-7e80-4b08-83e6-77e85a57a92e",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -20092,7 +20107,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "221e5d96-53bf-4e62-9532-e1e8d22412b5",
+              "__guid": "79eef22c-d8bb-4cff-a2f6-eeed2561dac4",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -20168,7 +20183,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "7658b644-7d10-4340-a7c7-fce74e159715",
+              "__guid": "bc9fc296-f72f-4e92-af13-020f6b9e7e8a",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -20195,7 +20210,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "c4d7e8a4-9eaf-4036-beaa-69b58cf6a668",
+              "__guid": "4f87bfa6-ca8f-46be-9ea2-bf817823381f",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -20220,7 +20235,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "bbb65eb5-9221-484a-a918-50d6c02ebf09",
+              "__guid": "725081b6-193c-4b89-b7bc-4b849c8e1c5b",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -20296,7 +20311,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "e5f6f2fd-5154-41a6-9515-9f7365e3321a",
+              "__guid": "79fe58d6-a1aa-4718-8d51-98c0e9af9168",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -20323,7 +20338,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "58600c65-122e-48f5-8d0c-cb7b77c02c3f",
+              "__guid": "1faa7925-c402-4541-8203-bdeb7ad3d8a7",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -20348,7 +20363,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "e2d9ce8c-25e2-44e1-a2a0-5ddfb02ff1d7",
+              "__guid": "e9e7ea99-28cf-46e8-a8d9-4ac12956bdb3",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -20424,7 +20439,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "65917ad2-36b3-4962-b77d-1c683ee6f718",
+              "__guid": "e2eebfe4-ce33-4623-bbc8-51d615fdf073",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -20492,7 +20507,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "30b9f93a-f5ea-4d6d-9983-7fc302127c43",
+              "__guid": "e7b9f94c-fb5b-468c-8c03-ba5f0a7e2872",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -20519,7 +20534,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "cbae7be6-c709-4bf7-985e-16cb186c82f4",
+              "__guid": "9803ee08-2321-464b-9054-eb57b59a1721",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -20544,7 +20559,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "3c4e1ef9-edaf-4146-bf63-d58a79beca5a",
+              "__guid": "cba1cf2c-47c7-42c5-8c1b-6958913d8150",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -20620,7 +20635,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "0195bfe3-7972-46a2-9a5e-588ba45f52c5",
+              "__guid": "572163b0-ee3d-497d-9f9e-24aa9d8dc6fd",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -20647,7 +20662,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "3f7a284d-5245-4041-9008-3de3f9c4c2d7",
+              "__guid": "ff248413-517a-48ba-a68d-ab8c95653d95",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -20672,7 +20687,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "5bb7eccd-d4e8-4ef9-88d7-35cf269a55ca",
+              "__guid": "bbc3dfbd-5f30-4849-956e-2db685aa214f",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -20748,7 +20763,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "642dd8db-0095-4732-9757-7fe4e18020fb",
+              "__guid": "36b95fe4-8742-455d-90f0-ce8bce482b56",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -20775,7 +20790,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "0cc59826-2de8-4758-b154-2a7b97b8f9db",
+              "__guid": "4673fa36-bc21-4a89-a057-d9f81a8de7b5",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -20800,7 +20815,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "3a2b1318-350b-4978-bc0a-880b0136b089",
+              "__guid": "8d8533b2-5f34-46e4-8b1e-262ceed9bf31",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -20876,7 +20891,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "fc493c36-16e3-45d1-a6e2-9f5e78e0215c",
+              "__guid": "5ce92996-57d9-4dce-90d9-b65e1d3236fa",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -20903,7 +20918,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "7c81875b-8811-4e33-897c-d094fc9076f4",
+              "__guid": "74a6e3bc-a6e1-422a-932c-ae05f209d621",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -20928,7 +20943,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "2cc988a4-90d6-493f-843a-bd8de8463e20",
+              "__guid": "2c321160-2139-4cad-a0de-d317d150eba5",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -21004,7 +21019,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "30862416-48b6-4f0a-a38b-2ab56ca93cb5",
+              "__guid": "bc1f5605-f1f5-43b3-ae21-606d879501f1",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -21031,7 +21046,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "a23db76c-e249-4a90-b468-04367e122b6d",
+              "__guid": "8b02f306-3b64-4e58-aacc-c02d622eea61",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -21056,7 +21071,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "3575f5d2-d3a8-4cba-bd37-e2db21f94d51",
+              "__guid": "5aaa0618-9a07-4852-81aa-ab0829f18a47",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -21132,7 +21147,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "def4d7cd-2181-4ebd-a28a-5a0c71591340",
+              "__guid": "df21bd76-cc45-4430-96a9-8b70eeab9df7",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -21159,7 +21174,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "f2b36d35-5501-442c-bb5d-85a12d29cc9a",
+              "__guid": "287ae597-551d-42f5-a1d2-ab73af02ee07",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -21184,7 +21199,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "c68b46e8-cbc7-4ee9-aa3e-3d043e5c9d74",
+              "__guid": "99d49d1c-b042-4776-b2d0-d8f82b1bd6ae",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -21260,7 +21275,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "4efc3c8d-4101-4a39-a911-0fe371989741",
+              "__guid": "3a759076-d455-4c40-af0c-1327409560be",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -21287,7 +21302,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "1b96ec6f-cb7c-4bcb-a04f-afef710c3602",
+              "__guid": "66f51e04-32e1-404f-9fe6-5e61bccf55c7",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -21312,7 +21327,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "9e60508b-f1c8-4f7a-aff2-148d94ae52e3",
+              "__guid": "82a57ca4-c464-43db-898c-952808f536cd",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -21388,7 +21403,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "8be6d377-1dac-40bb-a885-141f27f4cbfb",
+              "__guid": "d274f231-1e7f-48fd-b4e6-159976245920",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -21415,7 +21430,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "c1898e89-c18a-4efd-8eed-9c72b88a7a32",
+              "__guid": "fe3618cb-8cfd-4043-9869-7dee6370b91a",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -21440,7 +21455,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "9c301649-016a-41a5-a0ad-f134192767e9",
+              "__guid": "5eb261eb-8604-4f45-b9d5-ba1856526ff4",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -21516,7 +21531,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "0fdf6cd8-e45a-437b-972a-f3fd53432771",
+              "__guid": "c943e10d-18d5-4ed1-8c6a-6a8c91f226c7",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -21543,7 +21558,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "a532110c-1f20-430f-a78f-e4ebe0074ff1",
+              "__guid": "6eea2a57-ba65-4cbf-9ca8-2208130e94e1",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -21568,7 +21583,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "a5efc7b0-3611-491a-a4a1-7776957631b9",
+              "__guid": "635b172e-c0a4-44b1-b867-cd85e7213c41",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -21644,7 +21659,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "d35db413-ebca-4a67-bdb3-c2dc89eacd06",
+              "__guid": "9e131bb6-0671-4bf9-b081-cc5695542a65",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -21671,7 +21686,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "95c0369c-3df3-4924-b27f-f8281a999097",
+              "__guid": "e10456d8-f1b4-45d9-9f9b-14f96e1e9542",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -21696,7 +21711,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "b4675fc1-48ef-46ed-b596-6b198e56e005",
+              "__guid": "aa3199ab-7943-4b6f-8dd3-799da61a1b32",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -21772,7 +21787,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "4a7551f9-2d80-4f41-9271-fd4e81ee70f6",
+              "__guid": "fa5bd2f7-bf49-4d14-af87-244071d25f35",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -21799,7 +21814,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "417e38f5-fc65-4e63-a099-87ea12b344b8",
+              "__guid": "f6f6e2cd-1f45-4141-9a98-e92fc8bc729f",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -21824,7 +21839,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "63d95148-c079-4dac-8186-c20e9c94aa85",
+              "__guid": "03cdfee0-4134-4281-a491-790ee36d65f8",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -21900,7 +21915,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "3c46f54a-396a-43e3-b439-937232e261eb",
+              "__guid": "0630601e-185f-4996-af25-fe246c8569fa",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -21927,7 +21942,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "406b34a6-aa1f-47b8-bdad-7b8e9b815ec6",
+              "__guid": "12303e4f-5b31-4c0c-9951-aa2a77d6aad7",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -21952,7 +21967,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "8393cb81-d9b8-4043-b829-ee6d2b72a2d2",
+              "__guid": "8ac83505-212c-4b09-a2ad-9405b61d3899",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -22028,7 +22043,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "3fe26bda-c851-407b-8ef8-d10a9eabbe9f",
+              "__guid": "aae4989e-8d3a-4cf6-825b-b3017661e838",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -22055,7 +22070,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "c1bac662-6a3c-4309-b12c-d571b844627e",
+              "__guid": "58816960-c268-491b-ae39-f6f6edaa9c89",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -22080,7 +22095,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "3d4a24b9-2d11-4f51-b2a4-f90dd0825312",
+              "__guid": "1a27bba3-33f1-43ba-b142-4ff7e9535edf",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -22156,7 +22171,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "d5fd408d-26bd-4f43-b1f7-fb52878513e7",
+              "__guid": "506fa042-6726-4ae0-9b08-fbd414f16c17",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -22183,7 +22198,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "7bf197b4-e829-41dc-b082-fa70f3601c2b",
+              "__guid": "4c9ab376-fd4d-4825-b8c4-d2245ca33546",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -22208,7 +22223,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "8a7cd2a7-b8db-406d-a704-def2244639a7",
+              "__guid": "13a01bab-d7ce-416f-a913-cc2f7e13ff96",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -22284,7 +22299,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "e6d7df31-a41b-48ba-a869-316774208288",
+              "__guid": "75f9b8a0-d8f7-4197-9923-c114727b7ee9",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -22311,7 +22326,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "15464543-9cd4-4160-bd3e-fc9eea079920",
+              "__guid": "60ccaa51-615e-4174-a6ae-7338c37d1946",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -22336,7 +22351,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "796f5931-d6fb-458b-b210-816a9beada47",
+              "__guid": "f078ec23-4421-4e5f-a641-ea4bbc453978",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -22412,7 +22427,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "f4f1fb0a-4a4b-428f-95dd-a0e724ec37ad",
+              "__guid": "45e4945b-266b-4459-abe4-c99a18257a3d",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -22439,7 +22454,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "6e602f87-c9d6-4e08-9235-f72c7f3afa87",
+              "__guid": "b3656382-36cd-48d2-88ca-100c9742d09b",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -22464,7 +22479,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "9920acdd-309c-43b9-8692-cea45d2f0428",
+              "__guid": "9463dc46-8a02-4213-b7dd-a924a38b277e",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -22540,7 +22555,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "38b3c795-ec45-4f6e-a542-98d1b75f2d97",
+              "__guid": "2110d72d-57fa-4a1a-b914-d93b939b5edc",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -22567,7 +22582,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "f91bf079-78ac-44d9-9601-eed683d89bc1",
+              "__guid": "def72cec-d826-49f5-ab0c-5dcf29273ce1",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -22592,7 +22607,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "c23b989b-8671-4867-bade-bdd7ea3bea46",
+              "__guid": "2076901e-cad0-471d-a1aa-87a24db82fcc",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -22668,7 +22683,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "5fac23bf-19fe-43a7-8c8e-fe75da2857e1",
+              "__guid": "9df2c956-8c70-4a57-943f-4c11de5f60e9",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -22695,7 +22710,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "2280da12-b616-4db5-8bb6-114777c778e4",
+              "__guid": "58969b0c-937e-4e3d-adae-18bbed1c9dbb",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -22720,7 +22735,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "f23c6760-8a18-4f05-8392-5480b95a2783",
+              "__guid": "fdd271e5-d64a-4389-89e4-3569bcadbc85",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -22796,7 +22811,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "967285f1-4b79-4a3f-927a-e46bf448c4ae",
+              "__guid": "c0f6fe8b-5592-4f7b-bdd5-7dba463da832",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -22823,7 +22838,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "00a595c8-cd3e-499e-93d2-001192a2340c",
+              "__guid": "5fb9f15a-25a9-449f-b12b-fdebf0b02f60",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -22848,7 +22863,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "7833cddd-9ea4-44e4-8c49-600f916968fb",
+              "__guid": "c8b1605d-4018-4c1d-a834-6c70976b2c3e",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -22924,7 +22939,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "e85fcf57-ff7c-471e-97fc-574f3228ff94",
+              "__guid": "9ac8f16e-59c6-460c-b2c8-24a45f53e98e",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -22951,7 +22966,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "52144da8-b1e9-45d8-b627-044192e19eed",
+              "__guid": "88bceab8-f2f0-433d-8e84-063e3cb54030",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -22976,7 +22991,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "c7829b4c-7d5f-48ee-8722-e03a77bdfcba",
+              "__guid": "038a6003-4c82-4145-8a11-425aa181524e",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -23052,7 +23067,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "3810c9f5-de8d-4fae-9963-740bcd973135",
+              "__guid": "309cb1bb-9476-44a7-a5ed-19f9e6bdad48",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -23079,7 +23094,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "9fbf82f6-eb13-4ec8-817a-d74422f9c1e1",
+              "__guid": "315df796-4df8-4742-a76f-90845707ddc1",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -23104,7 +23119,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "9b5768b1-1690-41c2-8c50-79c9beecca3f",
+              "__guid": "49a02957-3e32-43f1-9173-d3187266e79e",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -23180,7 +23195,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "77d1a1ae-7abe-4c51-9641-13353d0dba69",
+              "__guid": "79f60770-223e-420e-8e75-e3f95bb1c43f",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -23207,7 +23222,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "371fe459-c7c5-4fd1-bbdc-9b6012162ede",
+              "__guid": "26ce2d5b-efe3-418a-9283-8ddb525f3332",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -23232,7 +23247,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "49158de5-be86-44fa-a969-6727da6949e2",
+              "__guid": "0fbc1f85-6c7a-437d-bd9b-647785df8b57",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -23308,7 +23323,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "c2e5d9bd-0e8a-4677-8742-e679489e0934",
+              "__guid": "e803355b-3bb5-41b3-a881-358442a29b37",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -23335,7 +23350,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "ab3d1f93-077e-49ee-ab4f-10c9bb74faaa",
+              "__guid": "d1e42fa1-1f28-4803-99b2-d1077f1e5fa8",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -23360,7 +23375,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "eaf9f0ea-d659-4db9-b84e-a217f5488ef9",
+              "__guid": "5732cfb1-4bbd-42ca-b4d0-726491de6c0d",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -23436,7 +23451,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "d449ea88-062b-4a93-a983-5c2609e6a5b0",
+              "__guid": "4f5bf832-8b88-4470-a3bb-a4ec3880211d",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -23463,7 +23478,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "cf238a75-6f60-4805-b957-a34822ee91b5",
+              "__guid": "1f03399e-dcfa-430d-89d6-9e74e21226f3",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -23488,7 +23503,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "0dd580c0-64a5-4b87-b380-44aa73c12f90",
+              "__guid": "2e979d3c-4432-466a-9c0f-d42163bf699b",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -23564,7 +23579,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "e7c51a1d-e582-47b5-9e1b-d55c0c60dd0e",
+              "__guid": "405fb590-a610-4184-9d53-b8e9613a5023",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -23591,7 +23606,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "da63b4c4-a033-419d-9d6c-38a8e0447e55",
+              "__guid": "d4af6b77-f96c-4938-ae9a-701359de8cfa",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -23616,7 +23631,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "b52d7a76-54e6-4132-8269-cd1ccfe6985a",
+              "__guid": "55b1f8bb-2900-42cc-b75e-50b56ac97c18",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -23692,7 +23707,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "5555ecb6-3b17-4607-9192-8c08c377f0af",
+              "__guid": "aeb43ea9-1fdd-42b3-a680-a2907189ff3b",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -23719,7 +23734,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "4091db9c-7ca2-4aba-92e9-fef3b19aaafe",
+              "__guid": "a115e818-ef99-47ef-8b1f-8a42e9b3dda7",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -23744,7 +23759,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "f0699f02-9e86-487c-ad10-fe57641260a5",
+              "__guid": "63e2ff67-e862-4058-bab0-2c96176cc80f",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -23820,7 +23835,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "ffc3d515-2cec-4e44-b54c-9784b3a7c67a",
+              "__guid": "1c00b21b-47d9-452b-9f0d-6c8b24d3d887",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -23847,7 +23862,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "0afe645d-ce3c-4e8a-b79f-5976ad8b8f39",
+              "__guid": "7b927085-f81a-4ad7-ab9c-2517f1c97eef",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -23872,7 +23887,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "0f8ba472-79b9-4643-a2ee-0dd89f417c23",
+              "__guid": "0107c42a-a90d-4c68-b8a0-8b7b8a420631",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -23948,7 +23963,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "e9e8184e-2297-4569-9ea8-e6daa8c4519d",
+              "__guid": "9b5e095f-22e1-4148-8f13-22b12b164a27",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -23975,7 +23990,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "eee5e349-dc2d-4bf4-ab34-0d3dcea11655",
+              "__guid": "ccbdc521-b0d2-46cb-8e83-ff21a5f026c7",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -24000,7 +24015,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "3f890754-2589-4f83-91c0-5528e40c2349",
+              "__guid": "d47da443-bc48-4462-b46a-966b9da802a0",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -24076,7 +24091,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "14b44a60-e9ff-45fa-ade6-41d4f68c9182",
+              "__guid": "d70d4363-eb22-4685-8d36-4bc4ce91a865",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -24103,7 +24118,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "dfc03b73-ac3c-4fba-8f7e-8be65ec2b06a",
+              "__guid": "5ef879aa-a407-4c88-b5c6-424c3315b3fa",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -24128,7 +24143,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "54bc2857-da8b-4b51-aec1-2e223fbc7e8d",
+              "__guid": "90da7052-ed44-4e78-8c1c-7bd171d67c99",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -24204,7 +24219,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "4dab6704-6cab-4e4b-a4f6-98379c23856a",
+              "__guid": "d482e572-363c-4f36-931a-789fb40edf83",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -24231,7 +24246,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "a2e7526d-4325-4ccf-ac93-4c6920c53ef7",
+              "__guid": "13e7055c-80ca-487d-b5e8-cf4bc1c36a84",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -24256,7 +24271,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "447cc99c-f80d-49fd-954f-2fa78c830ae2",
+              "__guid": "16976a53-884f-4bab-a2e3-2619cd8ff7e0",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -24332,7 +24347,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "2d8fdfc9-116c-4509-b473-3c2142b602a6",
+              "__guid": "56e09fe7-04a7-478a-ba45-0a0e7719ae32",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -24359,7 +24374,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "64630c5e-bbf1-42a8-be87-17b633de3cc1",
+              "__guid": "41ef8998-f345-4d5f-bc27-45f6a9833035",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -24384,7 +24399,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "39644e41-2742-48ff-973a-86f9366d7c60",
+              "__guid": "9b066819-b3d5-4c24-aa78-822f68be8f49",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -24460,7 +24475,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "5e6e5831-dcc3-4170-99fd-d675b84820dd",
+              "__guid": "ee9d5ea9-29ab-4051-b0dd-da4d34a7a956",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -24487,7 +24502,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "7b720eb3-7387-4dfd-afb6-8f07c371e208",
+              "__guid": "84f8d0fa-2a0e-4d30-b873-9cd117333fa7",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -24512,7 +24527,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "3dfb4a79-7968-4ef1-b6c0-ab1bc95fc854",
+              "__guid": "5460e1e8-dd83-4ef4-9bb3-068bc5e006a5",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -24588,7 +24603,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "353b7a4e-c608-4dcb-ab9f-bcd9ab7d4d2c",
+              "__guid": "d76d751e-8c6b-4a74-b8fc-cc2c4ffe1841",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -24615,7 +24630,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "67adf74e-ef73-4b10-be71-76af147dfe0f",
+              "__guid": "f54ae60f-d556-4782-b55a-b2835228125e",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -24640,7 +24655,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "9c19b132-8af3-493f-9805-2f5557e41570",
+              "__guid": "abe931bf-6aea-4c59-8661-feaf201b2f5f",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -24716,7 +24731,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "e3d5c74c-1a4f-4cae-b09d-09a411e0b409",
+              "__guid": "f9085573-c77b-4c7a-af34-19542e32e19e",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -24743,7 +24758,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "db905936-644f-44a5-893d-00c998ec7c90",
+              "__guid": "c79172df-ddde-4a53-927e-3f2fb9486150",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -24768,7 +24783,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "105996b8-0713-4693-9b08-7c7e315d03fe",
+              "__guid": "3154fa73-7917-48a1-8a35-81f3a17a990e",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -24844,7 +24859,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "e65972a6-e5ff-417d-b2c6-a9784ac50992",
+              "__guid": "eef009e5-03ef-41bd-9a62-15b331860f4e",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -24871,7 +24886,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "0b039af5-92e7-4980-9bbe-8d6ace36e83f",
+              "__guid": "c85c0057-e67b-423c-932d-2be20984fa7e",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -24896,7 +24911,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "689baf77-b8e7-462c-8daa-0d75ced63aaf",
+              "__guid": "bb790328-68f6-4a17-ba6e-0b298a0d9fc7",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -24972,7 +24987,7 @@
             },
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "ab04a43c-7426-42bd-9148-4e378040ceb6",
+              "__guid": "b74a473a-d562-4305-b7aa-bb74626f3002",
               "__enabled": true,
               "Flags": 0,
               "AnimationGraph": null,
@@ -25017,7 +25032,7 @@
             },
             {
               "__type": "Sandbox.ModelPhysics",
-              "__guid": "1f39ffd6-92c6-471e-871b-5b0d010ae2e3",
+              "__guid": "73e24091-b21a-41dc-9fb4-09c2c63aee84",
               "__enabled": true,
               "Flags": 0,
               "Bodies": [],
@@ -25042,7 +25057,7 @@
               "PhysicsWereCreated": false,
               "Renderer": {
                 "_type": "component",
-                "component_id": "ab04a43c-7426-42bd-9148-4e378040ceb6",
+                "component_id": "b74a473a-d562-4305-b7aa-bb74626f3002",
                 "go": "1ec99b2a-6f19-410a-9cdf-625d6b4f18c0",
                 "component_type": "SkinnedModelRenderer"
               },
@@ -25092,7 +25107,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "8b197d67-1d75-40ef-9ed3-b314fef70e89",
+              "__guid": "56dc17f5-8ff6-422c-a7c2-7f3a45892cbb",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -25119,7 +25134,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "d2aaae89-1063-45ae-811a-933c4b4781d1",
+              "__guid": "1fb54acc-d444-4172-8a3b-ac7de0e89114",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -25144,7 +25159,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "8253bb5e-d4ac-434c-af37-a50db69a0b6e",
+              "__guid": "6ea8c800-01c1-4548-9619-0fa0b9fd4214",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -25220,7 +25235,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "eea00df3-8d8a-41a5-abb2-8c215a7f87f0",
+              "__guid": "93e14c64-701e-47e3-ac3a-16f936a3cdcc",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -25247,7 +25262,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "b5986849-555a-41c3-8152-51acfed8aab7",
+              "__guid": "2cf619a5-1f7b-47de-9f12-8babb565fa1a",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -25272,7 +25287,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "7c0da770-8a15-482a-a13c-f8f6a6154859",
+              "__guid": "ed622ee2-9361-4da3-8b14-48a507cfadbd",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -25348,7 +25363,7 @@
             },
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "58b883c6-cb02-4612-afd6-6091fde16106",
+              "__guid": "31082038-b0a2-4c5e-8648-8662844d4835",
               "__enabled": true,
               "Flags": 0,
               "AnimationGraph": null,
@@ -25393,7 +25408,7 @@
             },
             {
               "__type": "Sandbox.ModelPhysics",
-              "__guid": "49d79f9e-acb6-49d2-996a-efc63f731a54",
+              "__guid": "7c4b0aec-02c9-4d8d-8695-faccb8208213",
               "__enabled": true,
               "Flags": 0,
               "Bodies": [],
@@ -25418,7 +25433,7 @@
               "PhysicsWereCreated": false,
               "Renderer": {
                 "_type": "component",
-                "component_id": "58b883c6-cb02-4612-afd6-6091fde16106",
+                "component_id": "31082038-b0a2-4c5e-8648-8662844d4835",
                 "go": "49e3a5b1-8be1-4d68-ab3e-3fdb035bfb25",
                 "component_type": "SkinnedModelRenderer"
               },
@@ -25468,7 +25483,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "47dc02b5-f41d-4fc0-ab7d-61a56f694047",
+              "__guid": "58ca9b6a-c0f1-44af-9595-2a36382f59a3",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -25495,7 +25510,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "5914cb43-341d-45fd-8729-62d0032bf9b3",
+              "__guid": "06604e15-af09-4c7b-9aaf-2b1a3dcbc49e",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -25520,7 +25535,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "450144a2-c5c1-471e-a8c8-8f3532c9dec9",
+              "__guid": "41bd480e-c3c4-4f6e-bc07-84d6767c5858",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -25596,7 +25611,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "51509d87-ec1e-4a97-a620-3ecca3bf9b5f",
+              "__guid": "d6ea8c53-ee46-4f4c-9154-3be86e1d0c69",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -25623,7 +25638,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "bbcb186b-36ad-4d51-94af-f5e1441afbca",
+              "__guid": "c513a87c-2a05-45ab-8870-3df6575fef8a",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -25648,7 +25663,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "4ded6ebb-a383-4139-846b-e4c64d44fcd0",
+              "__guid": "496e6e97-b628-4e28-8d32-f0df69c64575",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -25724,7 +25739,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "aa98429a-314e-4da4-87f2-805416343a76",
+              "__guid": "ac9816d8-5572-478d-935b-4446392574bd",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -25751,7 +25766,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "69563414-9e43-417f-b1f5-eda4642b7d40",
+              "__guid": "62f2a9a7-c4aa-4605-8eae-de79146023a0",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -25776,7 +25791,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "7e1481ac-9eec-4883-a08c-71ca474ac991",
+              "__guid": "ed60abe7-040c-4eb0-9f0c-41e7025c06e8",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -25852,7 +25867,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "cbf9d291-5d9f-4dba-ad98-37167cf2525e",
+              "__guid": "58eaefe3-ba39-47cb-a608-2c9dfea79c06",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -25879,7 +25894,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "6c53c1bc-f0db-49d4-a9bc-12d2b2ecea3a",
+              "__guid": "5812c6dd-2313-41e2-8721-25950c987e05",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -25904,7 +25919,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "bc05dd71-f07e-4614-b0ea-1ba55c78568d",
+              "__guid": "2f9f6cd0-7d35-4c60-b124-0f1b5e867ae2",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -25980,7 +25995,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "a168ef03-dd19-44ef-8b6a-1d0721a7b328",
+              "__guid": "8c1f816c-e2af-4fbd-9ebd-36551e99ed02",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -26007,7 +26022,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "3357e724-ec75-4a8d-82ca-99e8267056d7",
+              "__guid": "c4631120-6a64-47d3-be79-7f536f2be7c4",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -26032,7 +26047,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "8f99ea3b-9cf1-49a2-a40f-52e3413a9c74",
+              "__guid": "8d5d1362-70ac-433e-ba74-b8858c3a068f",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -26108,7 +26123,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "f32856e4-2977-4ac6-b9e3-29065feb730e",
+              "__guid": "e3cc2149-5865-4d25-acb3-a5d9a9c8f2a7",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -26135,7 +26150,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "99bcbccf-ae72-4502-9e5d-5ba78f4c3383",
+              "__guid": "9b37174a-4475-4051-ac07-7900b5cd8d0c",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -26160,7 +26175,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "8af2e893-8e5e-4e02-b4ca-860a40e2226a",
+              "__guid": "d03b3b2c-63d9-41e8-89a0-299aaa8f2785",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -26236,7 +26251,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "f424c4ae-9234-4e3c-96ed-d766510fee0b",
+              "__guid": "dca1ed54-7128-444b-8b72-cfb36c4b463b",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -26263,7 +26278,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "bc1b1559-91b4-4979-bf10-c6220fb34540",
+              "__guid": "bcf18e53-9025-4a5a-95c0-437b5fa359c4",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -26288,7 +26303,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "cce9cdfc-0f1f-455c-be29-c3b3b3270dc9",
+              "__guid": "760cbaab-2895-4c2c-8116-6508389dd971",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -26364,7 +26379,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "6d0ce350-5588-4ee0-9c34-a1056b2a3435",
+              "__guid": "8a3d01d5-2f9e-4dad-bd8a-a3240747b504",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -26391,7 +26406,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "e2335cb6-464d-41e6-b2a3-c627a2ab057b",
+              "__guid": "54ae79c1-f658-4e2b-9126-0ce12bf9dbca",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -26416,7 +26431,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "f151ec0e-9735-4c2d-83e8-0343fd7c831b",
+              "__guid": "546d47ec-cd11-4f8a-9419-cb39b01db604",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -26492,7 +26507,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "08950cec-0619-4795-9fdb-b7c48aee98f8",
+              "__guid": "8c42c10a-b2ba-4e4c-b114-485a0a92acca",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -26519,7 +26534,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "0f0bd034-6cb1-46b4-b4f7-203b3464cb78",
+              "__guid": "688fb86e-6613-46ee-85a3-58059610843b",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -26544,7 +26559,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "8f49c7bf-2bf2-4d6f-9eed-983bad161ddd",
+              "__guid": "1e029edc-6331-4b60-b0a0-c167fb47464d",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -26620,7 +26635,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "725e9b87-282a-4736-85f6-1e4e7ab97292",
+              "__guid": "ff7c268b-8351-4e7a-bbc6-14afdbb931b3",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -26647,7 +26662,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "187f9395-27cd-4856-aec1-1c97311af378",
+              "__guid": "c38a22ff-d55e-4ea1-8376-53136576688b",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -26672,7 +26687,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "2ec5fe69-2cab-4538-aa00-c480d4803357",
+              "__guid": "4de3a72e-cbfd-47f5-b7e2-20fd0b9d0a55",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -26748,7 +26763,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "b21fb323-7f29-4bef-8e6d-6ea60ffc0635",
+              "__guid": "b51a1eb5-b07c-4497-80ce-d730c013862b",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -26775,7 +26790,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "cc77753a-1168-494d-a7bb-fad021ca7896",
+              "__guid": "b8ba0b61-8173-42f0-8fee-4a91f6031841",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -26800,7 +26815,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "b1de4412-8f03-4178-8e4a-756341ad1011",
+              "__guid": "1749a764-0db1-4921-8469-5f5d0ce157d5",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -26876,7 +26891,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "65b3f3f3-ab5d-4940-917e-a59f411bd0e6",
+              "__guid": "7f843d93-c7a2-444b-b23b-96e7ee672e55",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -26903,7 +26918,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "d9e5ab4f-57aa-440d-8a4a-530ea53efafc",
+              "__guid": "02e97aca-30dc-4076-9d76-393191d574bd",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -26928,7 +26943,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "54e74f11-9132-49f1-a163-3f26773f0cec",
+              "__guid": "d7009c5e-11fa-4938-974a-0c9185b75cab",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -27004,7 +27019,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "3ee02142-9d95-452c-b501-3163ba5b8c15",
+              "__guid": "5294f5ad-fa3e-41e9-9483-0542b4ab6906",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -27031,7 +27046,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "c518bc34-0890-4186-9655-ef4d5fb508cf",
+              "__guid": "42795b2c-778b-41e1-89a2-4c830f7623d0",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -27056,7 +27071,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "c7125c2b-93e6-44a7-8129-6611ae550791",
+              "__guid": "a54c1f5e-b684-4de2-be20-a0826a87a913",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -27132,7 +27147,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "26a77a65-72ce-42bb-af48-120516a9621e",
+              "__guid": "73b07029-e4c9-4f44-887f-a8a163c98f91",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -27159,7 +27174,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "2f1ac09e-9fc4-4249-a8fb-05cbd0d6b93a",
+              "__guid": "665c4970-ddda-46e8-a597-61f04426955b",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -27184,7 +27199,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "790f7770-4716-4f14-8cca-cd86e6390c3e",
+              "__guid": "3ddbb64b-cd10-4614-a9c2-efdb1e05c652",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -27260,7 +27275,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "db06bc2a-b34e-4489-b108-5579a808629a",
+              "__guid": "7105585c-5c54-4ae2-b807-52708e79b913",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -27287,7 +27302,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "ea79b1ba-eb1f-402a-acd6-3d4a221e0dbd",
+              "__guid": "af4ebec9-5193-4b28-b005-54534cd86dda",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -27312,7 +27327,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "6a3a4b6b-22d0-4728-aae5-7c5d929f887b",
+              "__guid": "bfc136c6-b02f-4c99-aba8-913e909f3fb1",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -27388,7 +27403,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "8e5d5389-d842-427d-bb12-0c75c0dd1583",
+              "__guid": "63f869ef-33cd-4576-b32d-3fca377e7615",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -27415,7 +27430,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "5bb6c31d-cb51-4041-b037-341e099c5f2c",
+              "__guid": "dfbdf8ad-5287-4485-a66a-1924f5ed1836",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -27440,7 +27455,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "db8cc8e7-60cb-47ea-8a22-e0b3462b039f",
+              "__guid": "42673823-cf43-4c87-afc7-fe7735b27ea7",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -27516,7 +27531,7 @@
             },
             {
               "__type": "Sandbox.SkinnedModelRenderer",
-              "__guid": "859f1ae8-5eb2-4842-9366-8378148dde5c",
+              "__guid": "38a9fcc6-cfbc-4d10-a62f-a2e6e2271273",
               "__enabled": true,
               "Flags": 0,
               "AnimationGraph": null,
@@ -27561,7 +27576,7 @@
             },
             {
               "__type": "Sandbox.ModelPhysics",
-              "__guid": "83f05541-bc72-414d-afb3-7a6b5b461604",
+              "__guid": "97b21263-92b5-44ac-b9c9-9a8b954feff7",
               "__enabled": true,
               "Flags": 0,
               "Bodies": [],
@@ -27586,7 +27601,7 @@
               "PhysicsWereCreated": false,
               "Renderer": {
                 "_type": "component",
-                "component_id": "859f1ae8-5eb2-4842-9366-8378148dde5c",
+                "component_id": "38a9fcc6-cfbc-4d10-a62f-a2e6e2271273",
                 "go": "9c3b79d4-b9a6-42ec-a88b-5cf3ed622890",
                 "component_type": "SkinnedModelRenderer"
               },
@@ -27636,7 +27651,7 @@
             },
             {
               "__type": "Sandbox.ModelRenderer",
-              "__guid": "d50eab42-2f92-48c4-9b57-36743b56df16",
+              "__guid": "d1328a20-be38-4919-bb72-e50599ed331e",
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
@@ -27663,7 +27678,7 @@
             },
             {
               "__type": "Sandbox.ModelCollider",
-              "__guid": "2ae882b8-5ff9-4d7b-815e-d4877672427b",
+              "__guid": "176964e2-d64a-4953-b966-582ea04df807",
               "__enabled": true,
               "Flags": 0,
               "ColliderFlags": 0,
@@ -27688,7 +27703,7 @@
             },
             {
               "__type": "Sandbox.Rigidbody",
-              "__guid": "87bed9aa-0071-4954-991e-4b063535c0fe",
+              "__guid": "cba73121-82e2-495f-90e8-66332fd4257f",
               "__enabled": true,
               "Flags": 0,
               "AngularDamping": 0,
@@ -29145,7 +29160,7 @@
       "Rotation": "0,0,0,1",
       "Scale": "1,1,1",
       "Tags": "",
-      "Enabled": false,
+      "Enabled": true,
       "NetworkMode": 2,
       "NetworkFlags": 0,
       "NetworkOrphaned": 0,
@@ -29555,7 +29570,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "1e2ad7ee-223f-8ae0-8ef1-4a1ee83a96a2"
+                      "$blob": "b48fd537-3301-8441-9e7d-24e538d14343"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
@@ -29947,7 +29962,7 @@
                   "IsTrigger": false,
                   "Mesh": {
                     "Data": {
-                      "$blob": "430495e1-048d-84b8-b338-e9b6bff3a345"
+                      "$blob": "ac6ef190-e287-888b-9c5c-27f7aef8c4ba"
                     },
                     "Materials": [
                       "materials/tools/toolsclip.vmat"
