@@ -2,23 +2,22 @@
   "publish": {
     "Enabled": false,
     "ProjectConfig": {
-      "Title": "Bsp Water",
+      "Title": "Worklight 02",
       "Type": "material",
       "Org": "local",
-      "Ident": "bsp_water",
+      "Ident": "worklight02",
       "Schema": 0,
       "IncludeSourceFiles": false,
       "Resources": null,
       "PackageReferences": null,
       "EditorReferences": [
         "additionproject.shelf_01#12698",
-        "facepunch.decal_leak_b1#111349",
-        "facepunch.decal_damp_leak_01a#111373"
+        "facepunch.decal_leak_b1#111349"
       ],
       "Mounts": null,
       "IsStandaloneOnly": false,
       "Metadata": {
-        "SingleAssetSource": "materials/bsp_water.vmat",
+        "SingleAssetSource": "models/worklight02/worklight02.vmat",
         "ParentPackage": "fss.bloodsigil"
       }
     }
