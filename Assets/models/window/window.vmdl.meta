@@ -1,0 +1,25 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Window",
+      "Type": "model",
+      "Org": "local",
+      "Ident": "window",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "fss.bloodsigil#341997",
+        "facepunch.plywood_hs#292975"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "Metadata": {
+        "SingleAssetSource": "models/window/window.vmdl",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    }
+  }
+}
