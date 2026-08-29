@@ -1,0 +1,24 @@
+{
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Plasticbin",
+      "Type": "material",
+      "Org": "local",
+      "Ident": "plasticbin",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "additionproject.shelf_01#12698"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "Metadata": {
+        "SingleAssetSource": "models/plastic_trash_bin/plasticbin.vmat",
+        "ParentPackage": "fss.bloodsigil"
+      }
+    }
+  }
+}

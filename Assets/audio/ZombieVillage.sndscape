@@ -1,0 +1,12 @@
+{
+  "MasterVolume": "0.300000012",
+  "LoopedSounds": [
+    {
+      "SoundFile": "audio/bs-horrorambient1.vsnd",
+      "Volume": "1"
+    }
+  ],
+  "StingSounds": [],
+  "__references": [],
+  "__version": 0
+}
