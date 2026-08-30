@@ -149,7 +149,7 @@
               "ExposureMethod": "RGB",
               "MaximumExposure": 3,
               "MinimumExposure": 1,
-              "Mode": "ACES",
+              "Mode": "AgX",
               "OnComponentDestroy": null,
               "OnComponentDisabled": null,
               "OnComponentEnabled": null,
@@ -1712,6 +1712,30 @@
                           "UpdateStrategy": "OnEnabled",
                           "ZFar": 4096,
                           "ZNear": 16
+                        },
+                        {
+                          "__type": "Sandbox.IndirectLightVolume",
+                          "__guid": "c9645c65-2ffa-49da-994c-d85d641ecba0",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "Bounds": {
+                            "Mins": "-349,-317,-192",
+                            "Maxs": "393,291,251"
+                          },
+                          "Contrast": 1,
+                          "DistanceTexture": "scenes/zombievillage_scene_data/ddgi/envmap probe_distance_c9645c65-2ffa-49da-994c-d85d641ecba0.vtex",
+                          "InsideGeometry": "Relocate",
+                          "IrradianceTexture": "scenes/zombievillage_scene_data/ddgi/envmap probe_irradiance_c9645c65-2ffa-49da-994c-d85d641ecba0.vtex",
+                          "NormalBias": 24.390244,
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "ProbeDensity": 8,
+                          "RelocationTexture": "scenes/zombievillage_scene_data/ddgi/envmap probe_relocation_c9645c65-2ffa-49da-994c-d85d641ecba0.vtex",
+                          "RenderExcludeTags": "zgas"
                         }
                       ],
                       "Children": []
@@ -2612,6 +2636,82 @@
                           "UpdateStrategy": "OnEnabled",
                           "ZFar": 4096,
                           "ZNear": 16
+                        }
+                      ],
+                      "Children": []
+                    },
+                    {
+                      "__guid": "3e4247a3-955e-4417-8129-6352032118dc",
+                      "__version": 2,
+                      "Flags": 0,
+                      "Name": "Envmap Probe",
+                      "Position": "-688,256,48",
+                      "Rotation": "0,0,0,1",
+                      "Scale": "1,1,1",
+                      "Tags": "",
+                      "Enabled": true,
+                      "NetworkMode": 2,
+                      "NetworkFlags": 0,
+                      "NetworkOrphaned": 0,
+                      "NetworkTransmit": true,
+                      "OwnerTransfer": 1,
+                      "Components": [
+                        {
+                          "__type": "Sandbox.EnvmapProbe",
+                          "__guid": "c855439c-98f6-4fcc-8bea-c1d6afa52f73",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "__version": 1,
+                          "BakedTexture": null,
+                          "Bounds": {
+                            "Mins": "-107.979362,-64.0556183,-50",
+                            "Maxs": "120.041039,64.6941833,78.7066498"
+                          },
+                          "DelayBetweenUpdates": 0.1,
+                          "Feathering": 0.02,
+                          "FrameInterval": 5,
+                          "MaxDistance": 512,
+                          "Mode": "CustomTexture",
+                          "MultiBounce": true,
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "Priority": 0,
+                          "Projection": "Box",
+                          "RenderExcludeTags": "",
+                          "Resolution": "Small",
+                          "Texture": "textures/cubemaps/default2.vtex",
+                          "TintColor": "1,1,1,1",
+                          "UpdateStrategy": "OnEnabled",
+                          "ZFar": 4096,
+                          "ZNear": 16
+                        },
+                        {
+                          "__type": "Sandbox.IndirectLightVolume",
+                          "__guid": "88bafadb-5562-4186-8b51-ebe955d5be44",
+                          "__enabled": true,
+                          "Flags": 0,
+                          "Bounds": {
+                            "Mins": "-107.979362,-65.2526627,-50",
+                            "Maxs": "120.041039,64.6941833,78.7066498"
+                          },
+                          "Contrast": 1,
+                          "DistanceTexture": "scenes/zombievillage_scene_data/ddgi/envmap probe_distance_88bafadb-5562-4186-8b51-ebe955d5be44.vtex",
+                          "InsideGeometry": "Deactivate",
+                          "IrradianceTexture": "scenes/zombievillage_scene_data/ddgi/envmap probe_irradiance_88bafadb-5562-4186-8b51-ebe955d5be44.vtex",
+                          "NormalBias": 0,
+                          "OnComponentDestroy": null,
+                          "OnComponentDisabled": null,
+                          "OnComponentEnabled": null,
+                          "OnComponentFixedUpdate": null,
+                          "OnComponentStart": null,
+                          "OnComponentUpdate": null,
+                          "ProbeDensity": 11,
+                          "RelocationTexture": "scenes/zombievillage_scene_data/ddgi/envmap probe_relocation_88bafadb-5562-4186-8b51-ebe955d5be44.vtex",
+                          "RenderExcludeTags": ""
                         }
                       ],
                       "Children": []
@@ -4151,7 +4251,7 @@
                       "IsTrigger": false,
                       "Mesh": {
                         "Data": {
-                          "$blob": "bbd495f0-8c6c-8e3b-8db6-2aeab8bc16f6"
+                          "$blob": "86b2b987-de27-853e-ace0-993af7a15353"
                         },
                         "Materials": [
                           "materials/metal roof 04.vmat",
