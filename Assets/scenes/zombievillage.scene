@@ -4166,62 +4166,6 @@
                   "Children": []
                 },
                 {
-                  "__guid": "2632e3d0-eacc-4419-bea7-15c503aaddac",
-                  "__version": 2,
-                  "Flags": 32768,
-                  "Name": "Water Mesh",
-                  "Position": "-192,256,-40",
-                  "Rotation": "0,0,0,1",
-                  "Scale": "1,1,1",
-                  "Tags": "world",
-                  "Enabled": true,
-                  "NetworkMode": 2,
-                  "NetworkFlags": 0,
-                  "NetworkOrphaned": 0,
-                  "NetworkTransmit": true,
-                  "OwnerTransfer": 1,
-                  "Components": [
-                    {
-                      "__type": "Sandbox.MeshComponent",
-                      "__guid": "06ddc3ce-1089-4dd8-8c1d-b8a00e6b4ed2",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "ColliderFlags": 0,
-                      "Collision": "Mesh",
-                      "Color": "1,1,1,1",
-                      "Elasticity": null,
-                      "Friction": null,
-                      "HideInGame": false,
-                      "IsTrigger": false,
-                      "Mesh": {
-                        "Data": {
-                          "$blob": "3fa9c8d9-88b5-8602-ac66-983419421add"
-                        },
-                        "Materials": [
-                          "materials/water/water_canal.vmat"
-                        ]
-                      },
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnObjectTriggerEnter": null,
-                      "OnObjectTriggerExit": null,
-                      "OnTriggerEnter": null,
-                      "OnTriggerExit": null,
-                      "RenderType": "On",
-                      "RollingResistance": null,
-                      "SmoothingAngle": 0,
-                      "Static": true,
-                      "Surface": null,
-                      "SurfaceVelocity": "0,0,0"
-                    }
-                  ],
-                  "Children": []
-                },
-                {
                   "__guid": "1e122821-5e79-49bb-98b9-e0b50a21a33b",
                   "__version": 2,
                   "Flags": 0,
@@ -4555,6 +4499,338 @@
                     }
                   ],
                   "Children": []
+                },
+                {
+                  "__guid": "b2997324-054c-43fd-9643-5c6cd95928fa",
+                  "__version": 2,
+                  "Flags": 32768,
+                  "Name": "Water Mesh",
+                  "Position": "-192,256,-64",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "water,world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "e4096b97-7f6a-4075-bb7e-1fd7358bf30d",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "None",
+                      "Color": "1,1,1,1",
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": false,
+                      "IsTrigger": false,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "3fa9c8d9-88b5-8602-ac66-983419421add"
+                        },
+                        "Materials": [
+                          "materials/water/water_canal.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 0,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    },
+                    {
+                      "__type": "Sandbox.PostProcessVolume",
+                      "__guid": "a1999645-9770-4e00-9329-8602be71be0e",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "BlendDistance": 50,
+                      "BlendWeight": 1,
+                      "EditorPreview": true,
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "Priority": 0,
+                      "SceneVolume": {
+                        "Type": "Box",
+                        "Sphere": {
+                          "Center": "0,0,0",
+                          "Radius": 10
+                        },
+                        "Box": {
+                          "Mins": "-128,-256,-96",
+                          "Maxs": "128,256,16.9599972"
+                        },
+                        "Capsule": {
+                          "CenterA": "0,0,10",
+                          "CenterB": "0,0,90",
+                          "Radius": 10
+                        }
+                      }
+                    },
+                    {
+                      "__type": "Sandbox.Blur",
+                      "__guid": "3831b922-72e6-46a5-993f-8fd0bf9337e1",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "Size": 0.31707317
+                    },
+                    {
+                      "__type": "Sandbox.Vignette",
+                      "__guid": "d558a61e-2f98-4246-8f32-ffd9c80c9790",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Center": "0.5,0.5",
+                      "Color": "0,0.08333,1,1",
+                      "Intensity": 0.57983196,
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "Roundness": 0.5294118,
+                      "Smoothness": 0.31932774
+                    },
+                    {
+                      "__type": "Sandbox.ColorAdjustments",
+                      "__guid": "cb446294-ab19-4e7c-982c-8ad046257fb5",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Blend": 1,
+                      "Brightness": 1.1219512,
+                      "Contrast": 1.03,
+                      "HueRotate": 0,
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "Saturation": 2
+                    },
+                    {
+                      "__type": "Sandbox.ColorGrading",
+                      "__guid": "a8e4d6c3-8020-4e5c-952a-88be810941d0",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "BlendFactor": 1,
+                      "BlueCurve": [
+                        {
+                          "x": 0,
+                          "y": 0,
+                          "in": -3.0344837,
+                          "out": 3.0344837,
+                          "mode": "Mirrored"
+                        },
+                        {
+                          "x": 1,
+                          "y": 1,
+                          "in": -1,
+                          "out": 1,
+                          "mode": "Mirrored"
+                        }
+                      ],
+                      "ColorSpace": "RGB",
+                      "ColorTempK": 40000,
+                      "GradingMethod": "TemperatureControl",
+                      "GreenCurve": [
+                        {
+                          "x": 0,
+                          "y": 0,
+                          "in": -1,
+                          "out": 1,
+                          "mode": "Mirrored"
+                        },
+                        {
+                          "x": 1,
+                          "y": 1,
+                          "in": -1,
+                          "out": 1,
+                          "mode": "Mirrored"
+                        }
+                      ],
+                      "HueCurve": [
+                        {
+                          "x": 0,
+                          "y": 0.5,
+                          "in": 0,
+                          "out": 0,
+                          "mode": "Mirrored"
+                        },
+                        {
+                          "x": 1,
+                          "y": 1,
+                          "in": 0,
+                          "out": 0,
+                          "mode": "Mirrored"
+                        }
+                      ],
+                      "LookupTexture": null,
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "RedCurve": [
+                        {
+                          "x": 0,
+                          "y": 0,
+                          "in": -1,
+                          "out": 1,
+                          "mode": "Mirrored"
+                        },
+                        {
+                          "x": 1,
+                          "y": 1,
+                          "in": -1,
+                          "out": 1,
+                          "mode": "Mirrored"
+                        }
+                      ],
+                      "SaturationCurve": [
+                        {
+                          "x": 0,
+                          "y": 0.5,
+                          "in": 0,
+                          "out": 0,
+                          "mode": "Mirrored"
+                        },
+                        {
+                          "x": 1,
+                          "y": 1,
+                          "in": 0,
+                          "out": 0,
+                          "mode": "Mirrored"
+                        }
+                      ],
+                      "ValueCurve": [
+                        {
+                          "x": 0,
+                          "y": 0.5,
+                          "in": 0,
+                          "out": 0,
+                          "mode": "Mirrored"
+                        },
+                        {
+                          "x": 1,
+                          "y": 1,
+                          "in": 0,
+                          "out": 0,
+                          "mode": "Mirrored"
+                        }
+                      ]
+                    },
+                    {
+                      "__type": "Sandbox.Sharpen",
+                      "__guid": "f87d72c7-6a8f-4588-b2ec-4a9bc5121ded",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "Scale": 3.2520323,
+                      "TexelSize": 0.85365856
+                    },
+                    {
+                      "__type": "Sandbox.ChromaticAberration",
+                      "__guid": "ec3c72d8-499d-4bcf-a6b8-76393f90f24e",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "Offset": "6,2,4",
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "Scale": 0.52845526
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "f090c705-f9ec-4923-8e0d-4cc8dcf45aa6",
+                  "__version": 2,
+                  "Flags": 0,
+                  "Name": "Block",
+                  "Position": "-288,256.000061,-80",
+                  "Rotation": "0,0,0,1",
+                  "Scale": "1,1,1",
+                  "Tags": "world",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.MeshComponent",
+                      "__guid": "e7beaa21-6fd7-4f6f-9e3b-65fa75a17fa3",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Collision": "Mesh",
+                      "Color": "1,1,1,1",
+                      "Elasticity": null,
+                      "Friction": null,
+                      "HideInGame": true,
+                      "IsTrigger": false,
+                      "Mesh": {
+                        "Data": {
+                          "$blob": "3cfd82a6-cab0-8240-b1df-760160ebdc6b"
+                        },
+                        "Materials": [
+                          "materials/tools/toolsplayerclip.vmat"
+                        ]
+                      },
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RenderType": "On",
+                      "RollingResistance": null,
+                      "SmoothingAngle": 40,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
                 }
               ]
             },
@@ -4658,106 +4934,13 @@
                   "Children": []
                 },
                 {
-                  "__guid": "ece60709-6ae6-4093-b573-2dbd842990e1",
-                  "__version": 2,
-                  "Flags": 32768,
-                  "Name": "prop_static",
-                  "Position": "517.213196,298.652161,134",
-                  "Rotation": "0,0,0.418659806,0.908143163",
-                  "Scale": "0.672507823,1,1",
-                  "Tags": "",
-                  "Enabled": true,
-                  "NetworkMode": 2,
-                  "NetworkFlags": 0,
-                  "NetworkOrphaned": 0,
-                  "NetworkTransmit": true,
-                  "OwnerTransfer": 1,
-                  "Components": [
-                    {
-                      "__type": "Sandbox.Prop",
-                      "__guid": "4c758769-f8f1-4f8f-87f6-d50575f4933d",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "BodyGroups": 18446744073709551615,
-                      "Health": 100,
-                      "IsStatic": true,
-                      "MaterialGroup": null,
-                      "Model": "models/props/temporary_fencing/fence_panel_large.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnGibsCreated": null,
-                      "OnPropBreak": null,
-                      "OnPropTakeDamage": null,
-                      "StartAsleep": false,
-                      "Tint": "1,1,1,1"
-                    },
-                    {
-                      "__type": "Sandbox.ModelRenderer",
-                      "__guid": "320c7b3f-4dab-46ca-9f18-bac249fe8a79",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "BodyGroups": 18446744073709551615,
-                      "CreateAttachments": false,
-                      "LodOverride": null,
-                      "MaterialGroup": null,
-                      "MaterialOverride": null,
-                      "Materials": null,
-                      "Model": "models/props/temporary_fencing/fence_panel_large.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "RenderOptions": {
-                        "GameLayer": true,
-                        "OverlayLayer": false,
-                        "BloomLayer": false,
-                        "AfterUILayer": false
-                      },
-                      "RenderType": "On",
-                      "Tint": "1,1,1,1"
-                    },
-                    {
-                      "__type": "Sandbox.ModelCollider",
-                      "__guid": "daabe1a6-6669-4889-a7d0-7c7d04d4849f",
-                      "__enabled": true,
-                      "Flags": 0,
-                      "ColliderFlags": 0,
-                      "Elasticity": null,
-                      "Friction": null,
-                      "IsTrigger": false,
-                      "Model": "models/props/temporary_fencing/fence_panel_large.vmdl",
-                      "OnComponentDestroy": null,
-                      "OnComponentDisabled": null,
-                      "OnComponentEnabled": null,
-                      "OnComponentFixedUpdate": null,
-                      "OnComponentStart": null,
-                      "OnComponentUpdate": null,
-                      "OnObjectTriggerEnter": null,
-                      "OnObjectTriggerExit": null,
-                      "OnTriggerEnter": null,
-                      "OnTriggerExit": null,
-                      "RollingResistance": null,
-                      "Static": true,
-                      "Surface": null,
-                      "SurfaceVelocity": "0,0,0"
-                    }
-                  ],
-                  "Children": []
-                },
-                {
                   "__guid": "e63730cd-c3fc-4b7e-862a-820e9bd04e57",
                   "__version": 2,
                   "Flags": 32768,
                   "Name": "prop_static",
-                  "Position": "574.11145,365.784149,134",
+                  "Position": "496.101624,274.446411,134",
                   "Rotation": "0,0,0.418659806,0.908143163",
-                  "Scale": "1,1,1",
+                  "Scale": "1.91731071,1,1",
                   "Tags": "",
                   "Enabled": true,
                   "NetworkMode": 2,
@@ -5004,6 +5187,99 @@
                     {
                       "__type": "Sandbox.ModelCollider",
                       "__guid": "147dcace-0f0a-4d57-8949-f7f3f6e524b7",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "ColliderFlags": 0,
+                      "Elasticity": null,
+                      "Friction": null,
+                      "IsTrigger": false,
+                      "Model": "models/props/temporary_fencing/fence_panel_large.vmdl",
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnObjectTriggerEnter": null,
+                      "OnObjectTriggerExit": null,
+                      "OnTriggerEnter": null,
+                      "OnTriggerExit": null,
+                      "RollingResistance": null,
+                      "Static": true,
+                      "Surface": null,
+                      "SurfaceVelocity": "0,0,0"
+                    }
+                  ],
+                  "Children": []
+                },
+                {
+                  "__guid": "09276c35-065e-42a8-8181-b556f230b486",
+                  "__version": 2,
+                  "Flags": 32768,
+                  "Name": "prop_static",
+                  "Position": "494.295166,273.513123,134",
+                  "Rotation": "0,0,0.938191295,0.34611696",
+                  "Scale": "2.25463128,1,0.545300007",
+                  "Tags": "",
+                  "Enabled": true,
+                  "NetworkMode": 2,
+                  "NetworkFlags": 0,
+                  "NetworkOrphaned": 0,
+                  "NetworkTransmit": true,
+                  "OwnerTransfer": 1,
+                  "Components": [
+                    {
+                      "__type": "Sandbox.Prop",
+                      "__guid": "4e3aaa50-4fef-4614-9f40-08e3243f6649",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "BodyGroups": 18446744073709551615,
+                      "Health": 100,
+                      "IsStatic": true,
+                      "MaterialGroup": null,
+                      "Model": "models/props/temporary_fencing/fence_panel_large.vmdl",
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "OnGibsCreated": null,
+                      "OnPropBreak": null,
+                      "OnPropTakeDamage": null,
+                      "StartAsleep": false,
+                      "Tint": "1,1,1,1"
+                    },
+                    {
+                      "__type": "Sandbox.ModelRenderer",
+                      "__guid": "2884158d-b561-4f99-b659-b43104449c43",
+                      "__enabled": true,
+                      "Flags": 0,
+                      "BodyGroups": 18446744073709551615,
+                      "CreateAttachments": false,
+                      "LodOverride": null,
+                      "MaterialGroup": null,
+                      "MaterialOverride": null,
+                      "Materials": null,
+                      "Model": "models/props/temporary_fencing/fence_panel_large.vmdl",
+                      "OnComponentDestroy": null,
+                      "OnComponentDisabled": null,
+                      "OnComponentEnabled": null,
+                      "OnComponentFixedUpdate": null,
+                      "OnComponentStart": null,
+                      "OnComponentUpdate": null,
+                      "RenderOptions": {
+                        "GameLayer": true,
+                        "OverlayLayer": false,
+                        "BloomLayer": false,
+                        "AfterUILayer": false
+                      },
+                      "RenderType": "On",
+                      "Tint": "1,1,1,1"
+                    },
+                    {
+                      "__type": "Sandbox.ModelCollider",
+                      "__guid": "f2c22812-70f8-4330-b712-558276417be0",
                       "__enabled": true,
                       "Flags": 0,
                       "ColliderFlags": 0,
@@ -7227,7 +7503,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 0,
+                      "Health": 175,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/rust_props/kitchen_furniture/kitchen_fridge.vmdl",
@@ -15852,7 +16128,7 @@
             {
               "__guid": "cbbd5d1b-5983-42ed-a3c5-4037bbfc46c2",
               "__version": 2,
-              "Flags": 0,
+              "Flags": 32768,
               "Name": "Props",
               "Position": "0,0,0",
               "Rotation": "0,0,0,1",
@@ -15888,7 +16164,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -15981,7 +16257,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -16074,7 +16350,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -16167,7 +16443,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_003.vmdl",
@@ -16260,7 +16536,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_004.vmdl",
@@ -16353,7 +16629,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_004.vmdl",
@@ -16446,7 +16722,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -16539,7 +16815,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_004.vmdl",
@@ -16632,7 +16908,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -16725,7 +17001,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_003.vmdl",
@@ -16818,7 +17094,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -16911,7 +17187,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_003.vmdl",
@@ -17004,7 +17280,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -17097,7 +17373,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_003.vmdl",
@@ -17190,7 +17466,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_003.vmdl",
@@ -17283,7 +17559,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_004.vmdl",
@@ -17376,7 +17652,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_003.vmdl",
@@ -17469,7 +17745,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -17562,7 +17838,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -17655,7 +17931,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -17748,7 +18024,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -17841,7 +18117,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -17934,7 +18210,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -18027,7 +18303,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -18120,7 +18396,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -18213,7 +18489,7 @@
                       "__enabled": true,
                       "Flags": 0,
                       "BodyGroups": 18446744073709551615,
-                      "Health": 135,
+                      "Health": 100,
                       "IsStatic": true,
                       "MaterialGroup": null,
                       "Model": "models/planks/wooden_plank_000.vmdl",
@@ -18306,7 +18582,7 @@
                           "IdValue": "f2c0084f-bd3d-4fcc-b683-5e428a550629"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -18378,7 +18654,7 @@
                           "IdValue": "8bab4ce4-f26e-4db3-8050-fa812536436b"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -18450,7 +18726,7 @@
                           "IdValue": "8bab4ce4-f26e-4db3-8050-fa812536436b"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -18522,7 +18798,7 @@
                           "IdValue": "f2c0084f-bd3d-4fcc-b683-5e428a550629"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -18594,7 +18870,7 @@
                           "IdValue": "f2c0084f-bd3d-4fcc-b683-5e428a550629"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -18658,7 +18934,7 @@
                           "IdValue": "0b0473e9-d971-4bf1-958c-9da23084235e"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -18722,7 +18998,7 @@
                           "IdValue": "5eb9567e-86bf-4174-a63c-b8f92b33cd48"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -18794,7 +19070,7 @@
                           "IdValue": "5eb9567e-86bf-4174-a63c-b8f92b33cd48"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -18858,7 +19134,7 @@
                           "IdValue": "811e2932-6c71-4b3a-972f-ee57e4755a14"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -18922,7 +19198,7 @@
                           "IdValue": "c9b47ac8-32b9-47cf-8de2-00f7604e0a69"
                         },
                         "Property": "Health",
-                        "Value": 420
+                        "Value": 250
                       },
                       {
                         "Target": {
@@ -18994,7 +19270,7 @@
                           "IdValue": "c9b47ac8-32b9-47cf-8de2-00f7604e0a69"
                         },
                         "Property": "Health",
-                        "Value": 420
+                        "Value": 250
                       },
                       {
                         "Target": {
@@ -19066,7 +19342,7 @@
                           "IdValue": "811e2932-6c71-4b3a-972f-ee57e4755a14"
                         },
                         "Property": "Health",
-                        "Value": 375
+                        "Value": 150
                       },
                       {
                         "Target": {
@@ -20752,7 +21028,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 20,
+              "Health": 250,
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": "models/props/fridge/fridge.vmdl",
@@ -21008,7 +21284,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 0,
+              "Health": 75,
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": "models/props/trim_sheets/table/coffeetable_a.vmdl",
@@ -21136,7 +21412,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 0,
+              "Health": 45,
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": "models/props/trim_sheets/bookcase/bookcase_01.vmdl",
@@ -22101,7 +22377,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 0,
+              "Health": 55,
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": "pr/gta5_v_ret_ml_shelfrk.vmdl",
@@ -22229,7 +22505,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 0,
+              "Health": 50,
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": "pr/gta5_v_ret_ml_shelfrk.vmdl",
@@ -24909,7 +25185,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 0,
+              "Health": 50,
               "IsStatic": false,
               "MaterialGroup": "rough",
               "Model": "models/props/trim_sheets/chairs/wooden_chair_a.vmdl",
@@ -25037,7 +25313,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 0,
+              "Health": 50,
               "IsStatic": false,
               "MaterialGroup": "rough",
               "Model": "models/props/trim_sheets/chairs/wooden_chair_a.vmdl",
@@ -25165,7 +25441,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 0,
+              "Health": 75,
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": "models/props/trim_sheets/table/coffeetable_a.vmdl",
@@ -25293,7 +25569,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 0,
+              "Health": 50,
               "IsStatic": false,
               "MaterialGroup": "rough",
               "Model": "models/props/trim_sheets/chairs/wooden_chair_a.vmdl",
@@ -30021,7 +30297,7 @@
               "__enabled": true,
               "Flags": 0,
               "BodyGroups": 18446744073709551615,
-              "Health": 100,
+              "Health": 450,
               "IsStatic": false,
               "MaterialGroup": null,
               "Model": "models/props/concrete_barrier_damaged/concrete barrier_damaged.vmdl",
@@ -34979,6 +35255,42 @@
             }
           ],
           "Children": []
+        },
+        {
+          "__guid": "fce0775c-c53d-490d-a4ab-4bd01a90f18f",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Link (1)",
+          "Position": "-1284.73035,993.644531,67.999939",
+          "Rotation": "0.0239946097,0.0279371589,-0.651107848,0.758091211",
+          "Scale": "1,1,1",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 2,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.NavMeshLink",
+              "__guid": "af1f082b-45db-4eee-af0d-a3f36a6f83e1",
+              "__enabled": true,
+              "Flags": 0,
+              "Area": null,
+              "ConnectionRadius": 16,
+              "IsBiDirectional": true,
+              "LocalEndPosition": "1.95471191,-18,68",
+              "LocalStartPosition": "-1.95458984,18,-68",
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null
+            }
+          ],
+          "Children": []
         }
       ]
     }
@@ -35000,7 +35312,7 @@
       "AgentRadius": 16,
       "AgentStepSize": 18,
       "AgentMaxSlope": 40,
-      "ExcludedBodies": "water",
+      "ExcludedBodies": "water,ladder",
       "IncludedBodies": "",
       "DeferGeneration": false,
       "CustomBounds": true,
@@ -35047,7 +35359,6 @@
   "Description": "Sink_01 by Small Box Studio (https://sbox.game/smallboxstudio/sinka)",
   "__references": [
     "dirtkillergaming.test#23609",
-    "drakefruit.fluorescent_light#49307",
     "drakefruit.glass_blocks_001#20452",
     "drakefruit.woodenplank000#160773",
     "drakefruit.woodenplank003#160771",
