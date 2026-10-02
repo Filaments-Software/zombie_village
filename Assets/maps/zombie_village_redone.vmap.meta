@@ -1,4 +1,5 @@
 {
+  "guid": "0a01101a-cff2-804a-bbdb-0e066839a9d8",
   "publish": {
     "Enabled": false,
     "ProjectConfig": {
@@ -100,7 +101,7 @@
         "facepunch.tv_aerial#33695",
         "facepunch.warehousenoticesign#123155",
         "facepunch.wooden_door_frame_single_01b#107474",
-        "fss.bloodsigil#344197",
+        "fss.bloodsigil#409433",
         "rust.ladder_300_top#25203",
         "saandy.caged_light02#35997",
         "smallboxstudio.sinka#113166",

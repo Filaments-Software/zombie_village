@@ -1,4 +1,5 @@
 {
+  "guid": "35818b7d-281d-204e-bbe0-18dd84ce8a6a",
   "publish": {
     "Enabled": false,
     "ProjectConfig": {
@@ -13,7 +14,7 @@
       "EditorReferences": [
         "facepunch.concreterough#313517",
         "facepunch.glass_dotted_a#101343",
-        "fss.bloodsigil#344197",
+        "fss.bloodsigil#409433",
         "subzerostudios.carpet012#147059",
         "twothieves.blendgrassmud01#121725",
         "twothieves.brickwall008d#140303",

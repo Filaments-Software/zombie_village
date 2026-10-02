@@ -1,4 +1,10 @@
 {
+  "guid": "4805167c-2000-0000-0000-000000000000",
+  "sceneCompileSettings": {
+    "AggregateCost": 32,
+    "MaxChunkSize": 2048
+  },
+  "sceneCompileDirty": true,
   "publish": {
     "Enabled": true,
     "ProjectConfig": {
