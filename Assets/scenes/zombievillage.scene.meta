@@ -4,7 +4,7 @@
     "AggregateCost": 32,
     "MaxChunkSize": 2048
   },
-  "sceneCompileDirty": true,
+  "sceneCompileDirty": false,
   "publish": {
     "Enabled": true,
     "ProjectConfig": {
