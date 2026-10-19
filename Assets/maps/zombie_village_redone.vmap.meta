@@ -101,7 +101,7 @@
         "facepunch.tv_aerial#33695",
         "facepunch.warehousenoticesign#123155",
         "facepunch.wooden_door_frame_single_01b#107474",
-        "fss.bloodsigil#410623",
+        "fss.bloodsigil#426617",
         "rust.ladder_300_top#25203",
         "saandy.caged_light02#35997",
         "smallboxstudio.sinka#113166",
@@ -143,6 +143,9 @@
       ],
       "Mounts": null,
       "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
       "Metadata": {
         "ParentPackage": "fss.bloodsigil",
         "SingleAssetSource": "maps/zombie_village_redone.vmap"
