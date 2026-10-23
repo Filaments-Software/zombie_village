@@ -14,6 +14,9 @@
       "EditorReferences": [],
       "Mounts": null,
       "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
       "Metadata": {
         "SingleAssetSource": "models/worklight02/worklight02.vmat",
         "ParentPackage": "fss.bloodsigil"

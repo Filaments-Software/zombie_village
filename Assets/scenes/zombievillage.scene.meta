@@ -1,10 +1,6 @@
 {
   "guid": "4805167c-2000-0000-0000-000000000000",
   "sceneCompileDirty": true,
-  "sceneCompileSettings": {
-    "AggregateCost": 32,
-    "MaxChunkSize": 2048
-  },
   "WorkshopId": 3822794256,
   "publish": {
     "Enabled": true,
@@ -31,5 +27,9 @@
         ]
       }
     }
+  },
+  "sceneCompileSettings": {
+    "AggregateCost": 32,
+    "MaxChunkSize": 2048
   }
 }
