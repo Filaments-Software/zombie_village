@@ -2,10 +2,12 @@
   "Title": "Zombie Village",
   "Type": "addon",
   "Org": "fss",
+  "OrgTitle": null,
   "Ident": "zombievillage",
   "Schema": 1,
   "IncludeSourceFiles": false,
   "Resources": null,
+  "PublishUsedAssetsOnly": false,
   "PackageReferences": [],
   "EditorReferences": null,
   "Mounts": [

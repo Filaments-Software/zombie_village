@@ -1,0 +1,65 @@
+{
+  "Source": "Materials/bsp_water.vmat",
+  "Job": "96441b25314148af87580bec691035e8",
+  "Outputs": {
+    "materials/bsp_water.vmat_c": {
+      "Size": 3433,
+      "Time": 639324426391086403,
+      "Hash": "2986fbffac28ebe7"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "/mnt/blue/sboxprojects/zombie_village/Libraries/doc.bsp_import/Assets/Materials/bsp_water.vmat",
+      "Exists": true,
+      "Checksum": 2817588695,
+      "Size": 1028,
+      "Time": 639265765317868476
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "SlangMaterialCompiler",
+      "Data": 3692434370,
+      "Name": "2|/mnt/blue/SboxSource/sbox-public-community/game/core/shaders/standard.shader|d8a4d73a|F_RENDER_BACKFACES=1;F_TRANSLUCENT=1|/mnt/blue/sboxprojects/zombie_village/Libraries/doc.bsp_import/Assets/|/mnt/blue/SboxSource/sbox-public-community/game/addons/menu/Assets|/mnt/blue/SboxSource/sbox-public-community/game/addons/tools/assets|/mnt/blue/SboxSource/sbox-public-community/game/editor/MovieMaker/Assets|/mnt/blue/sboxprojects/zombie_village/Assets|/mnt/blue/SboxSource/sbox-public-community/game/core",
+      "Fingerprint": 3634681658
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [
+    {
+      "File": "/mnt/blue/sboxprojects/zombie_village/Libraries/doc.bsp_import/Assets/materials/bsp_water_vmat_g_tcolor_414a695b.generated.vtex_c",
+      "Hash": "b0feb779a52a3a13",
+      "Output": "materials/bsp_water_vmat_g_tcolor_414a695b.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "/mnt/blue/sboxprojects/zombie_village/Libraries/doc.bsp_import/Assets/materials/default/default_normal_tga_926513f2.generated.vtex_c",
+      "Hash": "404d896b8fdcc05d",
+      "Output": "materials/default/default_normal_tga_926513f2.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "/mnt/blue/sboxprojects/zombie_village/Libraries/doc.bsp_import/Assets/materials/default/default_ao_tga_5621c7bf.generated.vtex_c",
+      "Hash": "a3c3bde2d65db2ba",
+      "Output": "materials/default/default_ao_tga_5621c7bf.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "/mnt/blue/sboxprojects/zombie_village/Libraries/doc.bsp_import/Assets/materials/default/default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "505253e5abe65493",
+      "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
+      "OrderOnly": false
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.16
+}

@@ -1,6 +1,10 @@
 {
   "guid": "4805167c-2000-0000-0000-000000000000",
   "sceneCompileDirty": true,
+  "sceneCompileSettings": {
+    "AggregateCost": 32,
+    "MaxChunkSize": 2048
+  },
   "WorkshopId": 3822794256,
   "publish": {
     "Enabled": true,
@@ -8,10 +12,12 @@
       "Title": "Zombie Village",
       "Type": "map",
       "Org": "fss",
+      "OrgTitle": null,
       "Ident": "zombievillage",
       "Schema": 0,
       "IncludeSourceFiles": false,
       "Resources": null,
+      "PublishUsedAssetsOnly": false,
       "PackageReferences": [],
       "EditorReferences": null,
       "Mounts": null,
@@ -24,12 +30,10 @@
         "ParentPackage": "fss.bloodsigil",
         "GameSupport": [
           "fss.bloodsigil"
-        ]
+        ],
+        "WorkshopTags": []
       }
-    }
-  },
-  "sceneCompileSettings": {
-    "AggregateCost": 32,
-    "MaxChunkSize": 2048
+    },
+    "HammerAutoPackageReferences": null
   }
 }

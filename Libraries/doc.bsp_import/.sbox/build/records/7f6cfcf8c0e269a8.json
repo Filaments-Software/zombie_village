@@ -1,0 +1,46 @@
+{
+  "Source": "Materials/bsp_vertex_color.vmat",
+  "Job": "97a897b68d4d41438f0136c6a1697e2e",
+  "Outputs": {
+    "materials/bsp_vertex_color.vmat_c": {
+      "Size": 2837,
+      "Time": 639293195555803847,
+      "Hash": "86adf1788f3efb43"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "/mnt/blue/sboxprojects/zombie_village/Libraries/doc.bsp_import/Assets/Materials/bsp_vertex_color.vmat",
+      "Exists": true,
+      "Checksum": 3330923098,
+      "Size": 121,
+      "Time": 639265765317867642
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileMaterial",
+      "Data": 0,
+      "Name": "Material Compiler Version",
+      "Fingerprint": 25
+    },
+    {
+      "Compiler": "CompileMaterial",
+      "Data": 0,
+      "Name": "shaders/bsp_vertex_color.shader",
+      "Fingerprint": 0
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.02
+}

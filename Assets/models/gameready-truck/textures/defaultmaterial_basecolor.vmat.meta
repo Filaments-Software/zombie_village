@@ -6,10 +6,12 @@
       "Title": "Defaultmaterial Basecolor",
       "Type": "material",
       "Org": "local",
+      "OrgTitle": null,
       "Ident": "defaultmaterial_basecolor",
       "Schema": 0,
       "IncludeSourceFiles": false,
       "Resources": null,
+      "PublishUsedAssetsOnly": false,
       "PackageReferences": null,
       "EditorReferences": [],
       "Mounts": null,
@@ -21,6 +23,7 @@
         "SingleAssetSource": "models/gameready-truck/textures/defaultmaterial_basecolor.vmat",
         "ParentPackage": "fss.bloodsigil"
       }
-    }
+    },
+    "HammerAutoPackageReferences": null
   }
 }

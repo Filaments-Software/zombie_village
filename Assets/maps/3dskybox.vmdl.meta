@@ -1,26 +1,31 @@
 {
+  "guid": "adc40bcc-b4aa-d347-b755-ee40da70560f",
   "publish": {
     "Enabled": false,
     "ProjectConfig": {
       "Title": "3Dskybox",
       "Type": "model",
       "Org": "local",
+      "OrgTitle": null,
       "Ident": "3dskybox",
       "Schema": 0,
       "IncludeSourceFiles": false,
       "Resources": null,
+      "PublishUsedAssetsOnly": false,
       "PackageReferences": null,
       "EditorReferences": [
-        "twothieves.blendgrassmud01#121725",
-        "fss.bloodsigil#344197"
+        "twothieves.blendgrassmud01#121725"
       ],
       "Mounts": null,
       "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
       "Metadata": {
         "SingleAssetSource": "maps/3dskybox.vmdl",
         "ParentPackage": "fss.bloodsigil"
       }
-    }
-  },
-  "guid": "adc40bcc-b4aa-d347-b755-ee40da70560f"
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

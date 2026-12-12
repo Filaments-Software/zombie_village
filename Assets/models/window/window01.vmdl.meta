@@ -1,26 +1,31 @@
 {
+  "guid": "f40f5570-7f27-0000-0000-000000000000",
   "publish": {
     "Enabled": false,
     "ProjectConfig": {
       "Title": "Window 01",
       "Type": "model",
       "Org": "local",
+      "OrgTitle": null,
       "Ident": "window01",
       "Schema": 0,
       "IncludeSourceFiles": false,
       "Resources": null,
+      "PublishUsedAssetsOnly": false,
       "PackageReferences": null,
       "EditorReferences": [
-        "fss.bloodsigil#344197",
         "facepunch.plywood_hs#292975"
       ],
       "Mounts": null,
       "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
       "Metadata": {
         "SingleAssetSource": "models/window/window01.vmdl",
         "ParentPackage": "fss.bloodsigil"
       }
-    }
-  },
-  "guid": "f40f5570-7f27-0000-0000-000000000000"
+    },
+    "HammerAutoPackageReferences": null
+  }
 }
