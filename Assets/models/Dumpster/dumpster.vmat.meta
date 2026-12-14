@@ -1,28 +1,3 @@
 {
-  "guid": "26acaa4b-ae86-3e40-9ce6-57198b72e99d",
-  "publish": {
-    "Enabled": false,
-    "ProjectConfig": {
-      "Title": "Dumpster",
-      "Type": "material",
-      "Org": "local",
-      "Ident": "dumpster",
-      "Schema": 0,
-      "IncludeSourceFiles": false,
-      "Resources": null,
-      "PublishUsedAssetsOnly": false,
-      "PackageReferences": null,
-      "EditorReferences": [],
-      "Mounts": null,
-      "IsStandaloneOnly": false,
-      "AI": {
-        "EnableMcpCommunication": true
-      },
-      "Metadata": {
-        "SingleAssetSource": "models/dumpster/dumpster.vmat",
-        "ParentPackage": "fss.bloodsigil"
-      }
-    },
-    "HammerAutoPackageReferences": null
-  }
+  "guid": "26acaa4b-ae86-3e40-9ce6-57198b72e99d"
 }

@@ -6,20 +6,22 @@
       "Title": "Worklight 02",
       "Type": "material",
       "Org": "local",
+      "OrgTitle": null,
       "Ident": "worklight02",
       "Schema": 0,
       "IncludeSourceFiles": false,
       "Resources": null,
       "PublishUsedAssetsOnly": false,
       "PackageReferences": null,
-      "EditorReferences": [],
+      "EditorReferences": [
+        "facepunch.decal_leak_b1#111349"
+      ],
       "Mounts": null,
       "IsStandaloneOnly": false,
       "AI": {
         "EnableMcpCommunication": true
       },
       "Metadata": {
-        "SingleAssetSource": "models/worklight02/worklight02.vmat",
         "ParentPackage": "fss.bloodsigil"
       }
     },

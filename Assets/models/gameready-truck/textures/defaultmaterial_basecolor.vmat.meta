@@ -13,7 +13,9 @@
       "Resources": null,
       "PublishUsedAssetsOnly": false,
       "PackageReferences": null,
-      "EditorReferences": [],
+      "EditorReferences": [
+        "facepunch.decal_leak_b1#111349"
+      ],
       "Mounts": null,
       "IsStandaloneOnly": false,
       "AI": {

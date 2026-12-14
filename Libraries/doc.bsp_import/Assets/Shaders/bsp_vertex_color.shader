@@ -1,18 +1,12 @@
-FEATURES
-{
+// bsp_vertex_color: a standalone module, the whole shader for Borealis.Vulkan (docs/reference/borealis-standalone-modules.md).
+
+#include "sbox/pass.slangh"
+
+Mode( Forward );
+Mode( Depth );
 #include "common/features.hlsl"
-}
 
-MODES
-{
-    Forward();
-    Depth();
-}
-
-COMMON
-{
 #include "common/shared.hlsl"
-}
 
 struct VertexInput
 {
@@ -27,11 +21,10 @@ struct PixelInput
 #include "common/pixelinput.hlsl"
 };
 
-VS
-{
+#if ( PROGRAM == VFX_PROGRAM_VS )
 #include "common/vertex.hlsl"
 
-    PixelInput MainVs(VertexInput i)
+    [shader( "vertex" )] PixelInput MainVs(VertexInput i)
     {
         PixelInput o = ProcessVertex(i);
 
@@ -40,17 +33,19 @@ VS
         // Add your vertex manipulation functions here
         return FinalizeVertex(o);
     }
-}
 
-PS
-{
+#endif // VS
+
+#if ( PROGRAM == VFX_PROGRAM_PS )
 #include "common/pixel.hlsl"
 
-    float4 MainPs(PixelInput i) : SV_Target0
+    [shader( "pixel" )] float4 MainPs(PixelInput i) : SV_Target0
     {
         Material m = Material::Init(i);
         m.Albedo.rgb = i.vVertexColor.rgb;
         /* m.Metalness = 1.0f; // Forces the object to be metalic */
         return ShadingModelStandard::Shade(m);
     }
-}
+
+#endif // PS
+

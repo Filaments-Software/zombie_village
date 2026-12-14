@@ -1,3 +1,30 @@
 {
-  "guid": "88196da7-cf2e-f94c-8a1b-09581810eab3"
+  "guid": "88196da7-cf2e-f94c-8a1b-09581810eab3",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Worklight 02",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "worklight02",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "facepunch.decal_leak_b1#111349"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {
+        "ParentPackage": "fss.bloodsigil"
+      }
+    },
+    "HammerAutoPackageReferences": null
+  }
 }

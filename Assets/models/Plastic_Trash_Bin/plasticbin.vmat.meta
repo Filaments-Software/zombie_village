@@ -1,28 +1,3 @@
 {
-  "guid": "2b14a5a0-2da5-9944-b24b-0d38092ddc48",
-  "publish": {
-    "Enabled": false,
-    "ProjectConfig": {
-      "Title": "Plasticbin",
-      "Type": "material",
-      "Org": "local",
-      "Ident": "plasticbin",
-      "Schema": 0,
-      "IncludeSourceFiles": false,
-      "Resources": null,
-      "PublishUsedAssetsOnly": false,
-      "PackageReferences": null,
-      "EditorReferences": [],
-      "Mounts": null,
-      "IsStandaloneOnly": false,
-      "AI": {
-        "EnableMcpCommunication": true
-      },
-      "Metadata": {
-        "SingleAssetSource": "models/plastic_trash_bin/plasticbin.vmat",
-        "ParentPackage": "fss.bloodsigil"
-      }
-    },
-    "HammerAutoPackageReferences": null
-  }
+  "guid": "2b14a5a0-2da5-9944-b24b-0d38092ddc48"
 }

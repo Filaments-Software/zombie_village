@@ -6,6 +6,7 @@
       "Title": "Zombie Village Redone",
       "Type": "map",
       "Org": "local",
+      "OrgTitle": null,
       "Ident": "zombievillageredone",
       "Schema": 0,
       "IncludeSourceFiles": false,
@@ -151,6 +152,7 @@
         "ParentPackage": "fss.bloodsigil",
         "SingleAssetSource": "maps/zombie_village_redone.vmap"
       }
-    }
+    },
+    "HammerAutoPackageReferences": null
   }
 }

@@ -1,14 +1,17 @@
 {
+  "guid": "a6bffe03-9f6d-f545-b275-09443b718ff1",
   "publish": {
     "Enabled": false,
     "ProjectConfig": {
       "Title": "3Dskybox",
       "Type": "map",
       "Org": "local",
+      "OrgTitle": null,
       "Ident": "3dskybox",
       "Schema": 0,
       "IncludeSourceFiles": false,
       "Resources": null,
+      "PublishUsedAssetsOnly": false,
       "PackageReferences": [],
       "EditorReferences": [
         "facepunch.aircon_unit_small_wall#141928",
@@ -68,11 +71,14 @@
       ],
       "Mounts": null,
       "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
       "Metadata": {
         "SingleAssetSource": "maps/3dskybox.vmap",
         "ParentPackage": "fss.bloodsigil"
       }
-    }
-  },
-  "guid": "a6bffe03-9f6d-f545-b275-09443b718ff1"
+    },
+    "HammerAutoPackageReferences": null
+  }
 }
